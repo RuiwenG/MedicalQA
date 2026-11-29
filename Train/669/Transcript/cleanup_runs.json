@@ -1,0 +1,38 @@
+[
+  {
+    "text": "I know.",
+    "length": 18,
+    "start": 128.4,
+    "end": 146.4
+  },
+  {
+    "text": "No.",
+    "length": 5,
+    "start": 167.4,
+    "end": 172.4
+  },
+  {
+    "text": "Thank you.",
+    "length": 5,
+    "start": 200.4,
+    "end": 350.4
+  },
+  {
+    "text": "So,",
+    "length": 28,
+    "start": 426.1,
+    "end": 440.4
+  },
+  {
+    "text": "Oh,",
+    "length": 3,
+    "start": 445.8,
+    "end": 446.8
+  },
+  {
+    "text": "No,",
+    "length": 14,
+    "start": 446.8,
+    "end": 470.3
+  }
+]

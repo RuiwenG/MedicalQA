@@ -1,0 +1,26 @@
+[
+  {
+    "text": "I don't know.",
+    "length": 4,
+    "start": 107.8,
+    "end": 114.8
+  },
+  {
+    "text": "I'm hungry.",
+    "length": 4,
+    "start": 316.8,
+    "end": 320.8
+  },
+  {
+    "text": "It's in the genes.",
+    "length": 3,
+    "start": 1289.2,
+    "end": 1292.0
+  },
+  {
+    "text": "Bye.",
+    "length": 35,
+    "start": 1312.3,
+    "end": 1317.2
+  }
+]

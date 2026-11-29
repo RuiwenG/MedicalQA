@@ -1,0 +1,20 @@
+[
+  {
+    "text": "I have a doctor.",
+    "length": 3,
+    "start": 113.1,
+    "end": 116.1
+  },
+  {
+    "text": "I love it.",
+    "length": 10,
+    "start": 571.6,
+    "end": 581.6
+  },
+  {
+    "text": "I love it.",
+    "length": 6,
+    "start": 607.6,
+    "end": 613.6
+  }
+]

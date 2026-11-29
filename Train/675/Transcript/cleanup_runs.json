@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Red equals red.",
+    "length": 11,
+    "start": 130.4,
+    "end": 152.9
+  },
+  {
+    "text": "Ah!",
+    "length": 3,
+    "start": 514.4,
+    "end": 516.8
+  },
+  {
+    "text": "Oh!",
+    "length": 5,
+    "start": 1512.5,
+    "end": 1517.8
+  },
+  {
+    "text": "Left, right.",
+    "length": 4,
+    "start": 1927.0,
+    "end": 1931.0
+  },
+  {
+    "text": "Bye.",
+    "length": 4,
+    "start": 2116.0,
+    "end": 2120.0
+  }
+]

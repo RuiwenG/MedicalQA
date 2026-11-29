@@ -1,0 +1,20 @@
+[
+  {
+    "text": "I love dogs.",
+    "length": 24,
+    "start": 241.5,
+    "end": 265.5
+  },
+  {
+    "text": "It's hard.",
+    "length": 13,
+    "start": 1268.5,
+    "end": 1281.5
+  },
+  {
+    "text": "I'm fine.",
+    "length": 3,
+    "start": 1486.5,
+    "end": 1489.5
+  }
+]

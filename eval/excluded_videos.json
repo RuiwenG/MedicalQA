@@ -1,7 +1,47 @@
 {
-  "reason": "More than 14% of the video's Qwen3-14B v3 questions are about a training program itself (PAC/GEMS/CPSS certification, trainers, consultants, workbooks, webinar series) rather than about caregiving. Measured 2026-10-25 by keyword match on the v3 questions. Teepa v5 (1 of 4) and SUP v14 (6 of 42, 14.3%) were over the line but kept on purpose.",
+  "reason": "More than 14% of the video's Qwen3-14B v3 questions are about a training program itself (PAC/GEMS/CPSS certification, trainers, consultants, workbooks, webinar series) rather than about caregiving. Measured 2026-10-25 by keyword match on the v3 questions. Teepa v5 (1 of 4) and SUP v14 (6 of 42, 14.3%) were over the line but kept on purpose. The videos were deleted from the dataset on 2026-11-26; youtube_ids keeps their IDs so they are never re-added (add_training_videos.py checks it).",
   "videos": {
-    "SUP": [2, 3, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 20, 23, 24, 28, 31],
-    "GEMS": [3]
+    "SUP": [
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      15,
+      16,
+      17,
+      19,
+      20,
+      23,
+      24,
+      28,
+      31
+    ],
+    "GEMS": [
+      3
+    ]
+  },
+  "youtube_ids": {
+    "GEMS/3": "Dtfu4cbdhkg",
+    "SUP/2": "1q9cJ6J5CPc",
+    "SUP/3": "75N4oB3OExs",
+    "SUP/6": "ugZ7PDif1v4",
+    "SUP/7": "dhhjJNqZmyo",
+    "SUP/8": "PcaaAcBZ0e0",
+    "SUP/9": "Df5tSJLoljw",
+    "SUP/10": "mBswZpY9Ro4",
+    "SUP/12": "is09hfVJT7o",
+    "SUP/15": "pnLWkyMCBz8",
+    "SUP/16": "2kROEuV30C0",
+    "SUP/17": "YalCifp1BsQ",
+    "SUP/19": "UON8qFUO-1o",
+    "SUP/20": "ilVPRTrixXg",
+    "SUP/23": "uES60I3Yn80",
+    "SUP/24": "uWVZf51kD18",
+    "SUP/28": "VGYu40bc32I",
+    "SUP/31": "YDl5uFOBIC0"
   }
 }

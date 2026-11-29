@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Okay.",
+    "length": 7,
+    "start": 1000.1,
+    "end": 1000.6
+  },
+  {
+    "text": "Okay.",
+    "length": 3,
+    "start": 1475.7,
+    "end": 1475.9
+  },
+  {
+    "text": "One, two, three, four.",
+    "length": 4,
+    "start": 1557.5,
+    "end": 1566.8
+  },
+  {
+    "text": "They're a thing.",
+    "length": 4,
+    "start": 1593.9,
+    "end": 1597.9
+  },
+  {
+    "text": "Yeah.",
+    "length": 3,
+    "start": 1863.9,
+    "end": 1866.9
+  }
+]

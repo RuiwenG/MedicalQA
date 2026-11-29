@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Yeah.",
+    "length": 10,
+    "start": 705.3,
+    "end": 705.6
+  },
+  {
+    "text": "This is a test.",
+    "length": 5,
+    "start": 1004.6,
+    "end": 1007.8
+  },
+  {
+    "text": "I would love to.",
+    "length": 12,
+    "start": 1671.8,
+    "end": 1683.8
+  },
+  {
+    "text": "There's a big black cat.",
+    "length": 5,
+    "start": 1936.5,
+    "end": 1941.5
+  },
+  {
+    "text": "Right.",
+    "length": 32,
+    "start": 2208.6,
+    "end": 2210.5
+  }
+]

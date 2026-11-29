@@ -1,0 +1,32 @@
+[
+  {
+    "text": "I'm not sure.",
+    "length": 5,
+    "start": 86.3,
+    "end": 86.6
+  },
+  {
+    "text": "Glenn Ford.",
+    "length": 3,
+    "start": 459.5,
+    "end": 462.5
+  },
+  {
+    "text": "I feel good.",
+    "length": 11,
+    "start": 485.5,
+    "end": 491.0
+  },
+  {
+    "text": "OK.",
+    "length": 6,
+    "start": 520.9,
+    "end": 522.5
+  },
+  {
+    "text": "Mm-hmm.",
+    "length": 11,
+    "start": 524.3,
+    "end": 529.5
+  }
+]

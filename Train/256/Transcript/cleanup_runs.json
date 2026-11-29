@@ -1,0 +1,50 @@
+[
+  {
+    "text": "N.",
+    "length": 3,
+    "start": 503.1,
+    "end": 505.5
+  },
+  {
+    "text": "Pony.",
+    "length": 3,
+    "start": 547.7,
+    "end": 549.4
+  },
+  {
+    "text": "O.",
+    "length": 3,
+    "start": 560.7,
+    "end": 562.2
+  },
+  {
+    "text": "N.",
+    "length": 3,
+    "start": 563.1,
+    "end": 564.2
+  },
+  {
+    "text": "Y.",
+    "length": 3,
+    "start": 564.9,
+    "end": 566.5
+  },
+  {
+    "text": "Mother.",
+    "length": 3,
+    "start": 590.9,
+    "end": 592.7
+  },
+  {
+    "text": "A.",
+    "length": 4,
+    "start": 620.3,
+    "end": 621.8
+  },
+  {
+    "text": "And an N.",
+    "length": 3,
+    "start": 626.0,
+    "end": 627.9
+  }
+]

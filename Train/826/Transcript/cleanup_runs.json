@@ -1,0 +1,38 @@
+[
+  {
+    "text": "I know.",
+    "length": 3,
+    "start": 340.3,
+    "end": 343.3
+  },
+  {
+    "text": "Yeah.",
+    "length": 4,
+    "start": 1290.2,
+    "end": 1291.0
+  },
+  {
+    "text": "foreign",
+    "length": 3,
+    "start": 1667.1,
+    "end": 1672.9
+  },
+  {
+    "text": "Yeah.",
+    "length": 3,
+    "start": 1798.8,
+    "end": 1801.8
+  },
+  {
+    "text": "Hey.",
+    "length": 3,
+    "start": 2044.8,
+    "end": 2047.8
+  },
+  {
+    "text": "I don't know.",
+    "length": 14,
+    "start": 2281.0,
+    "end": 2295.0
+  }
+]
