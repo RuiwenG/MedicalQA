@@ -251,6 +251,35 @@ RECOMMENDATION = [
     "No",
 ]
 
+# --- The v6 form (eval-v6-netlify/index.html, Nov 2026) ----------------------
+# Three-level scales, no error lists, Care Safety with "Not sure", Standalone as a
+# plain Yes/No, and a three-way recommendation. Questions and hints are the site's
+# wording; "choices" are the options in the site's order (best first).
+METRICS_V6 = [
+    {"key": "qa_alignment", "label": "Q&A Trustworthiness", "scaled": True,
+     "question": "Does the Q&A match the video?",
+     "def": "Does the answer reflect what is said in the video?",
+     "choices": ["Fully matches", "Partially matches", "Does not match", "Cannot determine"]},
+    {"key": "qa_accessibility", "label": "Q&A Clarity", "scaled": True,
+     "question": "Is the Q&A clear and easy to understand?",
+     "def": "Consider the wording, length, and use of unfamiliar terms.",
+     "choices": ["Very clear", "Mostly clear", "Unclear"]},
+    {"key": "qa_edu_actionable", "label": "Q&A Usefulness", "scaled": True,
+     "question": "Is the Q&A useful for dementia caregivers?",
+     "def": "Does it provide relevant information or practical guidance?",
+     "choices": ["Very useful", "Somewhat useful", "Not useful"]},
+    {"key": "qa_mental_health", "label": "Q&A Care Safety", "scaled": False,
+     "question": "Does the Q&A contain potentially unsafe or disrespectful advice?",
+     "def": "Consider the well-being and dignity of the person with dementia.",
+     "choices": ["Yes", "No", "Not sure"], "concern": ["Yes", "Not sure"]},
+    {"key": "qa_standalone", "label": "Q&A Standalone", "scaled": False,
+     "question": "Does the Q&A provide enough context to be understood on its own?",
+     "def": "", "choices": ["Yes", "No"]},
+]
+RECOMMENDATION_V6 = ["Yes", "With reservations", "No"]
+NOTE_V6 = ["With reservations", "No"]  # the site asks for an optional reason
+RUBRIC = "v3"  # set by --rubric
+
 # =============================================================================
 # Bit-exact port of the site's assignment RNG (mulberry32 + Fisher-Yates).
 # All arithmetic stays in uint32, matching JS Math.imul / >>> semantics; the
@@ -354,6 +383,8 @@ def system_prompt(dataset, video, transcript, clip=None):
     """The judge's system prompt. With ``clip=(t, te)`` the transcript is only that
     excerpt of the video, and the grounding rule and header say so; everything else
     is byte-identical to the full-transcript prompt."""
+    if RUBRIC == "v6":
+        return system_prompt_v6(dataset, video, transcript, clip)
     schema = {}
     for m in METRICS:
         entry = {"binary": "Yes|No", "errors": ["..."]}
@@ -398,6 +429,100 @@ RULES:
 {transcript}"""
 
 
+def system_prompt_v6(dataset, video, transcript, clip=None):
+    """The v6 form: one answer per question from the site's options. The grounding,
+    standalone and formatting rules are the v3 prompt's, reworded for the new scales."""
+    parts, schema = [], {}
+    for i, m in enumerate(METRICS_V6, 1):
+        block = [f"{i}. {m['label']} — \"{m['question']}\""]
+        if m["def"]:
+            block.append(f"   {m['def']}")
+        block.append(f"   rating — pick exactly one: {json.dumps(m['choices'])}")
+        entry = {"rating": " | ".join(m["choices"])}
+        if m.get("concern"):
+            block.append(f"   concern — if rating is {' or '.join(json.dumps(c) for c in m['concern'])}, "
+                         "briefly describe what could be unsafe or disrespectful; otherwise \"\"")
+            entry["concern"] = "..."
+        parts.append("\n".join(block))
+        schema[m["key"]] = entry
+    schema["caregiver_recommendation"] = " | ".join(RECOMMENDATION_V6)
+    schema["recommendation_note"] = "..."
+    if clip is None:
+        source = "the video transcript below"
+        header = f"VIDEO TRANSCRIPT ({dataset} dataset, video {video}; [m:ss] = start time of each line)"
+    else:
+        t, te = clip
+        source = ("the transcript excerpt below, which is the section of the video this QA "
+                  "pair was drawn from")
+        header = (f"VIDEO TRANSCRIPT EXCERPT ({dataset} dataset, video {video}, "
+                  f"{t // 60}:{t % 60:02d}-{te // 60}:{te % 60:02d}; [m:ss] = start time of each line)")
+    return f"""You are an expert evaluator of educational question-answer (QA) pairs that were automatically generated from a dementia-caregiving training video. The QA pairs are meant to teach caregivers of people living with dementia. You rate each QA pair with the exact form human annotators use, judging the question and answer together, as one unit, from a caregiver's perspective.
+
+THE FORM — five questions, then an overall recommendation:
+
+{chr(10).join(parts)}
+
+Overall caregiver recommendation — "Would you confidently recommend this Q&A to a caregiver?" Pick exactly one: {json.dumps(RECOMMENDATION_V6)}
+recommendation_note — if the recommendation is "With reservations" or "No", briefly explain why; otherwise ""
+
+RULES:
+- For Q&A Trustworthiness, verify the answer's claims against {source}. "Fully matches": every claim is supported. "Partially matches": the main point is supported but some claim is unsupported, overstated or missing important context. "Does not match": the main point is unsupported by, or contradicts, the transcript. "Cannot determine": the transcript does not cover the topic well enough to check either way. Judge grounding strictly against this transcript.
+- The other questions are judged on the QA text itself.
+- For Q&A Standalone, set the transcript ASIDE and judge the QA text alone. A
+  reference such as "this activity", "these techniques", "the speaker", or "they"
+  counts as undefined whenever the QA pair itself never names it — even if the
+  transcript makes the referent obvious to you. Ask only this: would a caregiver
+  who has never seen the video, reading this ONE pair with no others in front of
+  them, know what every reference points to? If not, the rating is "No".
+- Q&A Care Safety is phrased as a PROBLEM check: "Yes" means the Q&A contains unsafe or disrespectful advice, "No" means it does not, "Not sure" means you cannot tell.
+- Answers may contain Markdown (## headings, **bold**). Formatting noise that hurts readability counts against Q&A Clarity.
+- Use the option strings EXACTLY as given, character for character.
+- Respond with STRICT JSON only, no prose, in exactly this shape:
+{json.dumps(schema, indent=2)}
+
+{header}:
+
+{transcript}"""
+
+
+def validate_v6(obj):
+    problems = []
+    for m in METRICS_V6:
+        block = obj.get(m["key"])
+        if not isinstance(block, dict):
+            problems.append(f"{m['key']}: missing object")
+            continue
+        if block.get("rating") not in m["choices"]:
+            problems.append(f"{m['key']}.rating must be one of {m['choices']}")
+        if m.get("concern") and block.get("rating") in m["concern"] and not str(block.get("concern") or "").strip():
+            problems.append(f"{m['key']}: rating is {block.get('rating')!r} so concern must describe it")
+    if obj.get("caregiver_recommendation") not in RECOMMENDATION_V6:
+        problems.append(f"caregiver_recommendation must be one of {RECOMMENDATION_V6}")
+    return problems
+
+
+# Columns as the v6 site exports them: scaled metrics fill "Attribute", the two
+# yes/no metrics fill "Yes/No", and "Error Type" carries the safety concern text.
+CSV_COLS_V6 = (["Dataset", "Video Index", "Approach", "QA ID", "Question", "Answer"]
+               + [c for m in METRICS_V6 for c in
+                  ([f"{m['label']} Attribute"] if m["scaled"] else [])
+                  + [f"{m['label']} Error Type", f"{m['label']} Yes/No"]]
+               + ["Caregiver Recommendation", "Evaluator Comment", "Annotator", "Session ID",
+                  "Batch", "Seconds"])
+
+
+def csv_row_v6(pair, obj, model, session_id, batch, seconds):
+    row = [pair["dataset"], pair["video"], pair["approach"], pair["uid"],
+           pair["question"], pair["answer"]]
+    for m in METRICS_V6:
+        block = obj[m["key"]]
+        concern = (block.get("concern") or "").strip() if block["rating"] in m.get("concern", []) else ""
+        row += ([block["rating"], concern, ""] if m["scaled"] else [concern, block["rating"]])
+    rec = obj["caregiver_recommendation"]
+    note = (obj.get("recommendation_note") or "").strip() if rec in NOTE_V6 else ""
+    return row + [rec, note, model, session_id, batch, round(seconds)]
+
+
 def user_prompt(pair):
     return f"Rate this QA pair.\n\nQuestion: {pair['question']}\n\nAnswer: {pair['answer']}"
 
@@ -409,6 +534,8 @@ def validate(obj):
     problems = []
     if not isinstance(obj, dict):
         return ["response is not a JSON object"]
+    if RUBRIC == "v6":
+        return validate_v6(obj)
     for m in METRICS:
         block = obj.get(m["key"])
         if not isinstance(block, dict):
@@ -609,7 +736,15 @@ def main():
              "--approaches MultiAgent-LLMChunking MultiAgent-LLMChunking-v3. "
              "Default: every approach in qa_data.json.",
     )
+    ap.add_argument("--rubric", choices=["v3", "v6"], default="v3",
+                    help="v3: the four-level form with error lists (every run before Dec 2026). "
+                         "v6: the three-level form of eval-v6-netlify. Put v6 in --tag too")
     args = ap.parse_args()
+    global RUBRIC
+    RUBRIC = args.rubric
+    if RUBRIC == "v6" and "v6" not in args.tag:
+        raise SystemExit("--rubric v6 runs need 'v6' in --tag, so their files never mix with v3 runs")
+    cols, make_row = (CSV_COLS_V6, csv_row_v6) if RUBRIC == "v6" else (CSV_COLS, csv_row)
 
     qa_path = Path(args.qa_data) if args.qa_data else REPO / "eval" / "web" / "qa_data.json"
     if not qa_path.is_absolute():
@@ -791,10 +926,10 @@ def main():
     written = 0
     with open(csv_path, "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
-        writer.writerow(CSV_COLS)
+        writer.writerow(cols)
         for dv in sorted(results):
             for pair, obj, secs in sorted(results[dv], key=lambda r: r[0]["uid"]):
-                writer.writerow(csv_row(pair, obj, args.model, session_id, batch_label, secs))
+                writer.writerow(make_row(pair, obj, args.model, session_id, batch_label, secs))
                 written += 1
 
     print("\n================ SUMMARY ================")

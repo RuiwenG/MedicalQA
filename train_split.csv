@@ -1,0 +1,822 @@
+index,split,group,minutes,title
+2,train,2,12.8,PAC Live@5: FTD Frontal Variant
+4,train,4,61.7,How to Provide Support When Someone is Feeling Trapped or Imprisoned | Teepa's Clips
+5,validation,5,70.0,Holidays and Celebrations | Holidays and Celebrations (Teepa's Clips)
+7,train,7,69.0,Driving Under the Influence...of Dementia | Teepa's Clips
+8,train,8,61.4,Anxiety and Depression in Changing Times | Teepa's Clips
+10,train,10,14.0,Time with Teepa – Why Does Spiritual Care Matter in Dementia?
+12,train,12,17.3,"Time with Teepa: Every holiday gathering comes with a cost the brain didn’t plan for, are you ready?"
+13,train,13,18.1,Time with Teepa - Every October the same question - Halloween and Dementia Care
+14,validation,14,12.0,"Time with Teepa - When I Can Not See YOU, I Get Scared"
+15,validation,15,15.6,🌟SPECIAL🌟- Time with Teepa - Mentorship Across Caregiver Age Groups
+16,train,16,10.9,Time with Teepa - Can Dementia Make Your Legs Quit Working?
+17,train,17,10.7,Time with Teepa – FTD: What Do You Know?
+18,train,18,8.3,"Time with Teepa - They are Up Again at Night, What Do I Do?"
+19,validation,19,16.8,Time with Teepa - Why Do We Use Hand Gestures to Explain Brain Parts?
+20,train,20,15.4,Time with Teepa – Why Do We See Nighttime Wandering?
+21,train,21,12.8,Time with Teepa—Reaching Out to Family Caregivers with Support and Appreciation
+22,train,22,11.5,Time with Teepa (Repost): “I want to go home.” What it’s really communicating—and what can help
+23,train,23,15.4,Time with Teepa – When Safety Perspectives Clash
+24,train,24,9.7,Time with Teepa – When Someone Seems Scary
+25,train,25,5.7,Time with Teepa – “I Have Already Done That!”
+26,train,26,10.1,Time with Teepa – How Can We Make Time for Friendsgiving?
+27,train,27,14.3,Time with Teepa - (Repost): You Need To
+28,train,28,11.4,Time with Teepa - Why Won't They Eat?
+29,train,29,14.2,Time with Teepa - When Care Time Expectations Feel Unreasonable
+31,validation,31,8.8,Time with Teepa - Behind the Scenes
+32,train,32,5.7,Time with Teepa – Why Is Restraint Use Becoming Popular Again?
+33,train,33,7.7,Time with Teepa: Why Do They Just Sit and Not Go?
+34,train,34,9.6,Time with Teepa – Does She Need a Psych Eval?
+35,train,35,17.7,Time with Teepa – Building Community After Diagnosis
+36,train,36,14.2,"Time with Teepa - ""You Cheated On Me"" - How Could You Respond?"
+37,train,37,20.7,Time with Teepa - Is it Time to Move Somewhere?
+38,train,38,9.0,Time with Teepa - What Did You Do This Weekend?
+39,train,39,15.6,Time with Teepa - How Do I Stop Repeating?
+40,train,40,13.0,Time with Teepa - Holding Onto Someone's Voice as Memory Changes
+41,train,41,11.3,Time with Teepa - Did You Do Enough?
+42,train,42,12.3,Time with Teepa - A Huge Relationship Change - Death - Now What?
+43,validation,43,17.2,Time with Teepa - What If it is Narcissism and Dementia_
+44,train,44,13.0,Time with Teepa - I Told You - Its Right There!
+45,train,45,8.7,Time with Teepa - I Need to Go Get What???
+46,train,46,9.0,Time with Teepa - Help! They Worry Every Time I Walk Out the Door?
+47,train,47,14.1,Time with Teepa - Do I Know You - YT
+48,train,48,24.9,Time with Teepa - What is Autotopagnosia?
+50,validation,50,12.4,Time with Teepa - How Do We Get Out of the Fear Zone?
+51,train,51,18.2,Time with Teepa - What is Anosognosia Again?
+52,train,52,12.3,Time with Teepa - Does Sleeping to much Increase Dementia?
+53,train,53,13.8,Time with Teepa - How Important is Self-Preservation?
+54,train,54,6.9,"Time with Teepa - Where is Home, What is Home, Who is Home?"
+55,train,55,7.2,Time with Teepa - Does Their Comfort Matter?
+56,train,56,14.2,Time with Teepa - What Would Happen with Prefrontal Lobe Damage?
+57,train,57,7.0,"Time with Teepa – ""Where am I?"" Supporting disorientation after waking up"
+58,train,58,18.6,Time with Teepa - From Executive Leader to a Person with Brain Change?
+59,train,59,14.8,Time with Teepa - Is Dementia a Disease or Something Else?
+60,train,60,11.6,"Time with Teepa - Im Married, but I Sure Do Not Feel That Way"
+61,train,61,16.5,Time with Teepa - Why Does Your Person Say -WHAT - Full Episode
+62,train,62,13.1,Time with Teepa - What Is the Difference Between Lewy Body and Alzheimer's Early Symptoms
+64,train,64,14.8,Time with Teepa - More than memory Dallas Dixon on 10 years of dementia advocacy - PACV
+66,train,66,6.5,Time with Teepa - How Beneficial are the New Treatments for Alzheimer's....Really?
+67,train,67,22.8,Time with Teepa - Understanding GEMS States: Diamond Ability
+68,validation,68,11.5,Time with Teepa - What happens when someone needs all the bananas?
+69,train,69,9.1,"Time with Teepa - Living with Lewy body sharp one moment, lost in hallucinations the next"
+70,train,70,7.5,Time with Teepa - Should I Distract or Redirect?
+71,train,71,14.0,Time with Teepa - What Can I Do to Feel Better - PACV
+72,train,72,6.0,Time with Teepa - When they do something unexpected: communicating clearly when words arent enough
+73,train,73,15.5,"Time with Teepa - Brain Change, Level, Stage, or State - PACV"
+74,validation,74,12.8,Time with Teepa - What Do I really Mean When I say That?
+75,train,75,6.6,Time with Teepa - When someone seems angry or upset - how to respond without making it worse
+76,train,76,10.6,Time with Teepa - What are the GEMS - Understanding gem states in dementia care
+77,train,77,13.2,Time with Teepa - What If Someone Already has A Developmental Disability?
+79,train,79,9.0,Time with Teepa - What do you do when there is no more time with Lauren?
+80,train,80,14.9,Time with Teepa - How can you tell if its a developmental disability or dementia?
+81,train,81,5.7,Time with Teepa - Why does dementia change how the body responds to infection?
+82,train,82,18.1,Time with Teepa - How Genetic Is This?
+83,train,83,6.5,"Time with Teepa - When they refuse: responding to ""no"" in personal care"
+84,train,84,7.3,"Special Time with Teepa - A free, accessible brain game app for brain change"
+85,validation,85,11.2,"Time with Teepa - Stop Nagging, Start Connecting: A Real Demo of the Positive Physical Approach"
+86,train,86,7.7,Time with Teepa   Same person  Same shower  Different skills  Here's what changed.
+87,train,87,15.2,Time with Teepa - When getting clean becomes a battle — what to try?
+88,train,88,11.4,Time with Teepa - 60 of care partners are now at risk for dementia. Are you paying attention-PACV-1
+89,validation,89,14.4,"Time with Teepa - Snoezelen, for Dementia?"
+90,train,90,12.0,Time with Teepa   Getting blood drawn when brain change is part of the picture — here's what helps
+91,train,91,22.7,Special Time with Teepa - What if care support had a diagnosis code?
+92,train,92,16.8,Time with Teepa - What do you do when it is 120 degrees outside?
+93,train,93,12.6,Time with Teepa - Real Stories_How Three Families Navigated Driving and Dementia-YT
+94,train,94,10.9,Time with Teepa - Watch what can happen when hygiene care goes wrong — and learn why.
+95,train,95,10.3,Time with Teepa   How can we simplify pharmacy visits when brain change is part of the picture?
+96,train,96,14.9,Time with Teepa   How can you improve a primary care visit when brain change is part of the picture
+97,train,97,14.5,Special Time with Teepa -   True stories of dementia told by the people living it
+98,train,98,10.1,"Time with Teepa - Is it really denial, or is something else going on?"
+99,validation,99,13.0,Time with Teepa - The Four Truths About Dementia: What Teepa Wants Every Care Partner to Know.
+100,train,100,5.9,Time with Teepa - I feel like Ive learned a lot that I thought I knew
+101,train,101,11.7,Time with Teepa - Where will we be in 250 more years?
+102,train,102,19.4,Time with Teepa - How does language change with different GEMS states?
+103,train,103,13.9,Time with Teepa - The nursing home crisis no one is talking about-PACV
+104,train,104,15.2,Time with Teepa - Is It Typical Aging or Something More?
+105,train,105,10.9,Time with Teepa - What do you see or hear that is different-PACV
+106,train,106,14.1,"Time with Teepa - AI said it, but is it true - What dementia care partners need to know"
+107,train,107,19.3,Time with Teepa - Do I Want to Go Home....Well Sometimes - PACV
+108,train,108,14.5,Time with Teepa - How can you help make a dental visit easier when brain change is involved?
+109,train,109,12.1,Time with Teepa -  Is the Stigma Around Dementia Changing?
+110,train,110,6.9,Time with Teepa - Its not the diagnosis that matters-Its how you live life.
+111,train,111,20.2,What does an effective medical appointment look like?
+112,validation,112,15.7,"Time with Teepa - 48,000 Personalized Songs and Growing: Songs of Love Foundation"
+113,train,113,15.7,Time with Teepa - I Got Support but Now What?
+114,train,114,14.2,Time with Teepa - Approaching the Challenge of Blindness + Dementia
+115,train,115,16.9,Time with Teepa – Risk Versus Safety: For You and For Me
+116,validation,116,14.7,Time with Teepa - They Say it is a Squirrel but I Do Not Think So
+117,train,117,15.0,Time with Teepa - In This Situation What Do You Need
+118,train,118,17.1,Time with Teepa – Why Can’t I Do Anything for You?
+119,train,119,13.3,Time with Teepa - How Do You Connect When Speaking Truth to Power
+120,train,120,9.6,"Special Episode of Time with Teepa - Oh, I Could Use Some Help!"
+121,train,121,10.7,Time with Teepa - Study Says Early Diagnosis is Helpful
+122,train,122,14.7,Time with Teepa - Where are They? I Need to Know!
+123,train,123,11.1,Time with Teepa - I Had Not Planned For This
+124,train,124,6.2,Do You Have Balance in Your GEMS?
+125,train,125,10.1,Time with Teepa - How to Address a Long-Term Complex Situation
+126,train,126,9.9,Time with Teepa - When a Physician's Order Causes Disorder!
+127,train,127,10.4,Time with Teepa - Caring Care = Assessing with Your Approach
+128,train,128,13.4,Time with Teepa - We Don't Have the Time!
+129,train,129,14.3,Time with Teepa - When Does Uncaring Care Become More
+130,train,130,12.3,Time with Teepa - Why Can't She Move Suddenly
+131,train,131,8.6,Time with Teepa - Still Human. Still Here. Still Worthy
+132,train,132,12.7,Time with Teepa - Should I or Shouldn't I
+133,train,133,9.5,Time with Teepa - Montessori or Positive Approach to Care?
+134,train,134,13.2,Time with Teepa - She Sees Helpers as Criminals
+135,train,135,7.0,Time with Teepa - Delusional Thinking and Accusations of Infidelity
+136,train,136,6.8,Time with Teepa - Talking about Behaviors with the Person Who is Misbehaving
+137,train,137,8.0,Time with Teepa - Keep Quizzing to Keep Sharp?
+138,train,138,6.2,False Accusations are Hard to Take
+139,train,139,8.6,"Time with Teepa - Caregiving to Care Partnering, 22 Years Makes a Difference."
+140,train,140,12.1,Time with Teepa - How are you Coping with Paranoid Thinking.
+141,train,141,12.6,Time with Teepa - What is PSP?
+142,train,142,12.6,Time with Teepa - You're Right-Handed but the Right Side Is Out of Commission.
+143,train,143,9.1,Time with Teepa - Celebrating My Mom!
+144,train,144,9.6,"Time with Teepa - It's Not About More Time, It's About Skill."
+145,train,145,10.8,Time with Teepa - Can You Let Go of What Was?
+146,train,146,7.3,Time with Teepa - When there are Rapid Onset Brain Changes - Go On High Alert!
+147,train,147,12.8,Time with Teepa - Brain Change and Pain
+148,train,148,11.3,Time with Teepa - Neuroplasticity in Action Redo.
+149,train,149,6.7,"Time with Teepa - Brains changes throughout Each Day, YAH!"
+150,train,150,11.8,Time with Teepa - Neuroplasticity in Action
+151,train,151,7.6,"Time with Teepa - Neuroplasticity, Neurodiversity, and Neurodegeneration."
+152,train,152,14.2,Time with Teepa - Essential Tremors and Dementia
+153,train,153,9.4,Time with Teepa - Challenging Situations Part 7: Constantly in Motion
+154,train,154,8.8,Time with Teepa - Challenging Situation 6: Preparing for a Procedure.
+155,train,155,6.1,Time with Teepa - Challenges and Ai
+156,train,156,16.9,Time with Teepa - Bad Day or Something Else
+157,train,153,9.2,Time with Teepa - Challenging Situations Part 2: I need to go.
+158,train,158,21.2,Time with Teepa - What do you do when they keep calling out?
+159,train,159,7.1,"Time with Teepa - Seeking Sensory Input, or Is It About Sexual Touch? Section 3"
+160,train,160,6.2,Time with Teepa   You are not the wife I am looking for!
+161,validation,161,8.3,Time with Teepa - How can I adapt to changes?
+162,validation,162,11.6,Time with Teepa - Medication Administration Changes You Should Know About
+163,train,163,6.8,Time with Teepa - Unhealthy Coping Strategies and Brain Change. Part 2
+164,train,164,6.8,Time with Teepa - Vascular Dementia and Distress!
+165,train,165,7.0,Time with Teepa - Is it MCI or Early Dementia?
+166,train,166,40.1,Time with Teepa   11 4 2024   Share out with Josh from Roon   Edited
+167,train,167,21.9,"Time with Teepa   Are You Jazzed Up, because we are!"
+168,train,168,22.2,"Time with Teepa - A podcast that talks about guns, hmm should we talk about guns and dementia?"
+169,train,169,7.3,Time with Teepa - A Hot Topic for Roon.
+170,train,170,15.0,Time with Teepa - Time with Teepa - Caregivers can cope…or can they?
+171,train,171,12.2,"Time with Teepa - Age bias to age sensitive healthcare, is it possible?"
+172,train,172,13.3,Time with Teepa - Why write about Long Term Care for kids?
+173,train,173,14.6,Time with Teepa - How do you teach Yoga to someone who is living with significant brain change?
+174,train,174,10.0,"Time with Teepa - Someone is choking, what should I do?"
+175,train,175,29.0,Time with Teepa - What is new with Roon Dementia.
+176,train,176,9.9,"Time with Teepa - Posterior Cortical Atrophy (PCA) or Bensons Disease, what is it?"
+177,train,177,22.6,What's Special About Male Caregivers?
+178,train,178,48.2,Empathy and Validation for the Care Partners
+179,train,179,16.0,What Do We Know About Memory: Why Place and Space Memories Can Be So Tricky
+180,train,180,13.1,What Do We Know About Special Senses and Memories
+181,train,181,16.1,What Do We Know About Memory?
+182,train,182,17.9,Time with Teepa: How to Support Someone That Doesn't Want to Go Anywhere or Do Anything
+183,train,183,26.8,Time with Teepa: How to Help Males Living with Brain Change Manage Incontinence
+184,train,184,18.3,Time with Teepa: How Can We Support Someone Living with Dementia That is in a Seek Mode
+185,train,185,19.0,Time with Teepa: How to Not Make a Person Living with Dementia Feel Stupid or Incompetent
+186,validation,186,19.7,Time with Teepa: How to Advocate for a Person Living with Dementia in a Residential Care Facility
+187,train,187,19.8,Time with Teepa: Three Strategies to Help Build Trust with an Outside Care Professional
+188,train,188,12.9,Time with Teepa: How to Provide Comfort for Someone in Mid-to-Late State Dementia
+189,train,189,10.5,Time with Teepa: How to Provide Engagement Beyond Social Chit Chat When Visiting a Person w/Dementia
+190,train,190,8.6,Time with Teepa: How to Provide Support When a Person Living with Dementia Refuses Help
+191,train,191,10.4,"Time with Teepa: Final Thoughts on Hand-under-Hand, When to Use it and When Not to"
+192,validation,192,13.7,Time with Teepa: How to Use Hand-under-Hand to Establish and Maintain Boundaries
+193,train,193,14.5,Time with Teepa: How Can We De-escalate Someone That is Agitated?
+194,train,194,13.1,Time with Teepa: How Can We Support Staff Members that are Resistive to Change?
+195,train,195,31.2,"Teepa for Ten | Care Partners, What Can You Do After a Diagnosis?"
+196,validation,196,12.3,"Teepa for Ten | Medical Providers, What Would Be Helpful After You Give a Diagnosis?"
+197,validation,197,17.9,"Teepa for Ten: Medical Providers, What Would Be Helpful After You Give a Diagnosis?"
+198,train,198,23.1,"Teepa for Ten : Medical Providers, What Would Be Helpful After You Give a Diagnosis?"
+199,train,199,14.6,"Teepa for Ten: Medical Providers, What Would Be Helpful After You Give a Diagnosis?"
+200,train,200,29.4,"Teepa for Ten | Medical Providers, What Would Be Helpful After You Give a Diagnosis?"
+201,train,201,14.6,Teepa for Ten | Article Review: How does spending $22 strike ya!
+202,validation,202,14.3,Teepa for Ten | Article Review: No Changes in the Hippocampus Equals No Dementia
+203,validation,203,19.5,"Teepa for Ten | Care Partners, What Can You Do After a Diagnosis?"
+204,train,204,15.7,"Teepa for Ten | Care Partners, What can You Do After a Diagnosis?"
+205,validation,205,15.5,"Teepa for Ten | Care Partners, What Can You Do After a Diagnosis?"
+206,train,206,25.6,Teepa for Ten | People Living With Dementia: What Should I Do After a Diagnosis?
+207,train,207,14.2,Teepa for Ten | People Living With Dementia: What Should I Do After a Diagnosis?
+208,train,208,26.2,"Teepa for Ten | People Living with Dementia, What Should I Do After a Diagnosis?"
+209,train,209,20.1,"Teepa for Ten | People Living with Dementia, What Should I Do After a Diagnosis?"
+210,train,210,24.0,"Teepa for Ten | Teepa for Ten | People Living with Dementia, What Should I Do After a Diagnosis?"
+211,train,211,13.6,Teepa for Ten: How Could You Grant a Senior's Wish and Make a Their Dream Come True?
+212,validation,212,26.8,Teepa for Ten - Making sense of Sensi.Ai
+213,train,213,16.8,Let Your Voice Be Heard; A Special Teepa for Ten Segment with Cindy Herring.
+214,train,214,27.9,Using the Communicator Mask for Dementia Connections
+215,train,215,19.3,Teepa for Ten: Building a Community Care Circle
+216,train,216,11.8,How To Encourage the Use of Fine and Gross Motor Skill Through Engagement
+217,train,217,15.3,How To Help Someone Have a Better Bathing Experience
+218,train,218,16.0,How To Stand Up or Assist Someone After A Fall
+219,train,219,14.7,PAC Live@5 - Hippocampus: Time Awareness
+220,train,220,19.8,PAC Live @ 5 -  Alzheimers Disease and Prompts
+221,train,221,9.5,How To Communicate Effectively with Someone Experiencing Brain Change
+222,train,222,13.3,How to Use Coaching to Provide Dementia Support that is Effective
+223,train,223,34.8,PAC Live @ 5 - Rubies and Pearls
+224,validation,224,21.3,PAC Live @ 5 - Care Partner Perspective: Brenda Roberts
+225,validation,225,22.0,PAC Live @ 5 - New Core Team Member: Anne Fargusson
+226,train,226,12.6,PAC Live @ 5 - Presents - The Keeper of the Frolick - with Lauren
+227,train,227,24.4,PAC Live @ 5 - Presenting Mark Roberts
+228,train,228,16.6,PAC Live @ 5 - Special Guest: Diana Blackwelder
+229,train,229,12.0,PAC Live @ 5 - Verbal Cues With Ambers
+230,train,230,10.3,PAC Live @ 5 - Alzheimers and the Umbrella
+231,train,231,19.2,PAC Live @5 - Getting The Diagnosis Right
+232,train,232,12.6,PAC Live @ 5 - Math Equations and Dementia
+233,train,233,20.1,PAC Live @ 5 - All About Relationships
+234,train,234,15.2,PAC Live @ 5 - Using Visuals To Engage
+235,train,235,18.4,PAC Live at 5 - The Animal Fluency Test
+236,train,236,17.8,PAC Live at 5 - Dancing
+237,train,237,16.0,PAC Live at 5 - Singing With Mary Sue
+238,train,238,17.0,PAC Live at 5 - Connecting With Rubies
+239,validation,239,17.9,PAC Live at 5 - Setting Up An Account
+240,train,240,17.3,PAC 10 at 5 - PAC Consulting
+241,train,241,17.9,PAC Live at 5 - Brain Engagement Activities
+242,train,242,19.0,PAC 10 at 5 - What is Normal Aging? When Should I Be Concerned?
+243,validation,243,13.6,PAC 10 at 5 - Finding the Positive Side of Dementia
+244,train,244,25.7,PAC 10 at 5 - PACronyms
+245,train,245,12.5,PAC 10 at 5 - Memorial Day
+246,train,246,11.2,PAC 10 at 5 - What is Different About Our Support Groups?
+247,train,247,22.4,PAC 10 at 5 - Why is PAC Coaching Different?
+248,train,248,20.4,PAC 10 at 5 - Why is PAC Training Different?
+249,train,249,14.4,PAC 10 at 5 - Do You Like Me?
+250,train,250,16.4,PAC 10 at 5 - Gaining Awareness
+251,validation,251,14.9,PAC 10 at 5 - We Sing Along With Mary Sue
+252,train,252,24.7,PAC 10 at 5: Evaluating Environments
+253,train,253,15.3,PAC 10 at 5: What You Can Change
+254,train,254,18.1,PAC 10 at 5: Hand-Under-Hand
+255,train,255,12.8,PAC 10 at 5: How is The Weather?
+256,train,256,16.1,PAC 10 at 5: Games and Songs
+257,train,257,17.2,PAC 10 at 5: Building Support
+258,train,258,22.9,PAC 10 at 5 - When I'm Not Recognized
+259,train,259,21.9,PAC 10 at 5 - Comparing Different Dementia Models
+260,train,260,23.4,PAC 10 AT 5 - What I See I Touch
+261,train,261,11.9,PAC 10 at 5: What Is A PAC Champion Day Like?
+262,train,262,19.4,Ten With Teepa - An Activity for Language Engagement
+263,validation,263,23.4,PAC 10 at 5 - Techniques For Supporting Ambers
+264,train,264,24.3,PAC 10 at 5 - Valuing Skills And Abilities When Language Is Limited
+265,train,265,22.1,PAC 10 at 5 - Communicating As Comprehension Changes
+266,train,266,19.4,PAC 10 at 5 - How To Tell A Joke
+267,train,267,17.7,PAC 10 at 5 - Task or Social? Being Emerald
+269,train,269,16.4,PAC 10 at 5 - Skills For Feeding And Standing
+270,train,270,20.5,PAC 10 at 5 - Feeling Like A Parent Instead Of A Caregiver
+271,train,271,10.6,Ten With Teepa - I'm a Caregiver and I'm Worried I Might Have Dementia
+272,train,272,11.9,PAC 10 at 5 - Not Following Step-By-Step Processes
+273,train,273,15.8,Ten With Teepa - A New Mantra
+274,train,274,9.4,Ten with Teepa - Celebrate
+275,validation,275,9.3,PAC 10 at 5 - Moments of Joy
+276,train,276,15.9,PAC 10 at 5 - Does The Time of Day Change Behavior?
+277,train,277,13.4,PAC 10 at 5 - Defining Dementia
+278,validation,278,14.7,PAC 10 at 5 - Getting Out Of A Loop
+279,train,279,13.1,Ten With Teepa - Fraud Victims
+280,train,280,9.2,Ten With Teepa - Causes of Accelerated Confusion
+281,train,281,10.7,Ten With Teepa - What Is The Plan For People Living With Dementia?
+282,train,282,13.7,"PAC 10 at 5 -  A Better Way To Connect, To Anyone"
+283,train,283,11.5,Ten With Teepa - Healthy Ways To Rebalance
+284,train,284,11.8,Ten With Teepa - Dealing With Grief When You Cannot Be Together
+285,train,285,13.1,Ten With Teepa - Tips For Deeper Connections Over Video
+286,train,286,12.4,Ten with Teepa - Priorities And Challenges For Healthy Brains
+287,train,287,12.5,Ten With Teepa - How Do We Move Through The Day
+288,train,288,18.8,PAC 10 at 5 - Getting Frustrated When Someone Says NO!
+289,train,289,10.6,PAC 10 at 5 - How Does Vision Change As Dementia Progresses?
+290,train,290,17.1,PAC 10 at 5 - Language on the Left...Rhythm on the Right
+291,train,291,15.6,Learn How to Help Prevent Falls With a Person Living with Dementia
+292,train,292,17.1,Learn How to Help Support Someone Living with Dementia to Eat
+293,train,293,28.8,How to Improve Potentially Difficult Conversations With a Person Living with Dementia
+294,train,294,15.2,What Do You Do When a Person Living with Dementia Seems to Pass All Their Cognitive Screenings?
+295,train,295,13.1,Help! My person living with dementia is using ugly words that they NEVER used before!
+296,train,296,15.6,How can I apologize if I've upset a person living with dementia?
+297,train,297,14.9,How to get a person living with dementia out of bed in under TWO minutes
+298,train,298,12.3,Live@5: How to Get Someone Out of Bed When Dementia is Involved
+299,train,299,26.7,How to Help Motivate Someone Living with Dementia
+300,train,300,59.8,"When is Enough, Enough: Guidebook Webinar"
+301,train,301,9.2,Keeping Everyone Safe When PLwD is COVID-19 Positive
+302,train,302,12.0,Dementia - Looking For Children Who Are Not There
+303,train,303,37.2,Ask Teepa Anything! Live on YouTube
+304,train,304,9.3,Ask Teepa Anything! Live on YouTube
+305,train,305,11.2,Ep. 384: Why Eating Changes With Dementia and How You Can Help
+306,validation,306,6.8,Ep. 383: Dementia Risk Reduction Is Not the Same as Prevention
+307,train,307,7.9,Ep. 382: Why Abilties May Look Different to Visitors Than They Do to You
+308,train,308,10.9,Ep. 381: Being Right Isn’t the Goal When Brain Change Rewrites the Story
+309,train,309,8.6,"Ep. 380: Five Doctors, Five Med Lists, and No One Managing the Whole Person"
+310,train,310,7.9,Ep. 379: Blueberries Won’t Stop Dementia: Why Miracle Headlines Miss the Point
+311,train,311,12.1,"Ep. 378: Why Some People Living With Dementia Get Stuck, and How a Substitution Can Help"
+312,train,312,7.0,Ep. 377: How Gender and Life Roles Shape the Experience of Brain Change
+313,train,313,8.3,"Ep. 376: Why Do Care Staff Leave, and What Would Help Them Stay?"
+314,validation,314,9.5,Ep. 375: Why Some Dementia Prevention Headlines Can Do More Harm Than Good
+315,train,315,7.5,Ep. 374: What to Say Instead of Don't You Remember?
+316,train,316,8.3,Ep. 373: How to Bring Up Hygiene Without Making Someone Feel Ashamed
+317,train,317,9.2,Ep. 372: Why Trying to Trick Someone Living with Dementia Almost Always Backfires
+318,train,318,8.0,Ep. 369: I’m Not Thirsty: A Statement Worth Exploring
+319,train,319,7.9,Ep. 368: What Does Home Really Mean When Dementia is in the Picture?
+320,train,320,7.5,Ep. 370: Being a Lone Ranger is the Riskiest Role for a Care Partner
+321,train,321,7.2,Ep. 371: Dementia Headlines: Fact or Fiction?
+323,train,323,7.0,Ep. 367: What's So Special About Music in Dementia Care?
+324,train,324,6.0,Ep. 366: Can Over-the-Counter Meds Cause Dementia?
+325,train,325,7.7,Ep. 365: Questions from Our Audience
+326,train,326,7.3,Ep. 364: You Gotta Have a Plan!
+327,train,327,9.1,Ep. 363: What Type of Hydration is Most Effective?
+328,train,328,7.9,Ep. 362: Why a Sudden Schizophrenia Diagnosis in an Older Adult Should Raise Red Flags
+329,train,329,7.0,Ep. 361: The Hidden Workforce No One Asked to Volunteer For
+330,train,330,7.2,Ep. 360: Is Doomscrolling Rewiring Our Brains — and What Does That Mean for Dementia Care?
+331,train,331,7.2,Ep. 359: Does Supporting Someone Living with Dementia Shorten Your Life Span?
+332,train,332,6.5,Ep. 358: Rethinking Brain Change with Neuroplasticity in Mind
+333,train,333,6.2,"Ep. 357: Three Hearing Aids Later, They Still Won't Wear Them — Here's Why"
+334,train,334,7.7,Ep. 356: Rethinking Environments for People Living with Dementia
+335,train,335,7.3,Ep. 355: When Being Right Makes Everything Wrong
+336,train,336,9.3,Ep. 354: When Being Right Isn't Worth It: Rethinking The Need to Correct
+337,train,337,6.4,Ep. 352: Lifestyle Changes and Dementia Risk: Why Small Steps Beat Big Overhauls
+338,train,338,7.0,Ep. 353: Hearing Loss: An Early Sign of Dementia Or An Early Sign?
+339,train,339,8.0,Ep. 351: How to Protect Seniors from Financial Fraud Before It's Too Late
+340,train,340,9.5,Ep. 350: When Incontinence Happens – And How’s It’s Related to Brain Change
+341,validation,341,7.8,Ep. 349: When Dementia Changes Appetite: It’s Not Being Picky—It’s Brain Change
+342,train,342,7.4,"Ep. 348: Predicting Dementia Isn't the Breakthrough, What You Do Next Is"
+343,train,343,8.8,Ep. 347: Workplace Violence Isn't Part of the Job - It's a Training Gap
+344,train,344,8.9,Ep. 346: Start the Conversation About Brain Change
+345,train,345,8.0,Ep. 345: How to Preserve Dignity and Purpose in Dementia Care
+346,train,346,8.5,"Ep. 344: When Choosing Memory Care, Start with the Person"
+347,train,347,8.4,Ep. 343: Alzheimer and Dementia Care Education Week: What to Learn First
+348,train,348,7.8,Ep. 342: Dementia Is Not Just Alzheimer Disease
+349,train,349,7.4,Ep. 333: Planning for the Holidays: Teepa’s 8 Ss for Stress-Free Celebrations
+350,train,350,10.0,Ep. 319: Dementia Studies: Why You Need to Take a Closer Look
+351,train,351,7.8,Ep. 313: The Global Reality Check: Why No Country Has Cracked the Dementia Care Code
+352,train,352,7.4,Ep. 341: Too Much Dementia Advice? Start with A Simple Pause
+353,train,353,6.5,Ep. 340: Before You’re Drowning: Why Care Partners Need Support Sooner—Not Later
+354,validation,354,6.7,"Ep. 339: Did We Promise This? Rethinking Marriage, Dementia, and What Care Partnering Really Means"
+355,train,355,8.2,Ep. 338: When Families Are Caught Off Guard: Choosing Care That Truly Fits
+356,train,356,6.1,Ep. 337: Looking Ahead with Purpose: Hope for Dementia Care in 2026
+357,train,357,6.8,"Ep. 336: Depression, Anxiety, and Distress in Long-Term Care: What’s Really Going On"
+358,train,358,7.5,Ep. 335: Alzheimer Disease vs. Dementia: Understanding the Differences That Matter
+359,train,359,6.3,"Ep. 334: Brain Supplements, Scams, and Sensational Headlines: What Care Partners Need to Know"
+360,train,360,7.6,Ep. 332: Hearing Loss & Dementia Headlines: Correlations and Cautions
+361,train,361,8.3,"Ep. 331: Beyond Tasks on a Checklist: Partnering With People, Not Doing Care To Them"
+362,train,362,7.3,"Ep. 330: How Do I Explain Dementia to Kids? Talking About Brains, Big Feelings, and Real Words"
+363,train,363,8.1,Ep. 329: From Curiosity to Action: How Teepa Became an ‘Expert’
+364,train,364,7.1,Ep. 328: Children Can Get Dementia Too: The Importance of Awareness
+365,train,365,5.7,Ep. 327: Why Finding the Right Place for Someone Living With Dementia is So Challenging
+366,train,366,6.8,Ep. 326: How to Tell if a Memory Care Home Is Actually a Good Fit for the Person You’re Supporting
+367,train,367,7.1,Ep. 325: When Someone Living With Dementia Goes Missing—and What to Do Before It Happens
+368,validation,368,7.7,Ep. 324: Don’t Wait Until It’s Too Late: Why You Need to Plan Ahead When Dementia is Diagnosed
+369,train,369,8.1,Ep. 323: When Facts Are Forgotten But Feelings Remain: Why Your Tone Matters More Than Your Words
+370,train,370,6.7,Ep. 322: Stop Going Down Rabbit Holes: What Dementia Caregivers Really Need to Know
+371,validation,371,6.9,Ep. 321: Do I Really Need to Know Which Type of Dementia This Is?
+372,train,372,8.3,"Ep. 320: When They Say Yes, But They Won't Let You In: Helping Navigate Unexpected Dementia Events"
+373,train,373,7.9,Ep. 316: How Toasting Led to a 300% Increase in Hydration
+374,train,374,9.3,Ep. 317: The Shrinking Nest: Why Seniors Who Stay Home Tend to Die Earlier
+375,train,375,9.0,Ep. 318: Start Getting Curious About Brain Changes
+376,train,376,14.5,A Messy Topic: Incontinence and Dementia
+377,train,377,11.6,Ep. 315: The Fall Paradox: When Safety Measures Increase the Risk of Falling
+378,train,378,7.6,Ep. 314: Typical versus Atypical Aging: What You Need to Know
+379,train,379,8.4,"Ep. 312: Drowning in Dementia Misinformation, How Can We Identify What's Real vs. What's Clickbait?"
+380,train,380,9.2,Ep. 311: When First Responders Meet Dementia: How Training Can Save Lives
+381,train,381,12.0,Ep. 310: Early Onset Dementia on the Rise? The Hidden Factors Changing Our Brains
+382,train,382,11.7,Ep. 309: Why Dementia Care Is Broken (And How to Fix It)
+383,train,383,12.9,Ep. 308: The 3-5 Year Disease Nobody Talks About
+384,train,384,9.0,Ep. 307: Dementia Training That Actually Works (And Doesn't Put You to Sleep)
+385,train,385,7.7,Ep. 306: We Are Not Ready for What's Coming
+386,train,386,8.8,Ep. 305: How Prevalent is Elder Abuse and How Can We Potentially Spot It?
+387,train,387,7.8,"Ep. 304: Depression and Dementia, Is It Typical or Atypical?"
+388,train,388,7.3,Ep. 303: Where Can I Begin to Learn More about Dementia?
+389,validation,389,9.1,Ep. 302: What the F*^% is Going On!?
+390,train,390,9.6,"Ep. 301: Emergency Services, How to Approach Someone That May Have Dementia"
+391,train,391,8.0,"Ep. 300: Out of 8 Billion Alive Today, There's Only One of You"
+392,validation,392,8.3,Ep. 299: Tips for a Positive Approach
+393,train,393,9.5,Ep. 298: How Our Use of Time Can Actually Devalue It
+394,train,394,9.1,Ep. 297: Can I Experience Dementia Without Actually Having It?
+395,train,395,9.4,Ep. 296: You Have an Unpaid Toll Balance...
+396,train,396,17.7,Ep. 295: An Interview with Griswold Home Care of North San Diego
+397,train,397,8.6,Ep. 294: Parkinson's and Emergency Services
+398,train,398,10.9,Ep. 293: The Six Pieces of the Puzzle®
+399,train,399,9.2,"Ep. 292: What's in a Name, Dementia Edition"
+400,train,400,8.2,Ep. 291: How Do We Plan for and Explain Natural Disasters to People Living with Dementia?
+401,train,401,11.3,Ep. 290: Dementia Care with Someone That Is Not a Parent
+402,train,402,8.7,Ep. 289: Considerations That Should Be Considered When a Move Is Needed
+403,train,403,7.7,Ep. 288: When Is It Time to Consider a Care Facility?
+404,train,404,7.7,"Ep. 287: Dementia, It's More Than Alzheimers"
+405,train,405,8.8,Ep. 286: Overcoming Top Challenges in Dementia Care
+406,train,406,8.1,Ep. 285: Navigating Dementia Care in 2025
+407,train,407,10.1,"Ep. 284: Living Better, Longer - Practical Tips to Reducing Dementia Risk"
+408,train,408,12.1,"Ep. 283: Visual, Verbal, Touch: Transforming Dementia Care Through Simple Connections"
+409,validation,409,8.8,Ep. 282: Unpacking Hoarding and Brain Health: A Fresh Approach to Understanding and Care
+410,train,410,10.1,Ep. 281: Holiday Tips for Dementia Care Partners
+411,train,411,9.3,Ep. 280: How to Recognize and De-escalate Agitation
+412,train,412,8.7,Ep. 279: How much is 94 Years Worth?
+413,train,413,9.8,Ep. 278: Our Brain is Truly Remarkable
+414,train,414,9.2,Ep. 277: You Just Had to Be There!
+415,train,415,9.0,Ep. 276: What Happens with Dementia and Natural Disasters?
+416,train,416,8.6,Ep. 275: What Do I Do If Someone Doesn't Notice Their Own Lack of Personal Hygiene?
+417,train,417,7.6,Ep. 274: Grieving the Loss of a Loved One When Dementia is in the Picture
+418,train,418,8.3,"Ep. 273: Why Practical, Hands-On Training is So Important"
+419,train,419,7.5,Ep. 272: Brain Change Does Not Equal the Same Change for Everyone
+420,train,420,9.7,Ep. 271: How to Make Visits More Positive
+421,validation,421,8.4,Ep. 270: Seniors Facing...Homelessness?
+422,train,422,9.0,Ep. 269: The Current State of Dementia Research
+423,train,423,11.6,"Ep. 268: Where, or When, Am I?"
+424,train,424,11.3,"Ep. 267: Dementia Friendly, What Exactly Does that Mean?"
+425,train,425,9.4,Ep. 266: When Helping Doesn't Help
+426,train,426,10.1,"Ep. 265: When a ""Yes"" Isn't Always a ""Yes"""
+427,validation,427,10.0,Ep. 264: Dinner is Served
+428,validation,428,9.3,"Ep. 263: Let’s Change the Tide of Dementia Care, Together"
+429,train,429,9.5,Ep. 262: How Can We Stop Scams When They’re Becoming So Sophisticated?
+430,train,430,9.4,Ep. 261: What Can We Do if We Suspect Elder Abuse?
+431,train,431,10.2,Ep. 260: When Collecting Isn't Collecting Anymore
+432,train,432,13.3,Ep. 259: How Can We Increase Engagement at an Individual Level?
+433,validation,433,9.0,"Ep. 258: Combat Cognitive Decline, With Lighting?"
+434,train,434,10.6,Ep. 257: AI...as a Caregiver?
+435,train,435,9.8,"Ep. 256: Workplace Violence, Depression, and Burnout as a Caregiver"
+436,train,436,11.5,Ep. 255: Using Music as a Prescription
+437,train,437,8.2,"Ep. 254: Why Should We Be Wary of ""Clickbait"" Articles?"
+438,train,438,8.3,"Ep. 253: Teepa's ""Ah ha!"" Moment"
+439,train,439,9.4,Ep. 252: The Long Goodbye...
+440,train,440,7.9,"Ep. 251: Does Depression Lead to Dementia, or Dementia to Depression?"
+441,train,441,10.5,Ep. 250: When and How to Have Difficult Conversations
+442,train,442,10.1,"Ep. 249: When Facilities ""Bite Off More Than They Can Chew"""
+443,train,443,10.2,Ep. 248: Action Steps to Take If You Receive a Dementia Diagnosis
+444,train,444,8.8,"Ep.247: ""Learn a New Language to Reduce Your Risk of Dementia"""
+445,train,445,12.0,Ep. 246: Teepa's Thoughts on the Use of Restraints
+446,train,446,12.3,Ep. 244: Frequently Asked Questions by Our Listeners
+447,train,447,11.1,"Ep. 243: Celebrity Diagnosis', an Opportunity for Discussion"
+448,train,448,9.4,Ep. 242: How Do We Share New Information?
+449,train,449,11.4,Ep. 241: Digging for Gold
+450,train,450,8.8,Ep. 240: Volunteering and The Need for Training
+451,train,451,10.2,"Ep. 239: Hoarding, How Do We Get Here?"
+452,train,452,10.5,Ep. 238: “Reduce Your Risk of Dementia!”
+453,train,453,11.6,"Ep. 237: In a Post-Lockdown World, Why Do We Still Feel Isolated?"
+454,train,454,11.6,"Ep. 236: Are You ""Thin Skinned""?"
+455,train,455,10.1,Ep. 235: Are You Afraid of People Living with Dementia?
+456,train,456,11.3,Ep. 234: What is Co-Housing?
+457,train,457,10.4,"Ep. 233: It's the Start of a New Year, What's the Plan Teepa?"
+458,train,458,8.6,Ep. 232: 2023 is a Wrap! What's on the Slate for 2024?
+459,train,459,10.3,"Ep. 231: ""How Do You Stop Care Staff From Getting Hit?"""
+460,train,460,7.7,"Ep. 230: Let's Talk About the ""Quick Fix"" Phenomena"
+461,train,461,10.7,Ep. 229: 2023 Conference Recap
+462,train,462,11.6,Ep. 228: Do's and Don'ts for the Upcoming Holiday Season and Dementia
+463,train,463,13.7,Ep. 227: Can You Help Me With Something?
+464,train,464,12.5,"Ep. 226: Medications, Baselines, and Risk Management"
+465,train,465,9.9,"Ep. 225: ""They Don't Suffer Anymore"""
+466,validation,466,14.9,"Ep. 224: ADHD and Dementia, What Should We Know?"
+467,train,467,8.8,Ep. 223: What's Going On With Rural Care Homes?
+468,train,468,9.5,Ep. 222: Sexuality and Dementia
+469,train,469,10.8,Ep. 221: The Story Behind Teepa's Teaching Techniques
+470,train,470,11.7,Ep. 220: Are People Living with Dementia Faking It?
+471,train,471,16.1,Ep. 219: Dementia and Palliative Care
+472,train,472,14.3,Ep. 218: One Answer Does Not Fit All When the Questions Are So Varied
+473,train,473,17.2,Ep. 217: Tips for Using Music and Activities to Create Engagement
+474,train,474,9.5,"Ep. 216: Why We Have to ""Dive"" into Dementia Care Training"
+475,train,475,12.7,Ep. 215: Tips from a Person Living with Dementia
+476,train,476,10.2,"Ep. 214: So, Studies Suggest..."
+477,train,477,12.4,"Ep. 213: ""Why is Mom Always Losing Her Glasses""?"
+478,train,478,12.3,"Ep. 212: My Person Has Lewy Body dementia, Do They Require a Skilled Care Partner?"
+479,train,479,12.7,Ep. 211: Are We as a Society Talking About Dementia Enough?
+480,train,480,12.6,"Ep. 210: How is Mom Able to Recognize Certain Music, But Not Who I Am?"
+481,train,481,10.1,Ep. 209: Drug Breakthroughs Versus Quality of Life Improvements
+482,train,482,11.4,"Ep. 208: Let’s Focus on Making Lifestyle Changes, Not Just Short-Term Improvements"
+483,train,483,13.2,Ep. 207: Typical versus Atypical Aging
+484,train,484,11.8,"Ep. 206: If You Have to Ask, It's Probably Too Late"
+485,train,485,12.4,Ep. 205: Your Choices in Language MATTER
+486,validation,486,10.5,"Ep. 204: Someone Living with Dementia Accuses Us of Stealing, How Do We Approach the Situation?"
+487,train,487,11.5,Ep. 203: Let's Talk About The Imbalance of Female versus Male Care Partners in Care Facilities
+488,train,488,11.8,"Ep. 202: Why We Need to Move Away from the Idea of ""Feeding"" People"
+489,train,489,12.2,Ep. 201: Are Falls Just a Fact of Life with Dementia?
+490,train,490,12.1,"Ep. 200: Interactive Dolls and Pets, What's Your Take on Them?"
+491,train,491,10.7,"Ep. 199: Caregiver Burnout, What's the Real Price We Pay?"
+492,train,492,11.0,Ep. 198: Are All Cognitive Baseline Tests Created Equally?
+493,train,493,11.9,Ep. 197: The Four Truths About Dementia
+494,validation,494,11.3,Ep. 196: Dementia Does Not Rob a Person of Their Dignity...
+495,train,495,10.6,Ep. 195: A Debrief from the Land Down Under
+496,train,496,11.7,"Ep. 194: Have You Had ""The Talk""?"
+497,validation,497,12.4,Ep. 193: Other Lessons Learned from the Pandemic
+498,train,498,10.5,Ep. 192: How Can We Help Reduce Loneliness in Long-Term Care Facilities?
+499,train,499,10.9,Ep. 191: Why is Having a Cognitive Baseline So Important?
+500,train,500,11.4,Ep. 190: What are the Benefits of In-Person Training?
+501,train,501,12.3,"Ep. 189: Neglect, Care, and Abuse. Where Do We Draw the Lines?"
+502,train,502,10.2,"Ep. 188: Know Before You Go, Tips for Visiting a Person Living with Dementia"
+503,validation,503,10.4,"Ep. 187: Would You Open the Can of Worms, or Leave it Closed?"
+504,train,504,11.7,Ep. 186: Dementia is Not Just Alzheimers Disease
+505,train,505,12.2,"Ep. 185: When is Enough, Enough?"
+506,train,506,10.5,Ep. 184: What Basic Brain Function Knowledge Should Care Partners Have?
+507,train,507,10.1,Ep. 183: See the Person First
+508,train,508,11.2,Ep. 182: Four Challenges of End of Life Care
+509,train,509,12.1,Ep. 181: What Do We Wish for in 2023?
+510,validation,510,12.3,Ep. 180: What is a Health Advisor? Do I Need One?
+511,train,511,9.6,"Ep. 179: Who I am Today, is that Who I Stay Forever?"
+512,train,512,9.2,"Ep. 178: As Anti-Psychotic Drugs Are Discouraged, What Alternatives Do We Have?"
+513,train,513,11.3,"Ep. 177: The Annual Positive Approach to Care 2022 Conference, Revisited"
+514,train,514,8.1,"Ep. 176: Dementia, the Holidays, and In Person Gatherings"
+515,train,515,12.5,"Ep. 175: Sundowning, What You Need to Know"
+516,train,516,9.1,Ep. 174: Can Simple Exercise Help Aging Brains?
+517,validation,517,12.6,Ep. 173: What Should Families Look For When Choosing a Memory Care Facility?
+518,train,518,11.4,Ep. 172: Early Signs vs. Risk Factors for Dementia
+519,train,519,9.5,"Ep. 171: Is It Wandering, or Something Else?"
+520,train,520,9.6,Ep. 170: What Should We Know About Chemical Restraints?
+521,train,521,10.3,"Ep. 169: Until There's a Cure, There's Care™"
+522,validation,522,9.7,Ep.  168: An Introduction to Getting to Know Dementia: A Community Series
+523,train,523,12.6,Ep. 167: Why is Establishing a Cognitive Baseline So Important?
+524,train,524,13.8,Ep. 166: What Really Determines Our Risk of Developing Dementia?
+525,train,525,12.5,Ep. 165: Why is Alzheimers More Common in Women than Men?
+526,train,526,10.5,"Ep. 164: Sexuality, Intimacy, and Dementia Care"
+527,train,527,11.5,Ep. 163: Where Can We Find Practical Help for People Living with Brain Change?
+528,train,528,12.3,Ep. 162:   When is Care Considered Abuse?
+529,train,529,12.4,Ep. 161: How Can We Reduce Incidents of Wandering or Elopement?
+530,train,530,11.6,Ep. 159: Is It Ever Too Late to Start Making Better Choices?
+531,train,531,9.3,Ep. 157: PAC Promotes Function: Use it or Lose it!
+532,train,532,10.8,Ep. 156: A Dementia Diagnosis Doesn't Mean The End
+533,train,533,10.2,Ep. 155: How Can We Become Dementia Curious?
+534,train,534,11.8,Ep. 154: Why Dementia Does Not Always Equal Alzheimers
+535,train,535,10.1,Ep. 153: Who is Teepa Snow?
+536,train,536,9.3,Ep. 152 - When It's Our Turn to Care for Mom or Dad
+537,train,537,11.6,Ep. 151: Grieving the Loss of Someone on Their Journey Through Dementia
+538,train,538,13.0,Ep. 150: Adult Day Center Care vs Respite Care
+539,train,539,12.7,Ep. 149: Answering Questions from Our Mail Bag
+540,train,540,13.7,"Ep. 148: A Dementia Diagnosis, Living with it and Caring for it"
+541,train,541,12.2,"Ep. 147: Seizures and Dementia, What Should We Be Aware of?"
+542,train,542,12.3,Ep. 146: On The Road Again!
+543,train,543,11.1,"Ep. 145: Teepa's New Book, Understanding the Changing Brain"
+544,train,544,10.0,Ep.144: A Care Staff's Perspective When a New Resident Arrives
+545,train,545,9.4,Ep. 143: Universal Design Guidelines for Improving Quality of Life in Residential Care
+546,train,546,8.7,Ep. 142: The High Cost of Dementia
+547,train,547,13.8,Ep. 141: Late-Stage Dementia versus End-of-Life
+548,train,548,8.9,"Ep. 140: You've Been Diagnosed with a Form of Dementia, How Would You React?"
+549,train,549,11.4,139: What Role Do Certified Nursing Assistants Play?
+550,validation,550,11.8,"Ep. 138: Dementia, COVID, and Veterans"
+551,train,551,10.0,Ep. 137: Why Is It Important to Understand Behaviors That a Person Living with Dementia Might Show?
+552,train,552,11.5,Ep. 136: Where to Find The Help You Need
+553,train,553,12.8,"Ep. 135: ""I'm Losing Skills, But Not My Curiosity"""
+554,train,554,8.8,Ep. 134: How Can We Reduce the Risk of Cognitive Decline?
+555,train,555,10.3,"Ep. 133: What is ""Granny Dumping""?"
+556,train,556,11.6,Ep. 132: More Questions from Our Listeners
+557,train,557,11.7,Ep. 131: Why Does Music Work in Dementia Care?
+558,train,558,10.1,"Ep. 130: Take Your Time, to Save Time"
+559,train,559,8.6,Ep.129: What Lessons Did We Learn in 2021?
+560,train,560,8.7,Ep. 128: 2021 PAC Virtual Conference Recap
+561,train,561,9.5,Ep. 127: Holidays and People Living with Dementia
+562,train,562,10.2,Ep. 126: Questions from Our Listeners
+563,train,563,10.9,Ep. 125: What is the Cerebellum?
+564,train,564,10.5,Ep. 124: How to Handle Feelings of Anger When Caring for a Person Living with Dementia
+565,train,565,11.1,Ep. 123: How to Handle Feelings of Guilt When Caring for a Person Living with Dementia Care
+566,train,566,9.2,"Ep. 122: Coming Out of the Pandemic, Now What?"
+567,train,567,8.6,"Ep. 121: Holidays, Celebrations, and People Living with Dementia"
+568,train,568,11.9,Ep. 120: Alarming Headlines in the World of Dementia Care
+569,train,569,9.4,Ep. 119: All GEMS Can Shine Virtual Conference
+570,train,570,12.2,Ep. 118: How to Maintain Dignity and Minimize Aggression in Dementia Care
+571,train,571,12.7,Ep. 117: What to Know About Dementia and Incontinence
+572,train,572,10.5,Ep. 116: How Can We Work to Remove the Stigma of Dementia?
+573,train,573,11.5,Ep. 115: What to Expect with Young Onset and Vascular Dementias
+574,train,574,9.9,Ep. 114: How Many Forms and Types of Dementia Are There?
+575,train,575,10.0,Ep. 113:  What to Know About Hoarding and Dementia
+576,train,576,11.6,Ep. 112: The GEMS Model
+577,train,577,13.6,Ep. 111: How to Respond to Surprises and Unexpected Events in Dementia Care
+578,validation,578,13.3,Ep. 110: How to Handle a Loved One That Constantly Wants to Leave the House
+579,train,579,11.6,Ep. 109: How Cold Temperatures Affect People Living with Dementia
+580,train,580,12.7,Ep. 108: How to Approach a Difficult Conversation Topic
+581,train,581,12.7,Ep. 107: How to Help Someone That is Moving Further into Their Dementia
+582,train,582,10.3,Ep. 106: What Role Do Our Genetics and Other Risk Factors Play in Developing Dementia?
+583,validation,583,11.4,Dementia Care Partner TalkShow: Ep. 105 - Managing Challenging Situations and Later Stage Dementia
+584,train,584,9.7,Dementia Care Partner TalkShow: Ep. 104 - How Can Direct Care Staff Develop New Dementia Care Skills
+585,train,585,8.5,Dementia Care Partner Talk Show: Ep. 103 - How Dementia Affects Body Temperature Regulation
+586,train,586,9.4,Dementia Care Partner Talkshow: 102-Tips for Re-Introducing Old Friends to Someone Living w/Dementia
+587,train,587,11.1,Dementia Care Partner Talk Show Podcast: Ep. 101 - How to Help Someone Living with Dementia Find Joy
+588,train,588,20.0,Dementia Care Partner Talk Show 100th Episode Special
+589,train,589,9.8,"Dementia Care Partner Talk Show: Ep. 99 - Hallucinations and Delusions, Is There a Difference?"
+590,train,590,9.7,Dementia Care Partner Talk Show Podcast: Ep. 98 - Alternative Strategies to Physical Restraints
+591,train,591,8.7,Dementia Care Partner TalkShow: Ep 97 - Strategies for When Someone Living w/Dementia Wants to Elope
+592,validation,592,9.2,Dementia Care Partner Talk Show Podcast: Ep. 96 - How to Keep a Person Living with Dementia Engaged
+593,validation,593,12.2,"Dementia Care Partner Talk Show Podcast: Ep. 95 - Dementia in Veterans, What You Should Know"
+594,train,594,10.2,Dementia Care Partner Talk Show: Ep. 94 - How to Someone Living w/Dementia Add Meaning to Their Days
+595,validation,595,11.5,Dementia Care Partner Talk Show Podcast: Ep. 93 - How Dementia Affects Sleep Cycles
+596,train,596,18.0,Dementia Care Partner Talk Show Podcast: Ep. 92 - Engaging in a Meaningful Way
+597,train,597,21.1,Dementia Care Partner Talk Show Podcast: Ep. 91 - The Current State of Dementia Care Policies
+598,train,598,11.0,Dementia Care Partner Talk Show Podcast: Ep. 90 - Dementia and Altered Sleep Cycles
+599,train,599,10.6,Dementia Care Partner Talk Show Podcast: Ep. 89 - The Importance of Activities in Engagement
+600,train,600,15.2,Dementia Care Partner Talk Show Podcast: Ep. 88 - How to Engage with Someone in a a Meaningful Way
+601,train,601,18.0,Dementia Care Partner Talk Show Podcast: Ep. 87 - U.S. and International Policies on Dementia
+602,train,602,12.6,"Dementia Care Partner Talk Show Podcast: Ep. 86 - ""I Want to Go Home!"""
+603,train,603,12.3,"Dementia Care Partner Talk Show Podcast: Ep. 85 - Are They Lying, or Something Else?"
+604,train,604,12.5,Dementia Care Partner Talk Show: Ep. 84 - How to Approach Difficult Conversations
+605,train,605,12.4,Dementia Care Partner Talk Show Podcast: Ep. 83 - Loneliness and Isolation in Long Term Care
+606,train,606,11.9,Dementia Care Partner Talk Show Podcast: Ep. 82 - How Can Families Work Together as a Team?
+607,train,607,9.0,Dementia Care Partner Talk Show: Ep. 81 - Helpful Tips for Communicating w/Someone Living w/Dementia
+608,train,608,11.1,Ep. 80 - What Is The Journey of Dementia Like?
+609,train,609,9.3,"Dementia Care Partner Talk Show Podcast: Ep. 79 - Alzheimer's and Dementia, Is There a Difference?"
+610,train,610,9.4,Dementia Care Partner Talk Show Podcast: Ep. 78 - Scouring the Internet
+611,train,611,9.1,Dementia Care Partner Talk Show Podcast: Ep. 77 - Different Approaches to Long-Term Care
+612,train,612,8.6,Dementia Care Partner Talk Show Podcast: Ep. 76 - COVID Care in Communities
+613,validation,613,12.2,"Dementia Care Partner Talk Show: Ep. 75 - 2nd Annual PAC Conference, How Did it Go?"
+614,train,614,11.9,"Dementia Care Partner Talk Show Podcast: Ep. 74, How Do You...?"
+615,train,615,9.8,"Dementia Care Partner Talk Show Podcast: Ep. 73, Less Than a Month Away"
+616,train,616,14.0,"Dementia Care Partner TalkShow: Ep. 72, Keeping a PLwD at Home During a Pandemic, Still a Good Idea?"
+617,train,617,11.3,Dementia Care Partner Talk Show Podcast: Ep. 71 - Dressing and People Living with Dementia
+618,train,618,9.6,"Dementia Care Partner Talk Show,  Ep. 70: Caregiver vs Care Partner, Explaining the Difference"
+619,train,619,13.4,"Dementia Care Partner Talk Show Podcast, Ep  69: Walkers, Wheelchairs and More"
+620,train,620,10.9,"Dementia Care Partner Talk Show Podcast, Ep. 68: 2020 PAC Conference, A Virtual Gathering"
+621,train,621,11.8,"Dementia Care Partner Talk Show Podcast, Ep. 67: Teepa's Top 5 Tips"
+622,train,622,11.9,Dementia Care Partner Talk Show Podcast Ep. 66: How to Approach the Subject of Cognitive Tests
+623,train,623,10.3,Dementia Care Partner Talk Show Podcast Ep. 65: Is There a Cure for Dementia?
+624,train,624,10.4,Dementia Care Partner TalkShow Ep. 64: Scenarios That Care Partners May Face in the Dementia Journey
+625,train,625,11.2,Dementia Care Partner Talk Show Ep. 63: Adapting to a Virtual World
+626,train,626,11.2,Dementia Care Partner Talk Show Ep. 62: How to Deal with Accusations
+627,train,627,12.3,Dementia Care Partner Talk Show Podcast Ep. 61: Is It Distress or Attention Seeking?
+628,validation,628,13.1,Dementia Care Partner Podcast Talk Show Ep. 60: Medication and Dementia
+629,train,629,13.0,Dementia Care Partner Talk Show Podcast Ep. 59: All About Lewy Body Dementia
+630,train,630,12.2,"Dementia Care Partner Talk Show Podcast Ep. 58: Care and Nursing Homes, Are They Still a Good Idea?"
+631,train,631,14.0,Dementia Care Partner Talk Show Podcast Ep.  57: Loneliness and Brain Change
+632,train,632,15.3,"Dementia Care Partner Talk Show Podcast, Ep. 56: Dementia, COVID-19 and Elder Abuse"
+633,train,633,11.2,"Dementia Care Partner Talk Show Podcast, Ep. 55 - Making the Invisible, Visible"
+634,train,634,12.2,Dementia Care Partner Talkshow Podcast Ep. 54: Preparing Ourselves for Reconnections
+635,train,635,8.4,Dementia Care Partner Talkshow Podcast Ep.53: What Supports are Available for You and Your PLwD
+636,validation,636,8.9,Dementia Care Partner Talkshow Ep. 52: Taking Your Love One Home During the Pandemic. Should You?
+637,train,637,17.2,Dementia Care Partner Talkshow Podcast Ep. 51: Why COVID-19 Makes Dementia Care So Challenging
+638,train,638,9.1,Dementia Care Partner Talkshow Ep. 50: How to divert your loved one when they shadow you constantly
+639,train,639,12.2,Dementia Care Partner Talkshow #49: How to help someone transition from one location to another
+640,train,640,19.0,Dementia Care Partner Talkshow Ep. 48: What is Unique and Challenging About Vascular Dementia Video
+641,train,641,17.3,Dementia Care Partner Talkshow Podcast #47: Five Positive Action Starters to Get People Engaged
+642,train,642,14.2,Dementia Care Partner Podcast #46: How to Respond When Someone Asks for a Deceased Parent or Spouse
+643,train,643,15.1,Dementia Care Partner Talkshow Podcast #45: How to Successfully Introduce Care Aides into Your Home
+644,train,644,18.4,Dementia Care Podcast #44: Benefits of Dementia Care Facilities & the Right Time to Move a Loved One
+645,validation,645,16.3,Dementia Care Partner Talk Show Podcast Episode 41: New Approach to Family Care with Pam Speta
+646,train,646,15.1,Dementia Care Podcast Episode 40 with Teepa Snow: Exploring the Causes and Meaning of Sundowning
+647,train,647,23.8,Dementia Care Podcast #39: Personal Awareness and Support - PAC in PACE
+648,train,648,22.1,Podcast #38: Strategies to Get Someone to a Healthcare Provider When They Don’t Want to Go
+649,train,649,26.9,Dementia Care Podcast #37: How to Provide Support When Physical Resistance Presents
+650,train,650,33.8,Podcast #36: Marriage and Dementia - How Brenda and Mark Enjoy Life After the Diagnosis
+651,train,651,23.3,Podcast #35: Three Things That Surprised Me About the Dementia Care Partner Support Series
+652,train,652,21.0,Dementia Care Partner Talk Show # 34: Three Skills and Two Strengths to Not Become the Lone Ranger
+653,train,653,18.3,Dementia Care Partner Talk Show # 33: An Interview with Dr. Tia Powell (Part 2)
+654,train,653,18.4,Dementia Care Partner Talk Show # 32: An Interview with Dr. Tia Powell (Part 1)
+655,train,655,14.4,Dementia Care Partner Talk Show #31: Optimizing Ways and Means for Successful Transitions
+656,train,656,20.4,"Dementia Care Partner Talk Show Episode 30: ""Have You Seen My Mother?"" Dealing with Sadness and Loss"
+657,train,657,15.2,Dementia Care Partner TalkShow #29: How to Respond When Someone Asks the Same Question Over and Over
+658,train,658,13.7,Dementia Care Partner Talk Show Episode 28: Bathing and Hygiene
+659,train,659,15.8,Dementia Care Partner Talk Show - Episode 27: How to Help When Someone is Lost in Time or Place
+660,train,660,14.0,Dementia Care Partner Talk Show - Episode 26: Care Partner vs Caregiver
+661,train,661,11.7,Dementia Care Partner Talk Show - Episode: 25 Getting Started at Communicating Better
+662,train,662,12.7,Dementia Care Partner Talk Show - Episode 24: How is the PAC Method Different
+663,train,663,6.7,Dementia Care Partner Talk Show - Episode 23: Things are Changing!
+664,train,664,5.9,Using Hand-under-Hand™ to Assist with Getting Dressed - Shirts and Coats
+665,train,665,9.4,Care Partner Support Tips:  Getting In and Out of the Car
+666,validation,666,9.8,Care Partner Tip: Virtual Holiday Activity for Early Stage Dementia
+667,train,667,14.7,Care Partner Tips: Holiday Connections by Phone
+668,train,668,13.2,Dementia: How music can bring rays of sunshine during those tough days
+669,train,669,7.9,Care Partner Tip: Connecting Virtually for the Holidays
+670,train,670,21.3,What is Dementia?
+671,validation,671,10.0,Common Issues With Dementia
+672,train,672,17.0,Teepa Snow Discusses the Ten Early Signs of Dementia
+673,train,673,8.5,Teepa talks about the Care Partner Support Series
+674,train,674,57.6,DAA Chats with Teepa Snow - Compensatory Strategies for Living Well with Dementia
+675,train,675,35.2,The Limbic System's Role in Dementia
+676,train,676,30.2,How Dementia Affects Language Skills
+677,train,677,22.5,Determining Dementia
+678,train,678,15.3,Teepa's Tips:  Brain Fitness
+679,validation,679,6.9,Teepa's Tips on Care Planning
+680,train,680,7.2,Prevention of Abuse and Neglect of Persons with Dementia (Training for PW)
+681,train,681,9.8,6-12-12 Teepa Snow - Making Visits Count - Part 15
+682,train,681,5.8,6-12-12 Teepa Snow - Making Visits Count - Part 14
+683,train,681,12.8,6-12-12 Teeap Snow - Making Visits Count - Part 13
+684,train,681,9.6,6-12-12 Teepa Snow - Making Visits Count - Part 11 - Visiting
+685,train,681,12.7,6-12-12 Teeap Snow - Making Visits Count - Part 10
+686,train,681,11.9,6-12-12 Teepa Snow - Making Visits Count - Part 9
+687,train,681,12.8,6-12-12 Teepa Snow - Making Visits Count - Part 8
+688,train,681,12.2,6-12-12 Teepa Snow - Making Visits Count - Part 7
+689,train,681,7.9,"Teepa Snow - Making Visits Valuable -  Part 6:  The Promise, Take Me Home, Things go Missing"
+690,train,681,13.4,"Teepa Snow - Making Visits Vaulable - Part 5:  Movement and rhythm of speech,  what to say"
+691,train,681,11.5,Teepa Snow - Making Visits Valuable - Part 4:  It Starts With You
+692,train,681,8.4,Teepa Snow - Making Visits Valaube - Part 3  Taste and Pills
+693,train,681,11.3,"Teepa Snow - Making Visits Valuable Part 2:  Senses (Sight, Hearing, Touch, and Smell)"
+694,train,681,10.4,Teepa Snow - Making Visits Valuable Part 1 - Breathe
+695,train,695,22.6,Courageous Conversations with Debbie Selsavage and Ed Youngblood Part 2
+696,train,695,21.3,Courageous Conversation with Deborah Selsavage and Ed Youngblood Part 1
+697,train,697,34.8,A Courageous Conversation with Joyce Wheeler
+698,train,698,29.9,"Courageous Conversation with Marc Milstein PhD, Author and Inspirational Speaker!"
+699,train,699,30.3,Courageous Conversation with Annie Schiller
+700,train,700,31.1,Courageous Conversation with Dr. Ashwini Bapat
+701,train,701,26.4,Courageous Conversation with Dr Ed de los Reyes and Angelina Sun
+702,validation,702,23.1,"Courageous Conversations with Christie Diez, Part2"
+703,validation,702,21.1,"Courageous Conversation with Christie Diez, Part 1"
+704,train,704,42.2,Courageous Conversation with Joanna Fix and Rachel Voelkers
+705,train,705,43.4,Courageous Conversation with Ginger
+706,train,706,34.0,Courageous Conversation with the Harnish Family Part 2
+707,train,707,25.0,Courageous Conversation with the Harnish Family
+708,train,708,21.3,Courageous Conversation with Katie Gardner Part 2
+709,train,709,22.7,Courageous Conversation with Katie Gardner
+710,validation,710,20.9,Courageous Conversation with Dr. Kenneth Carder Part Two
+711,train,711,22.3,Courageous Conversation with Dr. Kenneth Carder
+712,train,712,33.1,Courageous Conversation with Barbara Grabher
+713,train,713,32.5,Courageous Conversation with Barbara Grabher from Life Molecular Imaging
+714,train,714,36.4,Courageous Conversation with Dale Dawson from Law Enforcement
+715,train,715,33.7,Courageous Conversation with Bonnie Roache: Part Two of a Two Part Series
+716,train,715,31.5,Courageous Conversation with Bonnie Roache: Part 1
+717,train,717,26.2,Courageous Conversation with Micah Goodman and Stacy Heath: Part 2 of 2
+718,train,717,25.6,Courageous Conversation with Micah Goodman and Stacy Heath: Part 1; Building a New Caring Family.
+719,train,719,18.2,"Courageous Conversation: Still Making a Difference, Now at an International Level."
+720,train,720,29.1,Advanced Directives from the Perspective of a Concerned Person Living with Dementia.
+721,train,721,13.4,"A Courageous Conversation: Regarding clinical research value, opportunities, and realities."
+722,train,722,11.8,"A Courageous Conversation: Regarding clinical research value, opportunities, and realities Part 2"
+723,train,723,17.2,"A Courageous Conversation: Regarding clinical research value, opportunities, and realities."
+724,train,724,17.5,Courageous Conversation with Dale Dawson: Part 3 of 3
+725,validation,725,13.7,"Courageous Conversation with Dale Dawson: More Changes, More Losses, and More Learning"
+726,train,726,17.4,Courageous Conversation with Dale Dawson: Making Hard Choices with Young Onset
+727,validation,727,33.1,Courageous Conversation: Teepa Snow and Cheryl Hutto
+728,train,728,28.4,Courageous Conversations: Living with Benson’s Syndrome – Post-Cortical Atrophy
+729,train,729,24.6,Courageous Conversation: No Rooms Available – The Costs of Bringing a Loved One Home
+730,train,730,24.8,Courageous Conversation: Moving Forward and Managing Costs – Is it Possible to Get Volunteer Help?
+731,train,731,12.6,A Tough Situation: What to do when your wife’s care home tells you she needs to be out in 30 days?
+732,train,69,20.6,"Courageous Conversation with Curry Whisenhunt, Part 2: Learning to Live with Lewy Body Dementia"
+733,train,69,32.0,"Courageous Conversation with Curry Whisenhunt, Part 1: Recognizing Lewy Body Dementia"
+734,train,734,25.2,Courageous Conversation with Emily Ong: Developing resilience after a diagnosis of dementia.
+735,train,735,35.7,"Courageous Conversations, Part 2: Dementia Care and Regret - You Did Your Best. How Do You Let Go?"
+736,train,736,25.2,Courageous Conversation with Judy Wagner Part 1: You Need a Team to Lead in Dementia Care
+737,validation,737,34.7,"Courageous Conversations: Life After A Young Onset Dementia Diagnosis, Part 2"
+738,validation,738,31.6,"Courageous Conversations: Moving Onward with a Mother’s Love after a Diagnosis of Dementia, Part 3"
+739,train,739,27.9,"Courageous Conversations: Diagnosed at 28 with Early Onset Dementia, Part 1"
+740,train,740,32.9,Black Dementia Minds – Part 2: What Could Improve Care for People of Color Living with Dementia?
+741,train,740,26.0,Black Dementia Minds – Part 1: What is Different about Being Black and Having Dementia?
+742,train,742,14.1,Courageous Conversations: Anne Scott’s book helped her kids understand her diagnosis
+743,train,743,33.6,Diagnosis of Dementia – Then a Changed Diagnosis! How this uncertainty changed Anne Scott’s world
+744,train,744,10.2,Courageous Conversations: The Role of the Endocannabinoid System and Medications
+745,validation,745,24.0,Courageous Conversations: Integrating Cannabinoids and Dementia Care
+746,validation,746,15.6,Courageous Conversations: An Introduction and Brief History of Cannabis Medicine
+747,train,747,27.9,Courageous Conversations: Living with Lewy Body Dementia
+748,train,748,36.3,Courageous Conversations: I Have Dementia and I am Still Here...Talk to Me!
+749,train,749,43.5,Courageous Conversations: Preservation of Self and Planning Independence When Living with Dementia
+750,train,750,18.5,Courageous Conversations: Planning for the Later Stages of Dementia and End of Life
+751,validation,751,6.4,Courageous Conversations: Dementia in the African-American Community
+752,validation,752,6.5,Courageous Conversations Invites You to Join Us!
+753,train,753,29.8,Courageous Conversation: Questioning the National Alzheimers Project Act (NAPA)
+754,train,754,30.4,Courageous Conversations: Life with Frontotemporal (FTD) and Primary Progressive Aphasia (PPA)
+755,train,755,14.3,Courageous Conversations: Living Alone with Dementia
+756,train,756,10.4,Courageous Conversations: Dementia and Aging Considerations for the LGBTQ Community
+757,train,757,5.7,Courageous Conversations: Dementia and Dying with Dignity
+758,train,758,26.1,"Courageous Conversations: Differences, Disparities, and Divine Opportunities"
+759,train,759,17.5,Courageous Conversations: The Value of Exploring Our History
+760,train,760,12.8,Courageous Conversations: Having the Courage to Converse
+761,validation,761,21.7,Courageous Conversations: Care Partners and COVID Fatigue
+762,train,762,44.1,Courageous Conversation with Mary Anne Oglesby-Sutherly and Debbie Binkley
+763,train,763,26.1,Lewy Body Dementia and the Tallest Mountain: A Courageous Conversations with Don Kent.
+764,train,764,34.4,Downs and Dementia - Caring for someone living with Downs while living with Dementia
+765,validation,765,11.6,Courageous Conversations in Dementia with Rebecca Hill: Part 1
+766,validation,765,11.8,Courageous Conversations in Dementia with Rebecca Hill: Part 2
+767,validation,765,10.8,Courageous Conversations in Dementia with Rebecca Hill: Part 3
+768,validation,765,11.1,Courageous Conversations in Dementia with Rebecca Hill: Part 4
+769,train,769,30.4,Courageous Conversation in Dementia with Ginger Smith
+770,train,770,27.7,"Still Perfect, Forever Loved!, a Courageous Conversations in Dementia with David and Jodi."
+771,train,771,24.1,Courageous Conversations in Dementia with Sam and Susan Simon Part 1.
+772,train,771,29.8,Courageous Conversations in Dementia with Sam and Susan Simon Part 2.
+773,train,773,16.8,Courageous Conversations with Charles and Debra: Part 1 Living with Posterior Cortical Atrophy
+774,train,773,20.9,Courageous Conversations with Charles and Debra - Part 2
+775,train,773,23.3,Courageous Conversations with Charles and Debra - Part 3
+776,train,776,42.5,Courageous Conversation with  Susan Levin Part 1
+777,train,776,66.5,Courageous Conversation with Susan Levin: Part 2
+778,train,778,22.3,Courageous Conversations with Shari Lee Fleming: When Care Isn't Caring
+779,train,779,11.8,Andrew and Karina Reid: How Do You Reclaim Your Life After Diagnosis? Part 1
+780,train,779,12.2,Andrew and Karina Reid - How Do You Reclaim Your Life After Diagnosis? Part 2
+781,train,779,16.3,Andrew and Karina Reid - How Do You Reclaim Your Life After Diagnosis? Part 3
+782,train,782,12.8,Courageous Conversations with  Marianne Danielsen - Part 1
+783,train,782,13.8,Courageous Conversation with Marianne Danielsen - Part 2
+784,train,784,13.4,She started a respite program with just ten people — hear about the start of her journey | Part 1
+785,train,784,17.8,Mary Anne wanted to expand their services — but this proved to be anything but simple | Part 2
+786,train,784,7.8,What's next for Mary Anne — and a recent moment that made everything worthwhile | Part 3
+787,train,787,29.1,Finding Support in Rare Familial Alzheimer Dementia
+788,validation,788,11.1,A doctor who spends 2 hours with every family — and how she made it happen | Part 2
+789,validation,788,11.1,A doctor who spends 2 hours with every family — and how she made it happen | Part 1
+790,train,790,20.1,Courageous Conversation with  Sam Cradduck: The Conversation We're Afraid to Have
+791,train,791,14.4,"Renee Olance — A Four-Part Series on Dementia, Crisis, and the Fight for Better Care"
+792,train,792,15.2,"Renee Olance — A Four-Part Series on Dementia, Crisis, and the Fight for Better Care | Part 2"
+793,train,792,14.6,"Renee Olance — A Four-Part Series on Dementia, Crisis, and the Fight for Better Care | Part 3"
+794,train,792,13.8,"Renee Olance — A Four-Part Series on Dementia, Crisis, and the Fight for Better Care | Part 4"
+795,validation,795,11.5,Sean Terwilliger — Finding a New Purpose After an Alzheimer's Diagnosis | Part 1
+796,validation,795,9.0,Sean Terwilliger — Finding a New Purpose After an Alzheimer's Diagnosis | Part 2
+797,train,797,21.7,A Courageous Conversation:  Finding a New Rhythm in Living
+798,train,798,44.4,What Do Changes in Behavior Actually Mean?
+799,train,799,44.8,How do I Help Someone That Keeps Trying to Eat or Drink Non-Food Items?
+800,train,800,15.0,Live on TikTok with Mrs. West Virginia
+801,train,801,33.7,How to Help a Person Living with Dementia to Get Dressed and Undressed
+802,train,802,44.0,What Should We Know About Frontotemporal Dementia (FTD)?
+803,train,803,30.6,"Why Do We Say ""Care Partner"" Instead of ""Caregiver""?"
+804,train,804,29.6,How Can I Use the Environment and Touch Cues to Help Someone Get Dressed and Undressed?
+805,train,805,16.6,Just Got a Dementia Diagnosis? Here's Why Your Choice in Language Matters!
+806,train,806,61.0,Teepa Snow: A Discussion for Caregivers Working in a Home Setting
+807,train,807,30.9,Teepa's Tips: When You Have to Administer Medications or Do a Pain Assessment
+808,train,808,41.1,What Can We Do if I Find A Person Living with Dementia Wandering Alone?
+809,train,809,30.2,"Dementia Care Tips for Hygiene, Bathing Support, and Validation"
+810,train,810,34.4,Tips for Supporting People in Amber State and More
+811,train,811,24.2,How to Help Support Someone Living with Dementia to Drink and Swallow
+812,train,812,48.4,Live on TikTok from Passmore Center
+813,train,813,36.7,Refusals in Dementia Care: How to Start and Maintain a Positive Approach with Our Visual Cues
+814,train,814,25.6,Teepa Snow: What's the Difference Between Alzheimers and Lewy Body Disease?
+815,train,815,11.1,Teepa Snow: How Can We Use Music to Help a Person to Stand Up?
+816,validation,816,46.4,"Live on TikTok | Live from Seymour Center, Chapel Hill, NC"
+817,train,817,47.2,Live on TikTok | Live From Margaret Lane Gallery
+818,train,818,60.6,Live on TikTok | Dementia at Dusk: What Are First Indicators That Something May Be Going On?
+819,train,819,59.1,"Live on TikTok | Tips on Driving and Dementia, Decoding Messages, Adapting Situations, and More"
+820,train,820,30.8,Live on TikTok | How to Re-frame Interactions and Learn from Care Mistakes
+821,train,821,56.7,Live on TikTok | The Importance of Giving Visual and Verbal Cues When Providing Care
+822,train,822,32.6,"Live on TikTok | Medications Q&A, Mobility Help, and Arm Chair Comparison"
+823,train,823,34.4,Live on TikTok | Showering and People Living with Dementia
+824,train,824,42.0,Live on TikTok | Communicating in a Supportive Way
+825,train,825,38.4,Live on TikTok | Brains in Jeopardy at Yonder Bar
+826,train,826,50.0,"Live on TikTok | Dementia at Dusk, How Do You Fill 24 Hours?"
+827,train,827,37.8,Teepa Live on TikTok | Tips for Supporting Someone in an Amber State with Safety Awareness
+828,train,828,61.0,"Live on TikTok | Dementia at Dusk, Live at Soltys"
+829,train,829,41.8,"Go Live on TikTok: Tips for Toileting, Getting Up from the Floor, Common Unhelpful Phrases, and More"
+830,train,830,49.6,"Live on TikTok | What If Questions, Tips for Helping Someone Get Cleaned Up and More"
+831,train,831,36.9,"Live on TikTok | Tips for Using Rhythm, Music, and Movement for Engagement Activities"
+832,train,832,16.4,Live on TikTok - Proactively Engaging with Someone on the Move
+833,train,833,34.6,"Live on TikTok | Tips for Addressing Cycles, Loops, and Skips in Mid-Stage Dementia"

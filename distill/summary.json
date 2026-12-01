@@ -1,0 +1,41 @@
+{
+  "judge": "gpt-oss-120b-mxfp4-bf16",
+  "teachers": [
+    "qwen3.8-max",
+    "qwen4-max"
+  ],
+  "threshold": 0.9,
+  "counts": {
+    "train:qwen3.8-max:duplicate": 14,
+    "train:qwen3.8-max:generated": 7673,
+    "train:qwen3.8-max:kept": 6261,
+    "train:qwen3.8-max:passed": 6275,
+    "train:qwen3.8-max:unjudged": 4,
+    "train:qwen4-max:duplicate": 597,
+    "train:qwen4-max:generated": 7614,
+    "train:qwen4-max:kept": 5740,
+    "train:qwen4-max:passed": 6337,
+    "train:qwen4-max:unjudged": 30,
+    "validation:qwen3.8-max:generated": 860,
+    "validation:qwen3.8-max:kept": 722,
+    "validation:qwen3.8-max:passed": 722,
+    "validation:qwen4-max:duplicate": 69,
+    "validation:qwen4-max:generated": 860,
+    "validation:qwen4-max:kept": 661,
+    "validation:qwen4-max:passed": 730
+  },
+  "train": {
+    "videos": 734,
+    "pairs": 12001,
+    "median_per_video": 14.0,
+    "min": 4,
+    "max": 76
+  },
+  "validation": {
+    "videos": 87,
+    "pairs": 1383,
+    "median_per_video": 14,
+    "min": 3,
+    "max": 83
+  }
+}
