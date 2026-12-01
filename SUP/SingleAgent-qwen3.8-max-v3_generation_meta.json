@@ -1,0 +1,34 @@
+{
+  "approach": "SingleAgent (SingleQA), prompt v3",
+  "model": "qwen3.8-max",
+  "backend": "api",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "model_path": null,
+  "dtype": null,
+  "provider": {
+    "order": null,
+    "quantizations": null,
+    "allow_fallbacks": false
+  },
+  "prompt_version": "v3",
+  "prompt_format": "labels",
+  "prompt_format_note": "original format line",
+  "generated_utc": "2026-11-30T01:59:33Z",
+  "seed": 42,
+  "thinking": "disabled (enable_thinking=false, Alibaba Model Studio)",
+  "videos": [
+    {
+      "base": "SUP",
+      "id": 11,
+      "version": "v3",
+      "status": "failed",
+      "error": [
+        "  File \"/Users/catherine/PycharmProjects/MedicalQA/SingleQA/models/model_handler.py\", line 79, in generate_qa_pairs",
+        "    return self.client.chat(",
+        "  File \"/Users/catherine/PycharmProjects/MedicalQA/common_utils/llm_client.py\", line 221, in chat",
+        "    raise RuntimeError(",
+        "RuntimeError: Qwen API call failed after 5 attempts: Error code: 400 - {'error': {'code': 'data_inspection_failed', 'param': None, 'message': 'Input text data may contain inappropriate content.', 'type': 'data_inspection_failed'}, 'id': 'chatcmpl-c3a49c43-7202-905d-b275-a057b1c548dc'}"
+      ]
+    }
+  ]
+}

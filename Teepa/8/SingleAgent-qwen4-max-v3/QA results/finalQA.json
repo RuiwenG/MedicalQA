@@ -1,0 +1,37 @@
+[
+  {
+    "question": "How can a caregiver tell the difference between ordinary forgetfulness and dementia-related memory loss?",
+    "answer": "With ordinary forgetfulness, a person loses a thought but can recover it by retracing their steps — going back to where they were and what they were doing brings the thought back. The brain is still working; it just got overloaded. With dementia, the thought doesn't come back even with cues. Instead, the person may grab onto whatever object catches their eye and build a story around it that makes sense to them but seems illogical to others. They also cannot recall conversations or events that actually happened — for example, denying a phone call took place. Recognizing this difference helps caregivers respond with understanding rather than frustration.",
+    "timestamp": "0:00-2:37, 4:58-7:23",
+    "time_start_sec": 0,
+    "time_end_sec": 157
+  },
+  {
+    "question": "What is working memory, and why does a phone conversation cause someone to forget what they were about to do?",
+    "answer": "Working memory is the part of the brain that holds information temporarily so you can stay focused on a task or juggle several things at once. It's very small — it can only hold about five to eight pieces of information at a time. When someone decides to make coffee, that thought sits in working memory. But if a phone call comes in and fills working memory with new details — meeting times, places, people to call, items to bring — the original coffee thought gets pushed out entirely. This is normal and happens to everyone. A practical fix is keeping a notepad with a pencil tied to it right next to the phone so important thoughts can be written down before they're lost.",
+    "timestamp": "2:37-3:57",
+    "time_start_sec": 157,
+    "time_end_sec": 237
+  },
+  {
+    "question": "Why does going back to the room where a thought started help a forgetful person remember, and why does this strategy stop working with dementia?",
+    "answer": "For someone with normal age-related forgetfulness, returning to the exact spot where the thought began provides strong cues — being physically in that place, seeing familiar objects, sitting in the same chair — all of these trigger the lost thought to resurface. At younger ages, simply seeing a relevant object like a coffee pot was enough. As life experience grows, more associations compete, so a stronger cue (actually returning to the scene) becomes necessary. With dementia, however, these environmental cues no longer connect to the original thought. Instead, the person picks up on random objects and creates unrelated actions or stories, unable to hook the pieces together into a logical sequence.",
+    "timestamp": "3:57-5:01",
+    "time_start_sec": 237,
+    "time_end_sec": 301
+  },
+  {
+    "question": "Why might a person with dementia put a dirty glass in the freezer or move objects to strange places, and how should a caregiver understand this behavior?",
+    "answer": "A person with dementia may see an everyday object — like a dirty glass left on the counter — and interpret it as evidence supporting a belief they already hold, such as someone sneaking into the house. Because they can no longer connect events logically or remember the real explanation, they act on whatever catches their attention in the moment. Putting the glass in the freezer feels purposeful to them: they believe placing it somewhere visible will prove their suspicion to a family member. These actions seem illogical from the outside, but inside the person's experience, they make perfect sense based on the fragments they're picking up. Understanding this helps caregivers respond with patience rather than correction.",
+    "timestamp": "5:01-6:23",
+    "time_start_sec": 301,
+    "time_end_sec": 383
+  },
+  {
+    "question": "Why is saying \"don't you remember?\" unhelpful for a person with dementia, and what attitude shift do caregivers need to make?",
+    "answer": "Reminding or asking \"don't you remember?\" assumes the person can access the forgotten information if they try harder — which works for normal forgetfulness but not for dementia. In dementia, the memory is genuinely inaccessible; no amount of prompting will bring it back. Worse, the person may sincerely deny the event ever happened because their brain has no record of it, leading to arguments and distress on both sides. Caregivers need to shift gears entirely: instead of trying to make the person remember, accept that remembering is no longer possible and find different ways to communicate and support. This change in approach reduces conflict and honors what the person is actually experiencing.",
+    "timestamp": "6:23-7:43",
+    "time_start_sec": 383,
+    "time_end_sec": 463
+  }
+]

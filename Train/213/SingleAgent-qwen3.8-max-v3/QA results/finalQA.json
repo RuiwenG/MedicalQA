@@ -1,0 +1,79 @@
+[
+  {
+    "question": "What is the Alzheimer's drug Aduhelm, and why was its approval considered unusual?",
+    "answer": "Aduhelm is a medication for Alzheimer's disease that received \"accelerated approval\" from the FDA (the U.S. agency that decides if medicines are safe to use). This was notable because it was the first new therapy approved for Alzheimer's in twenty years. It was also unusual because the panel of experts who reviewed the drug did not fully agree on whether it should be approved, which created some confusion and debate among doctors and families.",
+    "timestamp": "2:28-4:11",
+    "time_start_sec": 148,
+    "time_end_sec": 251
+  },
+  {
+    "question": "How does Medicare normally decide to pay for a newly approved Alzheimer's treatment like Aduhelm?",
+    "answer": "Historically, once the FDA approves a drug, decisions about paying for it usually go to local Medicare offices. The patient and their doctor would then discuss together whether the treatment is a good fit. However, for Aduhelm, the national Medicare office stepped in to make one large coverage decision for the entire country, rather than letting local offices handle it case by case.",
+    "timestamp": "2:56-3:36",
+    "time_start_sec": 176,
+    "time_end_sec": 216
+  },
+  {
+    "question": "Why is an Alzheimer's infusion treatment like Aduhelm covered differently than regular prescription pills under Medicare?",
+    "answer": "Regular daily medications taken at home are usually covered under a specific part of Medicare called Part D. However, Aduhelm is given through an intravenous infusion, meaning the medicine goes directly into a vein at a clinic or hospital. Because it requires this type of medical procedure and ongoing monitoring, it falls under Medicare Part B instead.",
+    "timestamp": "5:26-6:30",
+    "time_start_sec": 326,
+    "time_end_sec": 390
+  },
+  {
+    "question": "What is still unknown about how well amyloid-reducing Alzheimer's treatments work?",
+    "answer": "Experts know that these treatments safely reduce amyloid plaque, which refers to sticky protein clumps that build up in the brains of people with Alzheimer's. However, researchers still need more evidence to prove that removing these plaques actually slows down memory loss and thinking problems over time. For some patients it seemed to help, but for others it did not, which is why Medicare expressed concern.",
+    "timestamp": "6:36-7:00",
+    "time_start_sec": 396,
+    "time_end_sec": 420
+  },
+  {
+    "question": "How does Medicare's proposed rule affect future Alzheimer's drugs beyond just Aduhelm?",
+    "answer": "Instead of making a payment rule just for Aduhelm, Medicare proposed applying the same strict rules to an entire \"class\" of drugs—meaning any current or future medicine designed to remove amyloid plaque. At least three other companies were preparing to submit similar drugs that might have stronger research behind them, but they would automatically face the exact same restrictions simply because they belong to the same category.",
+    "timestamp": "6:09-8:10",
+    "time_start_sec": 369,
+    "time_end_sec": 490
+  },
+  {
+    "question": "How do access rules for Alzheimer's treatments compare to access rules for cancer drugs?",
+    "answer": "Cancer drugs often carry severe risks, such as strokes or heart attacks, yet Medicare generally covers them without extra hurdles. With cancer treatments, the patient and their oncologist (cancer doctor) review the risks together and decide if the potential benefits—like living longer or feeling better—are worth it. Advocates point out that people living with dementia deserve that same opportunity to weigh risks and benefits alongside their own doctors.",
+    "timestamp": "8:11-9:00",
+    "time_start_sec": 491,
+    "time_end_sec": 540
+  },
+  {
+    "question": "What is \"coverage with evidence development,\" and how does it limit access to Alzheimer's treatments?",
+    "answer": "Coverage with evidence development is a special Medicare rule stating that the program will only pay for a treatment if the patient's neurologist (brain doctor) is actively participating in an approved clinical trial, and the treatment must happen in a hospital setting. This greatly limits who can receive the care, because many community doctors and clinics cannot meet those strict requirements, reducing options for diverse groups of patients.",
+    "timestamp": "8:58-9:30",
+    "time_start_sec": 538,
+    "time_end_sec": 570
+  },
+  {
+    "question": "How might Medicare's proposed Alzheimer's treatment rules financially impact someone already receiving the drug?",
+    "answer": "People currently receiving the treatment may suddenly lose their insurance coverage if their doctor is not part of an approved study. Because the medication is extremely expensive, paying out of pocket is impossible for most families. One person shared her fear that after finally learning she was receiving the real medication during a study, she might lose access entirely due to these new financial barriers.",
+    "timestamp": "9:30-10:22",
+    "time_start_sec": 570,
+    "time_end_sec": 622
+  },
+  {
+    "question": "Why are younger-onset Alzheimer's patients especially concerned about losing access to new treatments?",
+    "answer": "Younger-onset Alzheimer's affects people diagnosed earlier in life, often while they are still working or raising families. These individuals strongly desire treatments that prevent them from losing their abilities too soon. They also want to avoid passing away prematurely if it can be prevented. Having choices about their care allows them to protect both their independence and their lives for as long as possible.",
+    "timestamp": "11:07-11:27",
+    "time_start_sec": 667,
+    "time_end_sec": 687
+  },
+  {
+    "question": "Who is allowed to submit comments to Medicare regarding Alzheimer's treatment coverage?",
+    "answer": "Anyone can share their opinion. While the voices of people living with dementia and their caregivers are especially needed, professionals, healthcare workers, and any U.S. citizen who contributes to Medicare or Medicaid taxes also have the right to comment. You can express support for the proposed rules or disagreement with them; the important thing is that your perspective is heard.",
+    "timestamp": "13:44-14:31",
+    "time_start_sec": 824,
+    "time_end_sec": 871
+  },
+  {
+    "question": "What steps can dementia caregivers take to influence Medicare's decisions on Alzheimer's treatments?",
+    "answer": "When Medicare proposes a new rule, there is a short public comment period—in this instance, running from January 11 to February 10. Caregivers, patients, and supporters can read the official documents explaining the proposal and submit written statements online sharing their thoughts. Speaking up during this window ensures that the people most affected by dementia have a direct voice in shaping the healthcare policies that govern their lives.",
+    "timestamp": "11:38-14:04",
+    "time_start_sec": 698,
+    "time_end_sec": 844
+  }
+]

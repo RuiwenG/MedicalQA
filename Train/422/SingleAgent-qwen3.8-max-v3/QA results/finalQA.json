@@ -1,0 +1,51 @@
+[
+  {
+    "question": "Why do scientists study animals like fruit flies or mice for dementia research, and does a successful animal treatment guarantee it will work for a person living with dementia?",
+    "answer": "Scientists often study animals like fruit flies because they reproduce quickly and share many disease-related genes with humans, making them easier to observe in a lab. However, a treatment that successfully cures an animal does not guarantee it will work for a person living with dementia. When researchers try the exact same treatments on human beings, the results often do not show the same positive changes. This happens repeatedly in research, which is why finding a reliable cure for people remains a long and complex journey.",
+    "timestamp": "0:46-3:12",
+    "time_start_sec": 46,
+    "time_end_sec": 192
+  },
+  {
+    "question": "What happened during the first attempt to create a vaccine for Alzheimer's disease in humans?",
+    "answer": "During the first attempt to create a vaccine for Alzheimer's disease, the treatment did reduce certain harmful protein buildups (called beta amyloid plaques) in the brain. Unfortunately, it also caused severe side effects in humans that did not happen in mice. People experienced dangerous brain inflammation called encephalitis, which led to serious illness and even death. Because of these unexpected dangers, the trial had to be stopped early. Researchers have made adjustments since then, but this history shows how unpredictable developing a safe treatment can be.",
+    "timestamp": "3:51-4:20",
+    "time_start_sec": 231,
+    "time_end_sec": 260
+  },
+  {
+    "question": "Does removing beta amyloid proteins from the brain stop dementia from getting worse?",
+    "answer": "Removing beta amyloid proteins—a type of buildup found in the brains of people with Alzheimer's—does not actually stop the disease from progressing. Current information suggests that these proteins might just be a symptom of the disease rather than the root cause. Even if a medication clears them away, the underlying condition continues. It might slow things down slightly, but it does not stop the progression once those proteins are already present. Understanding this helps explain why simply targeting one piece of the puzzle hasn't resulted in a complete cure yet.",
+    "timestamp": "4:24-4:55",
+    "time_start_sec": 264,
+    "time_end_sec": 295
+  },
+  {
+    "question": "How does the heavy focus on finding a dementia cure affect the daily support available for families caring for someone with dementia right now?",
+    "answer": "A massive amount of money goes into researching a cure, while very little funding is directed toward supporting patients, residents, and their families today. Caregivers often feel frustrated by this imbalance because millions of people are currently living with dementia and need practical help immediately. Without proper family training and individual support, caregivers face higher costs, more hospital visits, increased risk of injury, and strained relationships. While hoping for a future cure is natural, learning effective care strategies and asking for support right now is essential for creating a life worth living today.",
+    "timestamp": "4:59-6:34",
+    "time_start_sec": 299,
+    "time_end_sec": 394
+  },
+  {
+    "question": "If a cure were found for one specific type of dementia, would it automatically help everyone living with memory loss?",
+    "answer": "No, a single cure would not help everyone. There are many different types of dementia, and each type has numerous variations. A vaccine or cure designed for one specific variation of Alzheimer's disease, for example, would only target that exact version. Furthermore, every person experiences dementia differently—as the saying goes, when you have met one person living with dementia, you have truly only met one person. Because of this incredible variety, personalized care and support programs will remain deeply important for a very long time, regardless of what new medical discoveries are made.",
+    "timestamp": "6:34-7:15",
+    "time_start_sec": 394,
+    "time_end_sec": 435
+  },
+  {
+    "question": "Why should a caregiver reach out for professional help when feeling overwhelmed by dementia care?",
+    "answer": "Reaching out for help is incredibly important because struggling alone makes caregiving much harder. Professional dementia consultants are always available through phone calls, emails, texts, or online chats specifically to listen and problem-solve with you. You do not need to have everything figured out before contacting them; experts cannot know exactly how to assist until you start the conversation. Asking for guidance is a brave step, and there are dedicated teams ready to figure out what kind of support will make your daily life easier and less stressful.",
+    "timestamp": "7:36-8:14",
+    "time_start_sec": 456,
+    "time_end_sec": 494
+  },
+  {
+    "question": "What options exist for a shy dementia caregiver who wants support but feels nervous about reaching out directly?",
+    "answer": "If reaching out directly feels intimidating, a shy caregiver can start by exploring free educational videos online to get comfortable with the experts' approachable style and learn helpful tips privately. Once you feel more at ease, you can join monthly group sessions where professionals solve problems together with other caregivers. There are also regular \"Let's Talk\" gatherings designed for people navigating dementia. These gentle, step-by-step options allow you to connect and receive support entirely at your own pace, ensuring no one has to walk this path alone.",
+    "timestamp": "8:14-8:43",
+    "time_start_sec": 494,
+    "time_end_sec": 523
+  }
+]

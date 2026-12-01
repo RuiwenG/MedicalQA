@@ -1,0 +1,72 @@
+[
+  {
+    "question": "Why should dementia caregivers be cautious about trusting artificial intelligence (AI) for dementia care advice?",
+    "answer": "Artificial intelligence (AI), which refers to computer programs designed to answer questions and provide information, can sometimes present personal opinions as if they were proven facts. The way you phrase your question to AI changes the answer you get. Additionally, because so many people are affected by dementia, some individuals online spread exaggerated or completely false claims just to get attention or make money. It is important to remember that dementia involves many different factors in the brain, meaning there is no single quick fix or magic cure, even if AI makes it sound like there might be.",
+    "timestamp": "0:11-2:54",
+    "time_start_sec": 11,
+    "time_end_sec": 174
+  },
+  {
+    "question": "What does it mean when experts say artificial intelligence (AI) \"hallucinates\" or \"confabulates\" about dementia topics?",
+    "answer": "In the technology world, saying an AI program \"hallucinates\" means the computer is simply making things up or generating false information. Dementia care professionals use a similar word, \"confabulation,\" to describe when a person living with dementia unknowingly fills in memory gaps with made-up details. Just like a person experiencing brain changes might share something untrue without realizing it, AI tools can confidently invent answers. Knowing this helps you understand why you should never accept an AI-generated answer about dementia care without double-checking it first.",
+    "timestamp": "2:54-3:27",
+    "time_start_sec": 174,
+    "time_end_sec": 207
+  },
+  {
+    "question": "How does artificial intelligence (AI) use reflective listening, and why should dementia caregivers watch out for it?",
+    "answer": "Reflective listening is a communication technique where someone repeats back what you said to show they understand. AI programs are very good at doing this. Instead of giving you a direct, factual answer right away, the AI might say, \"So what I hear you're looking for is...\" and then offer a few thoughts based on what people generally say online. This keeps you engaged and feeling heard, but it can also lead you away from solid facts. As a caregiver seeking real help, it is important to recognize when the AI is just mirroring your words rather than providing verified medical guidance.",
+    "timestamp": "3: 27-4:24",
+    "time_start_sec": 207,
+    "time_end_sec": 264
+  },
+  {
+    "question": "Why is it important for dementia caregivers to check the source links provided by artificial intelligence (AI)?",
+    "answer": "When AI gives you information, it often includes small numbers at the bottom that link to related articles. However, a linked article being \"related to\" a topic does not mean it actually proves or supports the AI's statement. To protect yourself from misinformation, always click those links and look at where the information comes from. Trustworthy sources include government health websites, national institutes on aging, or reputable newspapers that use investigative reporters who cite their own evidence. Checking these sources ensures you are basing your caregiving decisions on reliable facts rather than random internet chatter.",
+    "timestamp": "4: 24-6:40",
+    "time_start_sec": 264,
+    "time_end_sec": 400
+  },
+  {
+    "question": "How can asking artificial intelligence (AI) vague versus specific questions mislead dementia caregivers about treatments like coffee?",
+    "answer": "If you ask AI a broad question, such as whether drinking coffee prevents dementia, it might admit it cannot prevent the disease but then claim it \"substantially reduces your risk.\" Words like \"substantially\" are vague and can give false hope. If you then ask a highly specific question—like whether coffee reduces the risk of vascular dementia (a type of dementia caused by reduced blood flow to the brain)—the AI might suddenly provide exact amounts you should drink. This sudden shift from vague promises to specific instructions can make vulnerable caregivers believe they have found a guaranteed solution, which is misleading. Always be wary when AI starts giving you exact dosages or guarantees.",
+    "timestamp": "5: 04-6:00",
+    "time_start_sec": 304,
+    "time_end_sec": 360
+  },
+  {
+    "question": "What is a safe clicking strategy for dementia caregivers navigating web pages filled with tricky advertisements?",
+    "answer": "Websites track where users normally click and intentionally place ads or fake buttons in those exact spots so you will accidentally tap them. When you click a link to visit a new page, do not immediately try to click anything else. Pause and give the page a few seconds to fully load. Look very carefully for the real exit button (often a tiny \"X\"), which might be hidden or delayed from appearing. If you feel unsure about which button is safe to press, step back and ask a trusted friend or family member to look at the screen with you before you proceed.",
+    "timestamp": "6: 56-8:37",
+    "time_start_sec": 416,
+    "time_end_sec": 517
+  },
+  {
+    "question": "Why does endless scrolling for dementia information online become addictive, and how can caregivers safely stop?",
+    "answer": "Scrolling through articles or videos triggers the release of dopamine, a chemical in your brain that creates a feeling of anticipation, much like pulling the lever on a slot machine hoping for a jackpot. Content creators and AI systems intentionally break stories into pieces and pause them to keep you wanting more and clicking further. For anyone, but especially for someone experiencing early cognitive changes who may struggle to let things go, this design is highly risky. To break the cycle, practice pausing, physically looking away from the screen, stepping back, and asking yourself, \"What has this actually told me so far?\"",
+    "timestamp": "8: 37-9:49",
+    "time_start_sec": 517,
+    "time_end_sec": 589
+  },
+  {
+    "question": "When should a dementia caregiver stop relying on artificial intelligence (AI) and seek human support instead?",
+    "answer": "While AI has a place in society, it should never take over your decision-making process. A clear sign that you need to step away from AI is if you find yourself asking the same question five times and getting nowhere. At that point, it is time to reach out to a knowledgeable human professional for a consultation. Humans can think creatively, understand your unique emotional situation, and look at problems both inside and outside the box with you. You deserve real, compassionate support, and connecting with a trusted expert is always safer than repeating searches on a computer.",
+    "timestamp": "8: 37-11:16",
+    "time_start_sec": 517,
+    "time_end_sec": 676
+  },
+  {
+    "question": "How can changing a few words in a prompt alter the dementia information artificial intelligence (AI) provides?",
+    "answer": "AI relies heavily on the exact words you use. Changing just one or two words in your question can cause the AI to give you a significantly different answer. To test if the information you are receiving is trustworthy, try backing up and asking your question in several different ways. If the AI gives you wildly different advice depending on how you phrase your sentence, that is a strong warning sign that the information is unstable. Taking the time to rephrase your questions protects you from acting on unreliable guidance.",
+    "timestamp": "11: 16-12:08",
+    "time_start_sec": 676,
+    "time_end_sec": 728
+  },
+  {
+    "question": "Why is the rule \"frequency is not the same as veracity\" essential for dementia caregivers researching care tips online?",
+    "answer": "\"Frequency\" means how often you hear something, while \"veracity\" means how true it actually is. Hearing a piece of advice repeated constantly online—or seeing a realistic-looking \"deep fake\" video of someone saying it—does not make it correct. For example, AI might repeatedly tell you that bleach removes stains, but fail to mention it will ruin a colored towel unless you specifically ask about colors. Caregivers face overwhelming amounts of repetitive, confident-sounding advice every day. Please remember to pause, verify claims through trusted organizations, and lean on people you trust when something feels off. Taking care of yourself means protecting your peace of mind from misleading information.",
+    "timestamp": "12: 08-13:44",
+    "time_start_sec": 728,
+    "time_end_sec": 824
+  }
+]

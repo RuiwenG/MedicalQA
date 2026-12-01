@@ -1,0 +1,135 @@
+[
+  {
+    "question": "What is Sensi AI, and how can it help a person living with dementia stay safely at home?",
+    "answer": "Sensi AI is a technology tool designed to change how people receive care in their own homes. Its main goal is to help older adults and people living with dementia stay at home for as long as possible while remaining safe. It does this by gathering information about daily routines so that professional care agencies can adjust and personalize the support they offer based on what the person truly needs.",
+    "timestamp": "1:44-2:13",
+    "time_start_sec": 104,
+    "time_end_sec": 133
+  },
+  {
+    "question": "Does the Sensi AI monitoring system use cameras to watch a person with dementia inside their home?",
+    "answer": "No, the Sensi AI system does not use cameras or visual data to watch anyone. Instead, it relies entirely on audio data—meaning it listens rather than watches. It gathers sound information from various locations around the house to understand patterns of activity without invading the person's visual privacy. This helps protect the dignity of the person living with dementia while still keeping them safe.",
+    "timestamp": "3:44-4:03",
+    "time_start_sec": 224,
+    "time_end_sec": 243
+  },
+  {
+    "question": "How does an audio-based monitoring system like Sensi AI track the daily activities of a person with dementia?",
+    "answer": "By processing the sounds it hears throughout the home, the system builds a picture of where activity is happening, what kind of activity it is, and who might be involved. It can tell the difference between someone talking and interacting versus someone physically doing a task. It also notices unusual patterns, such as unexpected silence when the person usually moves around, or signs of distress. This helps caregivers spot problems early.",
+    "timestamp": "4:03-4:46",
+    "time_start_sec": 243,
+    "time_end_sec": 286
+  },
+  {
+    "question": "Why is continuous 24/7 monitoring more helpful for a person with dementia than a traditional one-hour therapy visit?",
+    "answer": "During a typical one-hour clinical visit, a therapist only sees a small snapshot of a person’s day. A 24/7 monitoring system provides a complete picture of what happens around the clock. For example, it reveals if the person with dementia is staying awake all night and sleeping all day. Having this full perspective allows caregivers to apply strategies more effectively and keep the person safer at all times.",
+    "timestamp": "5:07-5:39",
+    "time_start_sec": 307,
+    "time_end_sec": 339
+  },
+  {
+    "question": "How can tracking nighttime bathroom trips help prevent falls for a person living with dementia?",
+    "answer": "Many falls happen at night when a person rushes to the bathroom. Monitoring systems can reveal if a person with dementia is getting up multiple times a night, stumbling, bumping into walls, or struggling with balance. Knowing these details allows caregivers to put specific supports in place during those exact high-risk hours, greatly reducing the chance of a dangerous fall.",
+    "timestamp": "7:15-7:46",
+    "time_start_sec": 435,
+    "time_end_sec": 466
+  },
+  {
+    "question": "How can a new medication cause confusing behavior changes in a person with dementia, and how can monitoring help?",
+    "answer": "Sometimes a new medication causes side effects, like waking a person with dementia up in the middle of the night feeling paranoid that someone is trying to break in. By morning, the person may not remember the event but might feel unusually irritable, tired, or unwilling to have visitors. Without knowing about the nighttime episodes, caregivers might not understand the daytime mood changes. Tracking these patterns helps connect the dots so doctors can adjust the medication.",
+    "timestamp": "6:33-7:11",
+    "time_start_sec": 393,
+    "time_end_sec": 431
+  },
+  {
+    "question": "How can objective data from home monitoring reassure family members caring for a loved one with dementia?",
+    "answer": "It is completely normal for families to feel shocked and worried when they notice changes in a loved one with dementia, often fearing the person might need to move to a care facility. Having access to clear, data-based insights offers deep reassurance. Families know that if something changes, they will be alerted immediately. This allows everyone to calmly adjust care strategies or equipment instead of panicking.",
+    "timestamp": "7:48-8:26",
+    "time_start_sec": 468,
+    "time_end_sec": 506
+  },
+  {
+    "question": "What is \"sundowning,\" and why does it make evenings difficult for a person living with dementia?",
+    "answer": "Sundowning refers to increased confusion that happens in the late afternoon or evening. Think of it like the brain running out of fuel. A person with dementia might manage very well independently during the day, but as evening approaches, their brain chemistry gets worn out and cannot recover fast enough. Because of this exhaustion, things become less safe and much harder for them to navigate in the evening.",
+    "timestamp": "9:11-9:40",
+    "time_start_sec": 551,
+    "time_end_sec": 580
+  },
+  {
+    "question": "How should a caregiver approach a person with dementia who strongly resists having helpers in the home?",
+    "answer": "When a person with dementia insists on being alone and refuses physical help, forcing the issue usually creates conflict. Instead, caregivers can use gentle technology tools to quietly observe when the person struggles most during the day. Once those specific difficult times are identified, families and professionals can introduce just a tiny amount of targeted support exactly when it is needed, respecting the person's wish for independence as much as possible.",
+    "timestamp": "8:33-9:03",
+    "time_start_sec": 513,
+    "time_end_sec": 543
+  },
+  {
+    "question": "What are \"positive action starters,\" and how can a caregiver use them with a person living with dementia?",
+    "answer": "Positive action starters are gentle phrases used to invite cooperation rather than demand it. Examples include saying, \"I have a big favor to ask of you,\" \"Can we at least try something?\", or \"I'm going to give you two choices.\" These phrases lower defenses because they respect the person's autonomy. Using them helps a caregiver introduce necessary help to someone with dementia who feels threatened by losing control.",
+    "timestamp": "11:15-11:47",
+    "time_start_sec": 675,
+    "time_end_sec": 707
+  },
+  {
+    "question": "Why is validating feelings important when a person with dementia pushes back against receiving care?",
+    "answer": "When a person with dementia says, \"I don't need care,\" arguing with them makes them dig their heels in further. Instead, acknowledging their reality builds trust. Saying something like, \"I absolutely agree with you that for the vast majority of the day, you don't need help,\" shows that you see their strengths. Once the person feels heard and respected, they are much more likely to listen to suggestions about the specific times they actually do struggle.",
+    "timestamp": "11:49-12:21",
+    "time_start_sec": 709,
+    "time_end_sec": 741
+  },
+  {
+    "question": "How can offering limited choices empower a person with dementia to accept help?",
+    "answer": "People with dementia often resist care because they feel they are losing control over their lives. Offering simple choices gives power back to them. For instance, instead of telling them a helper is coming, a caregiver might ask, \"Would you prefer someone to go shopping with you in the afternoon, or would you like someone to come in and do a favorite activity with you?\" Framing help as a choice makes it feel less like an invasion.",
+    "timestamp": "12:40-13:06",
+    "time_start_sec": 760,
+    "time_end_sec": 786
+  },
+  {
+    "question": "Why is framing new caregiving support as a \"baby step\" effective for a reluctant person with dementia?",
+    "answer": "Asking a person with dementia to accept major lifestyle changes triggers fear and resistance. Calling a new arrangement a \"baby step\" makes it feel temporary, manageable, and controlled by them. Explaining that this small step prevents emergencies—which could lead to hospital stays or forced moves to facilities they hate—helps the person realize that accepting a little help now actually protects their freedom and independence later.",
+    "timestamp": "13:41-13:57",
+    "time_start_sec": 821,
+    "time_end_sec": 837
+  },
+  {
+    "question": "Why should a caregiver stand sideways rather than face-to-face when discussing sensitive topics with a person with dementia?",
+    "answer": "Standing directly in front of someone and staring at them can feel confrontational or intimidating, especially to a brain affected by dementia. Turning your body sideways so you are both looking forward together acts as a calming visual cue. It signals partnership rather than opposition, making the person feel like you are working alongside them to solve a problem, which lowers anxiety and defensiveness.",
+    "timestamp": "14:31-14:34",
+    "time_start_sec": 871,
+    "time_end_sec": 874
+  },
+  {
+    "question": "Why is it unhelpful to remind a person with dementia about a past fall they may not remember?",
+    "answer": "Bringing up facts a person with dementia cannot remember causes unnecessary shame and frustration. However, speaking about a future possibility—like avoiding a serious emergency room visit—can tap into their emotional memory. Even if they forget the exact words, the underlying feeling of wanting to stay safe remains. Caregivers should focus on protecting the person's emotions rather than proving facts they can no longer hold onto.",
+    "timestamp": "14:39-15:44",
+    "time_start_sec": 879,
+    "time_end_sec": 944
+  },
+  {
+    "question": "How can an indirect request help a caregiver get a person with dementia to sit down safely?",
+    "answer": "Telling a person with dementia, \"Sit down so you don't fall!\" comes from the caregiver's fear, but it sounds bossy and often causes the person to refuse. Instead, a caregiver can ask for a favor, like, \"Could you shred this lettuce for me?\" while placing the bowl and a chair nearby. The person sits willingly to help out. This achieves the safety goal without triggering a fight, preserving the person's dignity.",
+    "timestamp": "19:31-20:14",
+    "time_start_sec": 1171,
+    "time_end_sec": 1214
+  },
+  {
+    "question": "How can caregivers shift from reacting out of fear to responding thoughtfully when supporting a person with dementia?",
+    "answer": "When caregivers act purely out of fear—such as worrying a person will fall—they tend to bark orders. To respond thoughtfully, the caregiver must first recognize their own fear and pause. Then, they should think of an activity the person with dementia enjoys doing while seated. Using that enjoyable task as a natural invitation guides the person to safety smoothly, preventing the caregiver from sounding like a scolding parent.",
+    "timestamp": "20:14-20:44",
+    "time_start_sec": 1214,
+    "time_end_sec": 1244
+  },
+  {
+    "question": "How can matching the right caregiver to a person with dementia improve acceptance of personal care?",
+    "answer": "Personal care, like bathing or dressing, makes people with dementia feel highly vulnerable. If they resist, it helps to look closely at who is providing the care. Agencies and families can use observations to figure out which specific caregiver has built the best rapport and relationship with the person. Sending that trusted individual for delicate tasks makes the person feel safer and drastically reduces resistance.",
+    "timestamp": "20:44-21:20",
+    "time_start_sec": 1244,
+    "time_end_sec": 1280
+  },
+  {
+    "question": "How can adult children rephrase requests to reduce resistance from a parent living with dementia?",
+    "answer": "Pushing a parent with dementia to accept help often makes them push back harder. Instead of saying, \"Mom, you have to let someone help you,\" an adult child can frame the request around their own needs by saying, \"Mom, I am asking you for a huge favor. I am really scared, and I need you to take care of me by letting someone come in.\" This allows the parent to step into their familiar role as the protector, making them willing to accept help for their child's sake rather than feeling forced to admit weakness.",
+    "timestamp": "21:50-23:06",
+    "time_start_sec": 1310,
+    "time_end_sec": 1386
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "question": "What kinds of tasks are included in the Mini-Mental State Exam, the memory test often used when checking someone for dementia?",
+    "answer": "The Mini-Mental State Exam (sometimes called the \"Folstein\") is a 30-question paper-and-pencil test. It starts with about ten questions about time and place — knowing the date and where you are. Then you're asked to remember three words and repeat them back, and later, after a distraction, recall those same three words again. There's a math task called \"serial sevens\" (start at 100 and subtract seven, five times) or spelling the word \"world\" backward. You repeat a phrase like \"no ifs, ands, or buts,\" copy a drawing of two overlapping five-sided shapes (pentagons), follow a three-step instruction such as taking a piece of paper, folding it, and putting it on the floor, and write any complete sentence. Even a short one like \"Jesus wept.\" counts — the point is simply whether you can write a sentence. Knowing what's coming can make the appointment feel less mysterious for both of you.",
+    "timestamp": "1:07-2:25",
+    "time_start_sec": 67,
+    "time_end_sec": 145
+  },
+  {
+    "question": "Why might an older adult score well on the Mini-Mental State Exam even when family members are seeing real problems at home?",
+    "answer": "Two things get in the way. First, people learn this test — they've taken it before and remember the answers. Second, the test turns out to be better at picking up how much schooling someone had and whether they grew up in a rich, enriched environment or a deprived one than at catching the earliest signs of dementia. On top of that, being tested feels important, so the brain rallies and gives everything it has. That means a decent score doesn't cancel out what you're noticing day to day. Your observations still matter, and it's worth sharing them rather than assuming the score settles the question.",
+    "timestamp": "2:25-3:03",
+    "time_start_sec": 145,
+    "time_end_sec": 183
+  },
+  {
+    "question": "Why is drawing a clock becoming a less useful dementia screening task, and what is the \"trail making\" task used instead?",
+    "answer": "Clock-drawing depends on familiarity with round clocks — hands, numbers, clockwise and counterclockwise. Younger generations grow up with digital watches and phones, so analog clocks aren't common anymore and the task loses fairness over time. What clinicians really want to see is whether someone can place items correctly in different areas of a space and use their full visual-perceptual ability (how the eyes and brain take in and organize what they see). One replacement is \"trail making\": numbers and letters sit in circles scattered across a page, and you draw a line connecting them while switching back and forth between categories — 1, A, 2, B, 3, C — within a time limit. It shows how well someone can scan visually and handle a complicated, shifting task.",
+    "timestamp": "3:03-4:09",
+    "time_start_sec": 183,
+    "time_end_sec": 249
+  },
+  {
+    "question": "If a person with possible dementia struggles with the trail making task, what everyday activities should a caregiver watch more closely?",
+    "answer": "Difficulty here points toward tasks that require divided attention — keeping track of several things at once. Specifically, driving, paying bills, and cooking a meal are worth observing, because all three demand juggling multiple steps and details to finish safely. Someone who completes trail making in under two minutes is generally less concerning in those areas, though other checks may still be worthwhile. Remember this is a screen, not proof: it only shifts the odds toward \"probably nothing going on\" or \"possibly something going on.\" Treat it as a gentle signal to pay closer attention, not as a verdict on your loved one.",
+    "timestamp": "4:15-5:14",
+    "time_start_sec": 255,
+    "time_end_sec": 314
+  },
+  {
+    "question": "What is the \"animal fluency\" task, and why do some dementia care specialists like it as a starting screen?",
+    "answer": "Animal fluency simply means asking someone to name as many animals as they can. Evidence shows that doing this activates many different areas of the brain at once, so it gives a broad picture of how things are working. It takes about a minute, which makes it easy to start with. Its biggest strength is comparison over time: if a skilled clinician records a first result — a baseline, meaning your loved one's own personal starting point — later results can be measured against that instead of against strangers' scores. Other paper-and-pencil screens exist too, including the SAGE, the MoCA (a Canadian-developed version), and the SLUMS (the Saint Louis University Mental Status screen).",
+    "timestamp": "5:14-6:00",
+    "time_start_sec": 314,
+    "time_end_sec": 360
+  },
+  {
+    "question": "Why does having a baseline score matter so much when a person with suspected dementia takes a screening test more than once?",
+    "answer": "Screens like the SAGE come in several different forms, so the second time around some items change and the person isn't just repeating memorized answers. These newer screens also put less weight on orientation questions about time and place, which become less helpful for many people as they age. But without a baseline — a recorded first score for that specific person — a single result tells you very little about whether anything has actually changed. Change is the real clue that cognition may be shifting, and comparing scores over time also shows whether that change is happening quickly or slowly. So ask that early results be written down and kept; they're the reference point that makes future tests meaningful.",
+    "timestamp": "6:00-6:57",
+    "time_start_sec": 360,
+    "time_end_sec": 417
+  },
+  {
+    "question": "How can a caregiver tell the difference between a response that suggests depression and one that suggests dementia during a memory screening?",
+    "answer": "Listen to the flavor of the struggle. When someone says things like \"This is hard, I can't, you don't understand, I'm just not up to it right now, I know I should but I can't,\" that kind of discouraged, self-critical response actually points more toward depression than toward dementia. Someone experienced with these screens can read a lot from that difference. For everyone else, it's a reminder to use these tools carefully: they are meant to screen — to flag who might need a closer look — not to serve as a full evaluation that pinpoints exactly what is and isn't working in the brain. If you hear that hopeless tone, bring it up with the clinician; it's useful information, not a failure on anyone's part.",
+    "timestamp": "7:04-7:30",
+    "time_start_sec": 424,
+    "time_end_sec": 450
+  },
+  {
+    "question": "How should a caregiver bring up a doctor's visit with a parent who may have dementia, without upsetting them?",
+    "answer": "Avoid announcing it as a dementia test. Saying \"Dad, we're taking you to the doctor for a dementia test\" or \"Mom, I think you have dementia\" is not the way to open the conversation. Part of the reason is protective: when someone senses that failing will make people think things about them, the brain pours everything it has into performing well — sometimes so much that there's nothing left afterward for ordinary tasks like getting home safely. Instead, reach out ahead of time to someone knowledgeable and ask how to approach the visit tactfully and sensitively. There are videos, webinars, and real people you can talk with about how to help someone who doesn't want to go to the doctor. Talking through your concerns first also helps confirm that what you're seeing is what you think it is, and that the plan comes together rather than falls apart.",
+    "timestamp": "8:09-9:22",
+    "time_start_sec": 489,
+    "time_end_sec": 562
+  }
+]

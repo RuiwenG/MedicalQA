@@ -40,8 +40,9 @@ ENDPOINTS = {"openrouter": "https://openrouter.ai/api/v1", "huggingface": "https
 THINKING = {"openrouter": "openrouter", "dashscope": "dashscope"}
 MAIN = REPO / "SingleQA" / "main.py"
 BASES = {"Master": range(1, 11), "Teepa": range(1, 16)}
-# Expansion sets: one folder per playlist, videos listed in the root CSV.
-for _base, _sheet in {"FTD": "ftd.csv", "GEMS": "gems.csv", "ODJ": "odj.csv", "SUP": "sup.csv"}.items():
+# Expansion sets (one folder per playlist) and the training set, videos listed in the root CSV.
+for _base, _sheet in {"FTD": "ftd.csv", "GEMS": "gems.csv", "ODJ": "odj.csv", "SUP": "sup.csv",
+                      "Train": "train.csv"}.items():
     if (REPO / _sheet).exists():
         with open(REPO / _sheet, newline="", encoding="utf-8") as _f:
             BASES[_base] = [int(r["index"]) for r in csv.DictReader(_f)]

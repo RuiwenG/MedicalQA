@@ -1,0 +1,37 @@
+[
+  {
+    "question": "How can a dementia caregiver tell if online information about dementia is trustworthy or just an advertisement?",
+    "answer": "It is completely normal to feel confused by what you read online, because many things are designed to look like real news articles but are actually ads. To protect yourself and your loved one, try reading between the lines. Check if the \"article\" links back to a real scientific study or just features paid testimonials from a few people. Also, pay close attention to whether the research was done on humans or animals like mice, because headlines often leave that important detail out. Taking a moment to double-check these details can save you from falling for misleading claims.",
+    "timestamp": "1:04-2:16",
+    "time_start_sec": 64,
+    "time_end_sec": 136
+  },
+  {
+    "question": "Why should a dementia caregiver be cautious about using AI tools to search for dementia advice?",
+    "answer": "Artificial intelligence (AI) programs are designed to fill in gaps when you ask a question, but they do not always provide facts. Instead, AI might simply sweep the internet and gather whatever matches your search terms, including false information. Sometimes, the truth is buried deep below the surface, forcing you to spend hours digging to figure out what is real. Because AI responds to your interests rather than verified science, it is safer to rely on trusted human experts or established medical websites for guidance.",
+    "timestamp": "2:16-3:13",
+    "time_start_sec": 136,
+    "time_end_sec": 193
+  },
+  {
+    "question": "What risks do brain supplement advertisements pose to a person living with dementia?",
+    "answer": "Brain supplement ads can be very scary and frustrating for caregivers who just want to help their loved ones. Many of these supplements contain hidden ingredients, such as excessive amounts of caffeine. While a burst of caffeine might temporarily make someone feel more focused, it usually leads to a serious energy crash later on. Furthermore, because these products are sold as supplements and not as medical treatments, they do not require approval from the FDA (the Food and Drug Administration, the government agency that ensures medicines are safe). This means companies can make bold promises without proving them, which could even interfere with medications your loved one is already taking.",
+    "timestamp": "3:18-4:27",
+    "time_start_sec": 198,
+    "time_end_sec": 267
+  },
+  {
+    "question": "What should a dementia caregiver do if they see a fake video of a trusted expert recommending a product?",
+    "answer": "Scammers have become incredibly skilled at creating fake videos using artificial images and altered audio. They may take a real video of a trusted dementia expert and change the words on the screen or the voiceover to sell a harmful product. If you see a familiar face suddenly selling a miracle cure, please pause and be careful. Managing these scams is exhausting for caregivers trying to keep their families safe. Always go directly to the expert's official website to verify if they actually recommend anything, and remember that genuine professionals will not push unverified products on you.",
+    "timestamp": "4: 37-5:18",
+    "time_start_sec": 277,
+    "time_end_sec": 318
+  },
+  {
+    "question": "Where can a dementia caregiver find reliable support instead of trusting confusing internet searches?",
+    "answer": "When the internet feels overwhelming, the best step is to connect with a real, live person. Pick up the phone and call your doctor or reach out to a reliable, established source for dementia care. A good professional will not overwhelm you with endless information or try to sell you something. Instead, they will listen to exactly what you and your family are experiencing right now, and offer just one or two manageable suggestions tailored to your specific situation. Having a real conversation takes the pressure off you and keeps the advice safe and contained.",
+    "timestamp": "5: 18-6:01",
+    "time_start_sec": 318,
+    "time_end_sec": 361
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "question": "Why should a dementia caregiver create an account on the Teepa Snow website?",
+    "answer": "Creating an account allows a dementia caregiver to buy products, attend webinars, access past purchases, post comments in the online journal, and connect with resources to get help with specific issues. Having an account makes it much easier to use all the support tools available.",
+    "timestamp": "1:00-1:45",
+    "time_start_sec": 60,
+    "time_end_sec": 105
+  },
+  {
+    "question": "What is the easiest way for a dementia caregiver to set up an account on the Teepa Snow website?",
+    "answer": "The easiest way is to create the account first before trying to buy anything or register for an event. Setting up the account ahead of time avoids extra steps during checkout. It only takes a few seconds, and once the account is made, everything else becomes much simpler.",
+    "timestamp": "2:05-3:02",
+    "time_start_sec": 125,
+    "time_end_sec": 182
+  },
+  {
+    "question": "Why is it important for a dementia caregiver to double-check their email address when creating a website account?",
+    "answer": "The email address is the unique identifier the system uses, meaning a person can only have one email connected to their account. Typos—like typing \".old\" instead of \".com\"—are the most common mistake people make. A typo can delay setting up the account by a day or two while staff manually fixes it. Double-checking saves time and frustration, allowing the caregiver to receive the password setup email immediately.",
+    "timestamp": "3:10-4:51",
+    "time_start_sec": 190,
+    "time_end_sec": 291
+  },
+  {
+    "question": "What is reCAPTCHA and why does a dementia caregiver need to use it when making an account?",
+    "answer": "ReCAPTCHA is a security tool used on websites to prove that a real human, rather than an automated computer program (called a bot), is creating the account. Sometimes it asks you to read distorted letters or identify pictures. If the image is hard to read, there is usually a button to refresh it and get a new one. Interestingly, typing those characters also helps an international project digitize physical books into digital formats.",
+    "timestamp": "5:31-7:01",
+    "time_start_sec": 331,
+    "time_end_sec": 421
+  },
+  {
+    "question": "How does a dementia caregiver know if they are successfully logged into the Teepa Snow website?",
+    "answer": "When a dementia caregiver visits the website and is successfully logged in, the site will display a \"log out\" button. Seeing this \"log out\" option is the clear indicator that the account is active and the caregiver can safely access personal information, courses, and menus.",
+    "timestamp": "12:33-12:44",
+    "time_start_sec": 753,
+    "time_end_sec": 764
+  },
+  {
+    "question": "Where can a dementia caregiver find previously purchased videos, courses, or recorded webinars on the website?",
+    "answer": "After logging in, a dementia caregiver can click on the \"member menu\" and go to the \"dashboard.\" The dashboard acts as a central hub where caregivers can view order history, access purchased online videos, review recorded webinars, and revisit any educational courses they have bought.",
+    "timestamp": "12:48-13:36",
+    "time_start_sec": 768,
+    "time_end_sec": 816
+  },
+  {
+    "question": "Does a dementia caregiver need a username and account to attend free virtual events?",
+    "answer": "Yes, even for free events, a dementia caregiver must create an account and have a username. Once the account is created, attending future events or accessing materials becomes very easy because the system already recognizes the caregiver.",
+    "timestamp": "11:58-12:24",
+    "time_start_sec": 718,
+    "time_end_sec": 744
+  },
+  {
+    "question": "How can a dementia caregiver avoid retyping their name and email when registering for an event?",
+    "answer": "When checking out after adding an event to the shopping cart, the customer details appear first. At the bottom of that section, there is a small button labeled \"copy from billing details.\" Clicking this button automatically fills in the name and email address so the caregiver does not have to type the information again. After that, simply clicking \"continue to checkout\" finishes the registration.",
+    "timestamp": "9:27-10:03",
+    "time_start_sec": 567,
+    "time_end_sec": 603
+  },
+  {
+    "question": "What emails should a dementia caregiver expect after registering for a virtual event?",
+    "answer": "After placing an order for an event, a dementia caregiver will receive a confirmation email acknowledging the purchase. In addition to that, the caregiver will receive a separate email containing the Zoom link needed to actually join the virtual event. Keeping an eye out for both ensures nothing is missed.",
+    "timestamp": "10:03-10:17",
+    "time_start_sec": 603,
+    "time_end_sec": 617
+  },
+  {
+    "question": "How can a dementia caregiver find local support professionals near their home using the website?",
+    "answer": "Under the \"About\" section of the website, there is a feature designed to help dementia caregivers locate trained individuals in their local community. By simply typing in a zip code, the website generates a list of nearby professionals who understand Teepa Snow's Positive Approach to Care, making it easier to find hands-on help close to home.",
+    "timestamp": "11:20-11:48",
+    "time_start_sec": 680,
+    "time_end_sec": 708
+  },
+  {
+    "question": "How can a dementia caregiver ask a specific care question, such as how to help a loved one declutter?",
+    "answer": "There are several helpful ways to get answers. A caregiver can look for the red telephone icon on the website to sign up for a free 30-minute consultation with a team member, though scheduling this takes a day or two. Alternatively, the caregiver can use the live chat feature to talk directly to a real person when staff members are online. Joining the \"Ask Teepa Anything\" group is another excellent way to seek expert advice.",
+    "timestamp": "15:29-16:51",
+    "time_start_sec": 929,
+    "time_end_sec": 1011
+  },
+  {
+    "question": "What should a dementia caregiver do if they are experiencing a crisis and need immediate help?",
+    "answer": "If a dementia caregiver is facing an urgent crisis, signing up for a scheduled 30-minute consultation is not the right choice, because it takes a day or two to arrange. Instead, the caregiver should use the live chat feature on the website to try to reach someone quickly. While the chat team is not available 24 hours a day, 7 days a week, they aim to respond within a day, which is faster than waiting for a formal consultation appointment.",
+    "timestamp": "16:52-17:12",
+    "time_start_sec": 1012,
+    "time_end_sec": 1032
+  }
+]

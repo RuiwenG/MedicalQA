@@ -1,0 +1,72 @@
+[
+  {
+    "question": "When a dementia caregiver searches online for information about dementia, why should hearing the same claim over and over not be taken as proof that it's true?",
+    "answer": "Because some people will say almost anything to get money, attention, or clicks. Outrageous claims get noticed, so they get repeated — and when enough voices repeat something, our minds start thinking, \"Well, maybe it is true.\" Claims like \"honey and cinnamon cure dementia\" or \"people in Israel don't get dementia\" are simply not true, even though they spread widely. Hearing something often is not the same as it being accurate. Even the idea of \"blue zones\" — places where people tend to live longer, healthier lives — means less dementia there, not no dementia. So if a claim keeps showing up in your feed, treat that as a reason to check it against sources you trust, not as evidence.",
+    "timestamp": "0:42-1:47",
+    "time_start_sec": 42,
+    "time_end_sec": 107
+  },
+  {
+    "question": "What kinds of wording should make a dementia caregiver pause before trusting advice about dementia care?",
+    "answer": "Watch for extreme, absolute language — words like \"never,\" \"always,\" \"she has to,\" \"he shouldn't.\" That kind of exaggeration usually signals a rigid, inflexible position that is hard to shift or adjust, rather than careful thinking. Dementia involves brain changes with many contributing factors (it is \"multifactorial\"), so it isn't going to have one quick fix. Be especially careful when advice is delivered in a confident, factual tone but is really one person's opinion. If a message promises certainty about something as complex as dementia, slow down and look for more balanced information.",
+    "timestamp": "1:47-2:23",
+    "time_start_sec": 107,
+    "time_end_sec": 143
+  },
+  {
+    "question": "If an AI tool shows several articles or links under its answer about dementia, does that mean those sources prove the answer is correct?",
+    "answer": "Not necessarily. Five articles can all trace back to a single research study — and that study may itself have been reviewing other studies or older articles, or drawing on work from twenty years ago, before some conditions were even recognized as distinct forms of dementia. Also, a link listed under an answer may only be *related* to the statement; being related is not the same as supporting it. A small reference marker, or a \"+2\" showing three references, tells you the sources touch the topic, not that they confirm what was said. Open the sources yourself and see what they actually claim.",
+    "timestamp": "2:23-2:54",
+    "time_start_sec": 143,
+    "time_end_sec": 174
+  },
+  {
+    "question": "What does it mean when people say an AI chatbot \"hallucinates,\" and how is that different from hallucinations in a person living with dementia?",
+    "answer": "In the AI world, \"hallucination\" means the program makes things up — it produces information that isn't real. In dementia care, the closer word for making things up to fill gaps is \"confabulation.\" The terms overlap in meaning but belong to different fields, so it helps to check what a word means in the context you're reading. It's also worth knowing that these tools are built to please you: they aim to give you what you want and keep you satisfied. That's another reason to verify anything important rather than accept it because it sounded helpful.",
+    "timestamp": "2:54-3:36",
+    "time_start_sec": 174,
+    "time_end_sec": 216
+  },
+  {
+    "question": "Why does an AI chatbot repeat a dementia caregiver's question back before answering, and what should the caregiver keep in mind about that?",
+    "answer": "Repeating your question back — \"So what I hear you saying is… is that right?\" — is called reflective listening, and these tools are very good at it. It feels attentive and understanding, which makes you more likely to stay engaged in the conversation. Notice that it often isn't giving you a direct answer; instead it says, \"If you're looking for this, here are a couple of thoughts,\" then offers \"this is what people are saying.\" Feeling heard is pleasant, but it isn't the same as getting reliable information. Enjoy the ease of it while still checking the substance of what you're told.",
+    "timestamp": "3:27-4:06",
+    "time_start_sec": 207,
+    "time_end_sec": 246
+  },
+  {
+    "question": "What happened when the question \"Can coffee prevent dementia?\" was put to an AI tool, and what does that show dementia caregivers about vague health claims?",
+    "answer": "The tool first said coffee can't actually prevent dementia — but then went on to say it can reduce your risk \"substantially,\" a word that sounds impressive without telling you how much. When the question was narrowed to vascular dementia (dementia linked to problems with blood flow in the brain), the answer changed again: it said there is evidence coffee reduces risk, and even gave specific amounts to drink. That progression is what makes people vulnerable — a broad claim softens into a confident-sounding prescription. If an answer uses fuzzy words like \"substantially,\" or hands you a dosage, ask exactly what that means and check it before changing anything.",
+    "timestamp": "4:31-6:00",
+    "time_start_sec": 271,
+    "time_end_sec": 360
+  },
+  {
+    "question": "How can a dementia caregiver check whether the sources behind an online answer about dementia are trustworthy?",
+    "answer": "Make it a habit to open the little source links at the bottom of an answer and look at where they lead. Established institutions such as the National Institutes of Health and the National Institute on Aging are examples of places worth checking. Some newspapers hold their reporters — especially investigative reporters — to standards and list references you can follow yourself, so those articles deserve more attention than unsourced posts. When the trail leads somewhere solid, that's a sign there may be enough evidence to look deeper. And notice your own motivation: it feels good to learn that something you already do, like your morning coffee, is helpful, because then nothing has to change. That wish is completely human — just don't let it replace verification.",
+    "timestamp": "6:00-6:56",
+    "time_start_sec": 360,
+    "time_end_sec": 416
+  },
+  {
+    "question": "What practical steps can a dementia caregiver take to avoid accidentally clicking ads or fake videos while reading online?",
+    "answer": "When a new page opens, wait a few seconds before clicking anything. Ads and buttons are deliberately placed where people commonly click — pages can track where users tap — so an eager click often lands you on an ad, a video, or a deepfake (a fabricated video made to look like a real person saying something). Once you're pulled in, the \"X\" to close it may not appear right away, so give it time, look carefully, and pay close attention. If you can't find the exit, it's fine to call someone else over and ask, \"Do you think this is the exit button?\" Ad-blocking tools can also reduce or eliminate these interruptions. Getting caught by a well-placed button isn't carelessness on your part; the placement is engineered.",
+    "timestamp": "6:56-8:37",
+    "time_start_sec": 416,
+    "time_end_sec": 517
+  },
+  {
+    "question": "Why is endless scrolling so hard to stop, and what can a dementia caregiver do to break the pull of it?",
+    "answer": "Scrolling is designed to keep you scrolling. It runs on dopamine — a brain chemical tied to anticipation, the \"ooh, what's next?\" feeling. Content gets chopped into segments and paused (\"want more? click the button\"), much like a slot machine urging one more try for the jackpot, so you keep waiting for the payoff. Stories get dragged out on purpose. The counter-move is simple: pause, look away, step back for a moment, then ask yourself, \"Okay, what has this actually told me so far?\" You're allowed to abandon a story halfway, even with that nagging feeling that you missed the ending — you have things to do. This matters even more for someone living with brain changes who is losing the ability to let go and disengage; that difficulty is exactly what these systems count on.",
+    "timestamp": "8:37-10:07",
+    "time_start_sec": 517,
+    "time_end_sec": 607
+  },
+  {
+    "question": "If a dementia caregiver has asked an AI tool the same question five times and still isn't satisfied, what is the recommended next step?",
+    "answer": "Stop repeating and hand it over to a person. After about five rounds of the same question, it's reasonable to say, \"It may be worthwhile for you to talk to somebody who's more knowledgeable than I am\" — someone who can think outside the box or inside the box with you. That's what people are for. Alongside that, a few habits help: know a handful of genuinely reliable sources; notice whether the answer you're getting is simply the one you wanted to hear; back up and rephrase your question different ways to see whether the information stays consistent or shifts with your wording (small word changes can produce fairly significant shifts); and if something feels off, ask someone you truly trust instead of continuing down the rabbit hole. AI does have a place, and clear limits can be set around it — but caution and a trusted human check-in protect both you and the person you care for.",
+    "timestamp": "10:07-12:32",
+    "time_start_sec": 607,
+    "time_end_sec": 752
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "approach": "SingleAgent (SingleQA), prompt v3",
+  "model": "qwen3.8-max",
+  "backend": "api",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "model_path": null,
+  "dtype": null,
+  "provider": {
+    "order": null,
+    "quantizations": null,
+    "allow_fallbacks": false
+  },
+  "prompt_version": "v3",
+  "prompt_format": "labels",
+  "prompt_format_note": "original format line",
+  "generated_utc": "2026-11-30T01:55:51Z",
+  "seed": 42,
+  "thinking": "disabled (enable_thinking=false, Alibaba Model Studio)",
+  "videos": [
+    {
+      "base": "Master",
+      "id": 1,
+      "version": "v3",
+      "status": "skipped",
+      "pairs": 15,
+      "expected": 15
+    },
+    {
+      "base": "Master",
+      "id": 2,
+      "version": "v3",
+      "status": "ok",
+      "pairs": 9,
+      "expected": 9
+    },
+    {
+      "base": "Master",
+      "id": 3,
+      "version": "v3",
+      "status": "ok",
+      "pairs": 8,
+      "expected": 8
+    },
+    {
+      "base": "Master",
+      "id": 4,
+      "version": "v3",
+      "status": "ok",
+      "pairs": 10,
+      "expected": 10
+    },
+    {
+      "base": "Master",
+      "id": 5,
+      "version": "v3",
+      "status": "ok",
+      "pairs": 9,
+      "expected": 9
+    },
+    {
+      "base": "Master",
+      "id": 6,
+      "version": "v3",
+      "status": "ok",
+      "pairs": 11,
+      "expected": 11
+    },
+    {
+      "base": "Master",
+      "id": 7,
+      "version": "v3",
+      "status": "ok",
+      "pairs": 9,
+      "expected": 9
+    },
+    {
+      "base": "Master",
+      "id": 8,
+      "version": "v3",
+      "status": "ok",
+      "pairs": 11,
+      "expected": 11
+    },
+    {
+      "base": "Master",
+      "id": 9,
+      "version": "v3",
+      "status": "ok",
+      "pairs": 13,
+      "expected": 13
+    },
+    {
+      "base": "Master",
+      "id": 10,
+      "version": "v3",
+      "status": "ok",
+      "pairs": 4,
+      "expected": 4
+    }
+  ]
+}

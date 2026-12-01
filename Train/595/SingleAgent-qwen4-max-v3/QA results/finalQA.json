@@ -1,0 +1,65 @@
+[
+  {
+    "question": "Why does a person living with dementia sometimes wake up fully alert after only a couple of hours of sleep and act like it's morning?",
+    "answer": "Dementia can scramble the body's internal clock, so instead of moving smoothly from one sleep cycle into the next, the person comes all the way awake after just one cycle. To them, it genuinely feels like a full night has passed — they may believe 11 at night is 11 in the morning and be ready for lunch and to start the day. The same thing can happen after an afternoon nap: they wake up thinking it's breakfast time again. This isn't stubbornness or confusion they can simply correct; their sense of time no longer matches yours, which is why these moments can turn into arguments. Knowing that the mismatch is caused by brain change can help you respond with patience rather than frustration.",
+    "timestamp": "5:41-7:09",
+    "time_start_sec": 341,
+    "time_end_sec": 429
+  },
+  {
+    "question": "What exactly is a \"circadian rhythm,\" and how much sleep do people actually need within it?",
+    "answer": "A circadian rhythm is the built-in 24-hour clock that all human beings run on. Within that 24-hour window, we normally need somewhere between six and eight hours of sleep — a period when we shut down our awareness of the outside world so the body and brain can focus inward. No one gets extra hours beyond that 24-day window; the clock is fixed. Even healthy brains resist changes to this pattern — for example, adjusting to daylight saving time can take about two weeks. Understanding that everyone is wired to this rhythm helps explain why sleep disruptions in dementia are so hard to simply \"reset.\"",
+    "timestamp": "1:16-2:06",
+    "time_start_sec": 76,
+    "time_end_sec": 126
+  },
+  {
+    "question": "What important work does the brain do during sleep, especially during REM sleep?",
+    "answer": "During sleep, the brain does essential \"housekeeping\" — sorting through everything that came in over the last 24 hours, deciding what to keep and what to discard, and reorganizing memories. The deepest part of this process happens during REM sleep (REM stands for rapid eye movement — the dream stage of sleep), which tends to come in longer stretches in the early morning right before waking. During REM, the body is temporarily paralyzed so we don't physically act out our dreams. This sorting isn't logical thinking — it's more like emptying mental trash cans and checking whether anything is worth keeping. Without this nightly cleanup, the brain isn't refreshed and ready to take in a new day.",
+    "timestamp": "2:06-4:34",
+    "time_start_sec": 126,
+    "time_end_sec": 274
+  },
+  {
+    "question": "How does dementia change a person's sleep patterns compared to how they used to sleep?",
+    "answer": "With certain types of dementia, disrupted sleep is actually a hallmark sign. The person may not be able to reach REM sleep at all — the deep dreaming stage where the brain sorts and clears information. They might lie awake for days, unable to sleep at night but sleeping during the day instead. As dementia progresses, some people need far more sleep overall because their brain and body require extra energy just to get ready for another day, leaving them able to stay awake only for short windows. These dramatic changes can also signal that the dementia is actively progressing, or that depression or anxiety alongside dementia is interfering with sleep. Recognizing these shifts as part of the condition — not willful behavior — can ease a caregiver's worry and guide more compassionate responses.",
+    "timestamp": "4:34-5:41",
+    "time_start_sec": 274,
+    "time_end_sec": 341
+  },
+  {
+    "question": "When a person with dementia keeps asking \"What time is it?\", what might they really be communicating?",
+    "answer": "Rather than pointing to a clock and expecting them to read it, try to understand the feeling behind the question. Often the person can't interpret a clock face anymore, or doesn't even notice it's there. The real message underneath is usually one of three things: they're bored and have nothing to do, they think something is about to happen and want to be ready, or they feel anxious about being late. Asking gently — \"Is there something you need to do?\" or \"Are you waiting for something?\" — addresses the actual concern. People ask about time when something isn't working for them or when they don't have a meaningful way to fill it. Responding to that underlying need is far more helpful than repeating what the clock says.",
+    "timestamp": "7:09-8:46",
+    "time_start_sec": 429,
+    "time_end_sec": 526
+  },
+  {
+    "question": "Why might a person with dementia insist that a visitor is late, even when the visit already happened days ago?",
+    "answer": "Some people who were always very time-oriented in life hold tightly to specific times within a day, even as dementia makes it impossible to track which day it actually is. For example, they may remember \"she said she'd come at 2:30\" — but that promise was made three days ago, and the visit already happened. Their brain can still latch onto the time-of-day detail while losing the ability to place events in sequence across days. It can feel like the same day repeating over and over. Understanding this split — holding onto clock-time but losing calendar-time — helps caregivers respond with gentle reassurance rather than correction that may only cause distress.",
+    "timestamp": "8:23-9:08",
+    "time_start_sec": 503,
+    "time_end_sec": 548
+  },
+  {
+    "question": "If a person with dementia is sleeping well but on a completely different schedule than mine, what should I do?",
+    "answer": "If the person is actually getting good sleep — just at hours that don't match your own — consider letting them keep that schedule rather than forcing a change. Trying to switch someone back to a \"normal\" sleep cycle may or may not work. Instead, arrange for someone to be with them during their waking hours so they can eat, engage in activities, and enjoy things that give them value and purpose. The priority is that they're rested and meaningfully occupied when awake, not that their schedule mirrors yours. This approach reduces conflict and respects the reality of their changed brain.",
+    "timestamp": "9:08-9:43",
+    "time_start_sec": 548,
+    "time_end_sec": 583
+  },
+  {
+    "question": "What should I check if a person with dementia suddenly starts sleeping much longer hours than usual?",
+    "answer": "Investigate whether something is draining their system. Check for a urinary tract infection (an infection in the bladder or urinary system that can cause fatigue and confusion), dehydration, or whether the daytime routine includes too many activities packed together that exhaust them. It's also possible the longer sleep is simply a pattern that now works for their changing brain. Ruling out treatable physical causes first gives you peace of mind and ensures nothing fixable is being missed. If medical issues are cleared and the extra rest seems to suit them, it may be okay to accept the new pattern.",
+    "timestamp": "9:43-10:07",
+    "time_start_sec": 583,
+    "time_end_sec": 607
+  },
+  {
+    "question": "Why won't a person with dementia fall asleep even when they seem tired, and what can I do about it?",
+    "answer": "We only sleep when we feel safe — that's true for everyone, and it's especially important for someone whose brain is struggling to make sense of the environment. If the person can't sleep at all, focus on creating a healthy sleep environment where they feel comfortable and secure enough to let their guard down. Think about what might be making them feel unsafe or unsettled — noise, unfamiliar surroundings, discomfort, or anxiety — and address those barriers. The goal isn't to force sleep but to remove whatever is preventing the natural feeling of safety that allows sleep to come.",
+    "timestamp": "10:07-10:17",
+    "time_start_sec": 607,
+    "time_end_sec": 617
+  }
+]

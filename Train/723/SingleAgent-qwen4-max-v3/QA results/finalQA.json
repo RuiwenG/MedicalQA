@@ -1,0 +1,65 @@
+[
+  {
+    "question": "When a family notices memory changes in someone they care for, what is the difference between \"dementia\" and \"Alzheimer's disease\"?",
+    "answer": "Dementia is an umbrella word — it describes symptoms, not one single illness. Alzheimer's disease is a specific diagnosis in itself, and it is only one of many conditions that fall under dementia. Others include Parkinson's disease, Huntington's disease, frontotemporal dementia and Lewy body dementia. Knowing this can take some pressure off you: hearing the word \"dementia\" does not automatically mean Alzheimer's, and there are many other dementias that deserve the same careful attention and study.",
+    "timestamp": "6:37-7:46",
+    "time_start_sec": 397,
+    "time_end_sec": 466
+  },
+  {
+    "question": "If a person starts complaining about memory loss, what will a doctor usually check first?",
+    "answer": "Before looking at brain diseases, the clinician tries to rule out simpler causes. That usually means checking whether a vitamin deficiency (not having enough of a needed vitamin) is playing a role, and often ordering an MRI — a detailed picture scan of the brain — to rule out a mass or other structural problem. Only after those basic possibilities are ruled out does the team start asking whether amyloid plaque or tau plaque is involved and how far things have progressed. So a first appointment full of \"basic\" tests is normal and expected, not a sign that anyone is dismissing your concerns.",
+    "timestamp": "8:02-8:58",
+    "time_start_sec": 482,
+    "time_end_sec": 538
+  },
+  {
+    "question": "Why does a person with memory problems go through so many different tests instead of just one?",
+    "answer": "Because memory loss has many possible causes, and no single test can sort them all out. Cognitive tests (thinking and memory tasks) play a big role, but they are combined with other checks to see whether the memory loss relates to Alzheimer's disease, Parkinson's disease, Huntington's disease, frontotemporal dementia, Lewy body dementia, a vitamin deficiency, or a structural issue in the brain. It is a wide spectrum, and several rigorous tests together are what allow an accurate diagnosis — which matters because an accurate diagnosis is what allows the right treatment. Waiting through this process is frustrating, but each piece has its own job.",
+    "timestamp": "8:58-9:52",
+    "time_start_sec": 538,
+    "time_end_sec": 592
+  },
+  {
+    "question": "What do amyloid PET scans and tau PET scans actually show about a living person's brain?",
+    "answer": "This kind of imaging lets us look inside a brain that is alive and better understand what is happening chemically in there. The current focus is on beta amyloid plaque and tau pathology — abnormal protein build-ups linked to the development of Alzheimer's disease — and on where these scans fit in the clinical pathway for Alzheimer's and other neurological disorders. The tracers used in the scans are taken up in different regions of the brain, which helps when doctors are sorting one diagnosis from another. Just as important, families deserve to understand what imaging can and cannot do, and what it may or may not be able to do as we learn more.",
+    "timestamp": "2:39-4:22",
+    "time_start_sec": 159,
+    "time_end_sec": 262
+  },
+  {
+    "question": "Does finding chemical changes like amyloid or tau in the brain always match what a person can still do day to day?",
+    "answer": "Not in a simple one-to-one way. Having different things happening chemically in the brain does not always translate directly into what a person can or cannot do — getting dressed, managing their body and their day, or driving a car. It is related, but there are gaps in the middle that researchers are still working to figure out. That is worth holding onto: a scan result alone does not tell you everything about your loved one's abilities, and their everyday functioning still needs to be looked at on its own.",
+    "timestamp": "5:40-6:37",
+    "time_start_sec": 340,
+    "time_end_sec": 397
+  },
+  {
+    "question": "How should a caregiver interpret a low score on a cognitive test like the Mini-Mental, animal fluency, or a neuropsychological evaluation?",
+    "answer": "A test score is only part of the picture. Alongside the score, the key question is: how is this affecting the person's life? Test results do not always line up neatly with real-world ability — sometimes people surprise us by doing better than expected. The working definition of dementia is not being able to live your life the way you were living it because of cognitive impairment (trouble with thinking and memory). None of this undermines cognitive testing; each type of test plays its own unique role in the diagnostic pathway. Your observations about daily life belong in that conversation too.",
+    "timestamp": "9:52-11:15",
+    "time_start_sec": 592,
+    "time_end_sec": 675
+  },
+  {
+    "question": "Could memory trouble be something other than dementia, such as normal aging or mood problems?",
+    "answer": "Yes. Memory loss is not automatically caused by a dementia — it can very well be age-related memory loss. Depression, anxiety, stress and sleep were also raised as factors, along with the general idea that our lifestyles can matter. This is reassuring rather than dismissive: it means forgetfulness deserves a proper look rather than an assumption. Bringing up mood, stress, sleep and daily habits with the clinician is a reasonable and useful thing for you to do.",
+    "timestamp": "11:07-12:09",
+    "time_start_sec": 667,
+    "time_end_sec": 729
+  },
+  {
+    "question": "Why would a family want brain imaging even if the result would not change the treatment right now?",
+    "answer": "Historically, PET scans were often not reimbursed (paid for) by Medicare and some other insurers, partly because of the attitude: \"What are you going to do differently with the result?\" But for many families, knowing what is going on in the brain — where the damage is and where the functioning areas are — genuinely feels different from facing a black box you cannot see inside. That knowledge can help people live day to day with these conditions. Wanting answers for their own sake is a valid wish, not an unreasonable demand.",
+    "timestamp": "12:09-13:25",
+    "time_start_sec": 729,
+    "time_end_sec": 805
+  },
+  {
+    "question": "If brain imaging is not covered by insurance, what options exist for getting it, and what is being done about access?",
+    "answer": "Head imaging can be expensive, and limited reimbursement makes access hard, so there is heavy reliance on clinical research studies for now. Some studies — such as the New IDEAS study sponsored by the American College of Radiology, among others — allow patients to receive a reimbursed baseline amyloid image, giving them that starting answer. At the same time, there is extensive research into blood-based biomarkers (measurable signs of disease found in a blood sample); we are closer than we were yesterday to knowing what role they will play, and something more affordable could help decide who still needs a scan. Meanwhile, caregivers, patients, clinicians and researchers are encouraged to keep raising their voices with policy makers so patients are not deprived of access to what already exists. Asking the care team about available studies is a practical step you can take.",
+    "timestamp": "13:25-16:13",
+    "time_start_sec": 805,
+    "time_end_sec": 973
+  }
+]

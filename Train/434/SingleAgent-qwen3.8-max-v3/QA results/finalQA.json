@@ -1,0 +1,58 @@
+[
+  {
+    "question": "Why might wearable airbags designed to protect a person with dementia during falls cause unexpected distress?",
+    "answer": "While the idea of an airbag deploying to cushion a fall sounds protective, the sudden inflation can startle and deeply agitate a person living with dementia. Instead of feeling safe, the person may panic and wonder what is happening to their body. A much calmer approach is having a familiar care partner walk alongside them, staying aware of any loss of balance, and gently offering physical support before a fall happens. Human presence provides comfort that technology cannot replace.",
+    "timestamp": "2:33-3:04",
+    "time_start_sec": 153,
+    "time_end_sec": 184
+  },
+  {
+    "question": "Why are robots generally unable to safely assist a person whose brain is changing due to dementia?",
+    "answer": "Robots run on fixed computer programs, but dementia causes a person's brain, reactions, and behaviors to change constantly. If a robot tries to help a person put on a shirt sleeve and the person suddenly pulls away or resists, the robot does not know how to adapt because that reaction was not in its programming. A human care partner can instantly read these changes, adjust their approach, and respond with understanding, whereas a machine will always be one step behind the person's needs.",
+    "timestamp": "1:44-2:32",
+    "time_start_sec": 104,
+    "time_end_sec": 152
+  },
+  {
+    "question": "How do tilt-back chairs negatively affect eating safety for a senior with dementia?",
+    "answer": "Tilt-back chairs angle a person backward, which tricks the inner ear (the vestibular system) into feeling like the body is falling. To fight this scary sensation, the person strains forward, often dropping their head toward their chest. When it is time to eat, they may tip their head back with their mouth open out of fear of falling. This unnatural posture makes swallowing very difficult and creates a high risk of aspiration, which means food or liquid accidentally enters the lungs instead of the stomach. Keeping a person upright and comfortable is much safer for meals.",
+    "timestamp": "3:34-4:37",
+    "time_start_sec": 214,
+    "time_end_sec": 277
+  },
+  {
+    "question": "Why does physically restricting movement fail to keep a person with dementia safe?",
+    "answer": "Humans are naturally built to move, and tying someone down or trapping them in restrictive seating does not remove their urge to get up. History shows that when people feel unsafe or confined, they will try to escape—sometimes climbing over bed rails or overturning heavy chairs, which leads to worse injuries. Rather than forcing stillness, it is far better to create safe spaces and daily routines that meet the person's natural need to move, reducing their desire to escape in dangerous ways.",
+    "timestamp": "4:46-5:31",
+    "time_start_sec": 286,
+    "time_end_sec": 331
+  },
+  {
+    "question": "What does restless pacing or constant movement from a person with dementia usually signal to a family caregiver?",
+    "answer": "Constant movement is rarely just \"bad behavior.\" It is usually a clear message that an important need is not being met. The person might be bored, uncomfortable, anxious, or lacking meaningful activity. Instead of viewing the movement as a problem to stop, caregivers can see it as helpful feedback. By exploring what the person truly needs—such as a snack, a walk, or comforting company—the restlessness often decreases naturally.",
+    "timestamp": "5:31-5:48",
+    "time_start_sec": 331,
+    "time_end_sec": 348
+  },
+  {
+    "question": "Why is specialized knowledge more helpful for dementia care than relying solely on medication?",
+    "answer": "Dementia is a highly complex condition that affects every part of a person's life, and there is no single pill that fixes it. Even newer medications carry side effects that require careful attention. Because medicine alone cannot solve daily challenges, families benefit most from gaining awareness, knowledge, and practical caregiving skills. Learning how the disease changes the brain helps caregivers prevent traumatic misunderstandings and respond to confusing moments with confidence rather than fear.",
+    "timestamp": "6:30-7:14",
+    "time_start_sec": 390,
+    "time_end_sec": 434
+  },
+  {
+    "question": "How should a good dementia care professional guide a family caregiver through decision-making?",
+    "answer": "A supportive professional will never force a single solution onto a family. Instead, they act as a guide who explores different options together with the caregiver. They might present two possible approaches, discuss the pros and cons of each, and ask the caregiver which one feels right to try first. The goal is to minimize risks while preserving the person's freedom and dignity, ensuring the family stays in control of the choices made for their loved one.",
+    "timestamp": "7:34-8:49",
+    "time_start_sec": 454,
+    "time_end_sec": 529
+  },
+  {
+    "question": "Can a family member caring for a parent with dementia benefit from formal dementia care training?",
+    "answer": "Yes, absolutely. Formal training is not only for paid professionals. Many family members seek out education because they are exhausted by systems that push them around or give them unhelpful advice. Learning new skills empowers families to become confident leaders in their loved one's care. Even taking small steps—described affectionately as \"baby bites\"—to learn one new technique at a time can make a huge difference. Some families even continue sharing these skills with others after their loved one's journey ends, turning their hard-won experience into a lasting gift for other caregivers.",
+    "timestamp": "9:30-10:16",
+    "time_start_sec": 570,
+    "time_end_sec": 616
+  }
+]

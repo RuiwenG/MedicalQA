@@ -164,7 +164,7 @@ def main():
             by_video.setdefault((p["dataset"], int(p["video"])), []).append(
                 (p["uid"], {"question": p["question"], "answer": p["answer"],
                             "time_start_sec": p.get("t"), "time_end_sec": p.get("te")}, p.get("ts", "model")))
-        for (ds, v), items in sorted(by_video.items(), key=lambda kv: (DATASETS.index(kv[0][0]), kv[0][1])):
+        for (ds, v), items in sorted(by_video.items(), key=lambda kv: ((DATASETS + ["Train"]).index(kv[0][0]), kv[0][1])):
             groups.append((ds, REPO / ds / str(v), items))
 
     result, rows = {}, []
@@ -216,7 +216,7 @@ def main():
               "| Set | Pairs | Median before | Median after | <10s before | <10s after | Longest after "
               "| Clip similarity before | after | Similarity dropped >0.05 |",
               "|---|---|---|---|---|---|---|---|---|---|"]
-    for group, sel in [("All", recs)] + [(ds, [r for uid, d, _, r, _ in rows if d == ds]) for ds in DATASETS]:
+    for group, sel in [("All", recs)] + [(ds, [r for uid, d, _, r, _ in rows if d == ds]) for ds in DATASETS + ["Train"]]:
         if sel:
             n, mb, ma, sb, sa, mx, simb, sima, drop = summary(sel)
             report.append(f"| {group} | {n} | {mb:.0f}s | {ma:.0f}s | {sb:.0f}% | {sa:.0f}% | {mx}s "

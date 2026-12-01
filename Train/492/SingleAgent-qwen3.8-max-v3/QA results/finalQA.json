@@ -1,0 +1,58 @@
+[
+  {
+    "question": "What is the Mini-Mental State Exam, and why might it not be the best tool for spotting early signs of dementia in a loved one?",
+    "answer": "The Mini-Mental State Exam (sometimes called the Folstein) is a traditional 30-question paper-and-pencil test used to check memory and thinking skills. It asks questions about the date and location, asks the person to remember three words, do simple math like counting backward from 100 by sevens, spell a word backward, draw shapes, follow instructions, and write a sentence. While it was considered the gold standard for a long time, it has limitations. People can memorize the answers over time. More importantly, it often reflects how much schooling someone had or their socioeconomic background rather than catching the very first signs of dementia. Knowing this helps caregivers understand that if a loved one scores well on this specific test but still struggles at home, their daily challenges are still real and valid.",
+    "timestamp": "1:07-3:03",
+    "time_start_sec": 67,
+    "time_end_sec": 183
+  },
+  {
+    "question": "Why is asking a person with suspected dementia to draw the hands on an analog clock becoming less useful as a screening method?",
+    "answer": "Drawing numbers and hands on a clock face used to be a common way to check a person's visual perception and ability to organize space into sections. However, younger generations now grow up using digital watches and smartphones instead of traditional clocks with moving hands. Because reading an analog clock is no longer a universal everyday skill, struggling to draw one might just mean the person never learned it, rather than showing a sign of brain changes. Caregivers should know that professionals are shifting toward newer methods so that a loved one isn't unfairly judged based on outdated technology.",
+    "timestamp": "3:03-3:46",
+    "time_start_sec": 183,
+    "time_end_sec": 226
+  },
+  {
+    "question": "How does the Trail Making task work as a cognitive screen for a person living with dementia?",
+    "answer": "In the Trail Making task, a person is given a piece of paper with numbers and letters scattered inside circles. They are asked to use a pen to connect them in an alternating sequence, such as drawing a line from 1 to A, then A to 2, then 2 to B, and so on, usually while being timed. This checks \"divided attention,\" which means the brain's ability to switch back and forth between different categories and handle a complex task all at once. If a person completes it easily—often in under two minutes—it suggests they likely have the mental flexibility needed for multi-step daily activities like driving safely, paying bills, or cooking a meal. If they struggle, it signals that a professional should look closer at those daily tasks to ensure the person stays safe.",
+    "timestamp": "3:47-5:14",
+    "time_start_sec": 227,
+    "time_end_sec": 314
+  },
+  {
+    "question": "What is the Animal Fluency test, and why is it a helpful starting point when checking a loved one's cognitive health?",
+    "answer": "The Animal Fluency test simply involves asking a person to name as many animals as they can in about one minute. When the brain searches for animal names, many different areas light up and work together. For a clinician, this quick exercise provides a great baseline—a starting record of how the person's brain is functioning right now. By comparing future results to this baseline, professionals can measure if there are any changes over time. As a caregiver, knowing about this gentle, one-minute activity can ease worries, because it feels much less intimidating to your loved one than a formal exam.",
+    "timestamp": "5:19-5:46",
+    "time_start_sec": 319,
+    "time_end_sec": 346
+  },
+  {
+    "question": "Why is having a previous baseline score important when a person takes cognitive tests like the SAGE or MoCA?",
+    "answer": "Tests like the SAGE (Self-Administered Gerocognitive Examination), the MoCA (Montreal Cognitive Assessment), and the SLUMS (Saint Louis University Mental Status exam) are all paper-and-pencil tools used to check thinking skills. One major advantage they offer is multiple versions of the test, meaning the exact questions change slightly each time so the person cannot just memorize the answers. However, these tests are most meaningful when compared against a baseline, which is a score taken earlier when the person's brain was healthy. Without a baseline, it is very hard to tell if a low score represents a true decline or if the person has always scored that way due to their unique educational background. Tracking changes from a personal baseline tells professionals whether a shift is happening quickly or slowly.",
+    "timestamp": "6:11-6:57",
+    "time_start_sec": 371,
+    "time_end_sec": 417
+  },
+  {
+    "question": "How can a person with dementia perform perfectly on a written cognitive test but still make dangerous mistakes in daily life?",
+    "answer": "Hearing the word \"test\" triggers anxiety in almost everyone. When a person suspects they are being evaluated for dementia, their brain may go into high gear to protect them, pouring every ounce of available energy into passing the paper-and-pencil test. They might finish the test flawlessly. But because the brain used up all its reserves for the test, it has nothing left for regular tasks afterward. A person could pass the exam beautifully but then drive the wrong way down the street on the trip home. Understanding this helps caregivers realize that a perfect test score does not invalidate the scary or confusing things family members witness at home. Real-life behavior is always a more accurate picture than a single test day.",
+    "timestamp": "7:37-8:44",
+    "time_start_sec": 457,
+    "time_end_sec": 524
+  },
+  {
+    "question": "Could a loved one saying \"I can't do this, I'm not right\" during a cognitive test actually be a sign of depression rather than dementia?",
+    "answer": "Yes. If a person becomes overwhelmed during testing and responds with distress, saying things like, \"This is hard, I can't, you don't understand, I know I should but I can't,\" professionals recognize this reaction as being more typical of depression than dementia. Depression can cause deep frustration, feelings of inadequacy, and emotional shutdowns. This is incredibly comforting information for caregivers, because it highlights that emotional pain might be driving the struggle, not necessarily permanent brain damage. It reminds families to advocate for a thorough evaluation that looks at mood and mental health alongside memory.",
+    "timestamp": "6:58-7:10",
+    "time_start_sec": 418,
+    "time_end_sec": 430
+  },
+  {
+    "question": "What is the most compassionate way for a caregiver to suggest a doctor's visit for cognitive testing to a parent who might resist?",
+    "answer": "Telling a parent directly, \"We are taking you to the doctor to do a test for dementia,\" is generally not a good approach, as it causes fear and defensiveness. Instead, caregivers should seek guidance before having the conversation. Reaching out to dementia care experts, watching educational webinars, or consulting support organizations can provide tactful scripts and sensitive strategies for encouraging a reluctant loved one to see a doctor. Discussing concerns with knowledgeable people beforehand ensures the caregiver approaches the situation gently, keeping the relationship intact and preventing the whole plan from falling apart out of panic or anger.",
+    "timestamp": "8:45-9:37",
+    "time_start_sec": 525,
+    "time_end_sec": 577
+  }
+]

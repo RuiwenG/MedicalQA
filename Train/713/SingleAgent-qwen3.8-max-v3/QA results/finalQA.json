@@ -1,0 +1,156 @@
+[
+  {
+    "question": "What does the acronym PET stand for when a person with dementia is scheduled for a brain scan?",
+    "answer": "PET stands for Positron Emission Tomography. It is a specific type of scan done in a nuclear medicine department using a special machine. During the scan, a safe substance called a radioactive tracer is gently injected into the patient's vein so doctors can look at how different organs, including the brain, are working. Knowing what the letters mean can help make the process feel a little less mysterious and intimidating.",
+    "timestamp": "5:12-5:40",
+    "time_start_sec": 312,
+    "time_end_sec": 340
+  },
+  {
+    "question": "What is a radioactive tracer used during a PET scan for a person with dementia?",
+    "answer": "A radioactive tracer is a specially developed substance that is safely injected into the body before a PET scan. Hearing the word \"radioactive\" can sound scary, but it is simply a tool that allows doctors to see inside the brain and watch what is happening chemically. The tracer travels through the body and lights up on the scanner, giving doctors a clear picture of brain activity to better understand the person's condition.",
+    "timestamp": "5:27-6:27",
+    "time_start_sec": 327,
+    "time_end_sec": 387
+  },
+  {
+    "question": "How does an FDG PET scan measure brain activity for someone experiencing memory loss?",
+    "answer": "An FDG PET scan looks at metabolism, which means how the brain uses sugar for energy. The brain naturally burns sugar to function. For this scan, a tiny molecule of sugar is attached to a radioactive tracer and injected into the body. Doctors then watch how the brain absorbs this sugar-tracer mixture. Seeing where the brain easily takes up the sugar and where it struggles helps doctors understand how well different parts of the brain are working.",
+    "timestamp": "6:41-7:28",
+    "time_start_sec": 401,
+    "time_end_sec": 448
+  },
+  {
+    "question": "What do the terms hypermetabolism and hypometabolism mean on a PET scan for a person with dementia?",
+    "answer": "These words describe how much energy a part of the brain is using. Hypermetabolism means a certain area of the brain is absorbing more of the sugar tracer than expected, showing increased activity. Hypometabolism means an area is absorbing less of the tracer, showing decreased activity or lower energy use. Doctors look closely at these patterns to figure out exactly what might be causing a person's cognitive changes.",
+    "timestamp": "7:28-7:43",
+    "time_start_sec": 448,
+    "time_end_sec": 463
+  },
+  {
+    "question": "How can the pattern of low brain energy on an FDG PET scan help a doctor identify the specific type of dementia a person has?",
+    "answer": "Different types of dementia cause low energy, known as hypometabolism, in different parts of the brain. For example, Lewy body dementia often affects the back of the brain where vision is processed, while frontotemporal dementia usually affects the front of the brain. By looking at these unique patterns, a neurologist can tell which disease is present. This is incredibly helpful because even if symptoms seem similar, each type of dementia requires a completely different treatment plan.",
+    "timestamp": "7:43-9:24",
+    "time_start_sec": 463,
+    "time_end_sec": 564
+  },
+  {
+    "question": "Why is knowing the exact type of dementia important for managing medications for a loved one?",
+    "answer": "Every type of dementia is treated differently. A medication that helps one condition might not be right for another, even if the outward behaviors look very similar. Getting an accurate diagnosis through a scan ensures the doctor prescribes the safest and most effective treatments. As a caregiver, having this clarity can bring peace of mind, knowing your loved one is receiving care tailored specifically to their brain's needs.",
+    "timestamp": "8:51-9:24",
+    "time_start_sec": 531,
+    "time_end_sec": 564
+  },
+  {
+    "question": "How can understanding PET scan results help a dementia caregiver let go of frustration when a loved one struggles?",
+    "answer": "When you see a scan showing that a specific part of your loved one's brain is not processing chemistry properly, it proves that their struggles are caused by a physical disease, not by stubbornness or a lack of effort. This visual proof makes it much easier to release feelings of frustration and shift your expectations. It reminds us that our loved ones are doing the best they can with the brain function they have left, allowing us to respond with deeper compassion.",
+    "timestamp": "11:04-11:59",
+    "time_start_sec": 664,
+    "time_end_sec": 719
+  },
+  {
+    "question": "What is an amyloid PET scan, and what does it look for in the brain of a person with suspected Alzheimer's?",
+    "answer": "An amyloid PET scan is the second main type of brain PET scan. Instead of looking at sugar energy, it searches specifically for amyloid plaque, which is a sticky protein buildup in the brain. The scan results will fall into one of two categories: amyloid positive, meaning there is plaque buildup, or amyloid negative, meaning there is no significant plaque. This information is a major clue for doctors diagnosing Alzheimer's disease.",
+    "timestamp": "13:09-13:29",
+    "time_start_sec": 789,
+    "time_end_sec": 809
+  },
+  {
+    "question": "Which four areas of the brain does a doctor examine during an amyloid PET scan for a person with dementia?",
+    "answer": "Doctors check four specific regions of the brain during an amyloid PET scan. First is the lateral temporal lobe, located near the ears. Second is the frontal lobe, situated at the front of the brain behind the forehead. Third is the posterior cingulate precuneus, found toward the back-middle of the brain. Finally, they look at the parietal lobe, which sits slightly higher up. Checking all four areas gives the doctor a complete map of any plaque buildup.",
+    "timestamp": "13:29-14:14",
+    "time_start_sec": 809,
+    "time_end_sec": 854
+  },
+  {
+    "question": "What is the difference between white matter and gray matter in the brain of a person being evaluated for dementia?",
+    "answer": "Think of the brain's white matter as the electrical wiring that connects different areas, and the gray matter as the storage units where memories and thoughts are kept. In a healthy brain, we expect to see tracer activity mostly in the white matter wiring. However, if the gray matter storage units start filling up with bright spots on a scan, it indicates a buildup of amyloid plaque, making it hard for the brain to store and retrieve information normally.",
+    "timestamp": "16:12-16:58",
+    "time_start_sec": 972,
+    "time_end_sec": 1018
+  },
+  {
+    "question": "Does a positive amyloid PET scan automatically mean a person definitely has Alzheimer's disease?",
+    "answer": "Not necessarily. While a positive scan shows amyloid plaque buildup—which is strongly linked to Alzheimer's—everyone accumulates a small amount of plaque as they age. Because of this, a doctor never relies on just one test. They combine the PET scan results with MRI images, CT scans, and observations of the person's daily symptoms to paint a full picture before confirming a diagnosis. This careful approach protects your loved one from misdiagnosis.",
+    "timestamp": "14:51-15:26",
+    "time_start_sec": 891,
+    "time_end_sec": 926
+  },
+  {
+    "question": "Can an amyloid PET scan detect Alzheimer's-related brain changes before a person shows obvious behavioral symptoms?",
+    "answer": "Yes, it can. Plaque buildup often begins long before noticeable changes appear in a person's everyday behavior. Early on, you might only notice difficulties when the person becomes stressed. Because a PET scan acts like a preview, catching these chemical changes early allows families and doctors to plan for better care, adjust daily routines, and engage the person in meaningful activities while they still have strong abilities.",
+    "timestamp": "17:41-18:16",
+    "time_start_sec": 1061,
+    "time_end_sec": 1096
+  },
+  {
+    "question": "Why is getting a PET scan early in the course of dementia beneficial for both the person diagnosed and their family?",
+    "answer": "Waiting until dementia is in its late stages limits the options available for care. Identifying the exact issue early on makes a huge difference. In the early stages, the person living with dementia can actively participate in decisions about their own care and future planning. Additionally, early identification opens doors to clinical trials and new treatments that can improve quality of life, helping everyone involved navigate the journey with more confidence and support.",
+    "timestamp": "20:32-21:36",
+    "time_start_sec": 1232,
+    "time_end_sec": 1296
+  },
+  {
+    "question": "How does a PET scan differ from an MRI when evaluating the brain of a person with dementia?",
+    "answer": "A PET scan and an MRI provide different pieces of the puzzle. A PET scan focuses on function—it shows how the brain is working chemically by tracking how it absorbs a tracer. An MRI, on the other hand, focuses purely on structure. It provides highly detailed pictures of the brain's physical shape, showing the layout of the white matter wiring and gray matter storage areas. Both are valuable tools for understanding a loved one's brain health.",
+    "timestamp": "21:51-22:13",
+    "time_start_sec": 1311,
+    "time_end_sec": 1333
+  },
+  {
+    "question": "Why does the thinness of gray matter make staying perfectly still during a PET scan so important for a person with dementia?",
+    "answer": "The gray matter layer in a normal brain is incredibly thin—only two to four millimeters thick. As dementia progresses, the brain can shrink, a process called atrophy, making this layer even thinner. If the person moves during the scan, the blurry image makes it extremely difficult for the doctor to clearly see this delicate tissue. Helping your loved one stay calm and comfortable before the scan greatly improves the chances of getting a clear, useful picture.",
+    "timestamp": "22:28-23:12",
+    "time_start_sec": 1348,
+    "time_end_sec": 1392
+  },
+  {
+    "question": "Why might a doctor choose a PET scan instead of an MRI for a person with dementia who has metal implants?",
+    "answer": "MRI machines use powerful magnets, meaning people with certain metal objects in their bodies, such as pacemakers, cannot safely undergo an MRI. If your loved one has metal implants, an MRI might not be an option. In these cases, a PET scan serves as a wonderful alternative to gather crucial information about brain function without posing any risk related to the metal. Always remind the medical team about any implants beforehand.",
+    "timestamp": "23:34-23:49",
+    "time_start_sec": 1414,
+    "time_end_sec": 1429
+  },
+  {
+    "question": "How does the experience of lying in a PET scanner compare to an MRI for a person with dementia who feels anxious?",
+    "answer": "Many people find MRI machines stressful because they involve a tight coil placed around the head and produce loud banging noises, which can trigger claustrophobia or anxiety. PET scanners offer a gentler experience. They feature a large, open circle and operate quietly without the frightening noises. Knowing this ahead of time can help you reassure your loved one that the PET scan will likely be a much calmer and more comfortable environment for them.",
+    "timestamp": "25:19-25:53",
+    "time_start_sec": 1519,
+    "time_end_sec": 1553
+  },
+  {
+    "question": "What specific structural problems is a CT scan designed to find in the brain of a person experiencing cognitive decline?",
+    "answer": "A CT scan (also called a CAT scan) is excellent for looking at the physical structure of the brain quickly and affordably. Doctors primarily use it to search for enlarged fluid-filled spaces called ventricles, unusual masses, or areas of brain tissue that have died due to strokes, blockages, or aneurysms. While it doesn't show the chemical activity that a PET scan reveals, it is a vital tool for ruling out physical injuries or blood-flow issues that could mimic dementia symptoms.",
+    "timestamp": "23:59-26:22",
+    "time_start_sec": 1439,
+    "time_end_sec": 1582
+  },
+  {
+    "question": "How does combining a PET scan with a CT or MRI scan give doctors a clearer picture of a loved one's dementia?",
+    "answer": "Modern technology allows doctors to fuse, or blend together, the functional images from a PET scan with the structural images from a CT or MRI. Imagine laying a transparent map of brain chemistry directly over a detailed photograph of the brain's anatomy. This overlay helps the doctor pinpoint exactly which physical structures are struggling chemically. Having this combined view leads to a much more precise understanding of what your loved one is experiencing.",
+    "timestamp": "24:53-25:16",
+    "time_start_sec": 1493,
+    "time_end_sec": 1516
+  },
+  {
+    "question": "Besides Alzheimer's disease, what other conditions can specialized PET tracers help researchers investigate for people with cognitive changes?",
+    "answer": "Research is rapidly expanding beyond standard amyloid tracers. Scientists are developing and testing new tracers to look for proteins associated with Lewy body disease and Parkinson's-related conditions. Another emerging tracer targets a protein called tau, which behaves differently in diseases like frontotemporal dementia. While some of these are still in clinical trials rather than routine practice, this progress means doctors are moving away from guessing and getting closer to identifying the exact biological cause of a person's symptoms.",
+    "timestamp": "28:34-30:03",
+    "time_start_sec": 1714,
+    "time_end_sec": 1803
+  },
+  {
+    "question": "How did doctors diagnose dementia before advanced PET scans were available, and why is modern imaging considered a breakthrough?",
+    "answer": "Before PET scans existed, doctors had to rely entirely on observing a patient's behavior, listening to caregivers describe symptoms, or waiting for an autopsy after death to confirm a diagnosis. Because human observation isn't always perfect, mistakes happened. Today, molecular imaging like PET scans allows doctors to actually see the biology of the disease while the person is still living. This breakthrough means families receive accurate answers sooner, leading to better care and improved quality of life.",
+    "timestamp": "30:43-31:27",
+    "time_start_sec": 1843,
+    "time_end_sec": 1887
+  },
+  {
+    "question": "Can a PET scan detect if cognitive changes in a person with dementia are actually caused by cancer spreading to the brain?",
+    "answer": "Yes, it can. Sometimes confusion or memory issues aren't caused by a traditional dementia at all, but by metastatic disease, which happens when cancer from another part of the body—like the breast, prostate, or lungs—spreads to the brain. PET scans look for distinct patterns of tracer uptake that highlight these cancerous areas. Finding the true root cause of cognitive changes ensures your loved one receives the correct, potentially life-saving treatment rather than being managed for the wrong illness.",
+    "timestamp": "28:53-29:12",
+    "time_start_sec": 1733,
+    "time_end_sec": 1752
+  }
+]

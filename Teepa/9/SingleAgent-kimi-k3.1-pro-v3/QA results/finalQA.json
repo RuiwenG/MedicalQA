@@ -1,0 +1,24 @@
+[
+  {
+    "question": "\"When starting an activity with a person with dementia, should a caregiver show or tell first?\" Answer: \"Show first. Let the person see you and what you are doing, and then add words. The first connection is visual; the second is verbal or auditory, meaning the person hears what you say.\" Grounded. Plain. Supportive perhaps warm enough. Timestamp 0:03-0:18.",
+    "answer": "\"Begin with sight: let the person see you and what you are about to do. Then use words. This creates a visual connection first and a verbal, or auditory, connection second—'auditory' simply means something the person hears.\" Timestamp 0:03-0:18. \"about to do\" transcript see what up to. Good.",
+    "timestamp": "0:03-0:18\". Output only.",
+    "time_start_sec": 3,
+    "time_end_sec": 18
+  },
+  {
+    "question": "\"What can go wrong when a caregiver gives a person with dementia many morning-care instructions in a row?\"",
+    "answer": "\"A rapid stream such as 'get up,' 'get dressed,' 'go to the bathroom,' 'let me change you,' and 'let's go down' can leave the person confused about what is happening. The caregiver may then lose the person’s attention. Rather than running through the whole routine out loud, make sure the person has seen you and what you are doing first, then tell them.\" Grounded. \"lose attention\" transcript \"lose them\" could mean connection. Use \"lose the connection\" safer. \"Rather than running through whole routine\" good. Timestamp 0:18-0:51.",
+    "timestamp": null
+  },
+  {
+    "question": "\"Why should a caregiver’s words and actions match when guiding a person with dementia?\"",
+    "answer": "\"The visual message—what the person sees you do—and the verbal message—what the person hears you say—should communicate the same thing. After an interaction, check both what you said and what you did. If they do not agree, the person is receiving mixed signals rather than one clear message.\" Last clause mixed signals not explicit but definition. Could avoid why explanation beyond \"This is the key check: ...\" Question \"What should a caregiver check...\" more grounded. \"What should a caregiver check to make sure visual and verbal communication match?\" Answer. But educational why? Q: \"How can a caregiver make words and actions match...\" A: \"Show... say... compare...\" Good.",
+    "timestamp": null
+  },
+  {
+    "question": "\"How can a caregiver simplify a shower request for a person with dementia?\"",
+    "answer": "\"Keep the request from turning into a stack of questions. The example moves from 'Are you ready to take your shower?' to repeated readiness questions, a reference to hitting the caregiver yesterday, and then 'Are you going to let me take your shirt off?' Focus on the immediate step instead of adding past events and several questions at once, and keep what you show consistent with what you say.\" This is clear, actionable, but last clause overlap. Could drop last clause to reduce overlap: \"Focus on the immediate step and leave out past events and extra questions. This keeps the shower request from being buried under too many words.\" This is inference but okay. Timestamp 1:37-1:54. Does Q4 \"leave out past events\" grounded? Example suggests bad. Good. \"Focus on immediate step\" from next thing. Fine. Should have question self-contained, no \"example\" without naming? Answer can say \"In one example\" but no video mention. Self-contained enough: \"A shower request can become overloaded when...\" Better avoid referencing unseen example: \"For instance, a request can become overloaded when...\" It is standalone.",
+    "timestamp": null
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "question": "What is a PET brain scan, and what actually happens during one?",
+    "answer": "PET stands for positron emission tomography. It's a type of scan done in nuclear medicine on a special scanner. A small amount of a radioactive tracer (a substance that shows up on the scan) is injected into the person, and then the scanner takes pictures of an organ — in this case, the brain. Nuclear medicine can image many organs in the body; a brain PET simply focuses on the brain so doctors can see what's happening inside it.",
+    "timestamp": "5:12-6:02",
+    "time_start_sec": 312,
+    "time_end_sec": 362
+  },
+  {
+    "question": "Why does the quality of a dementia brain scan matter so much, and who helps make sure it's done well?",
+    "answer": "A scan is only useful if it's done well. Clinical applications specialists go into hospitals and clinics to train the technologists who run the scanners — how to position the patient properly on the table, how to use the radioactive tracer that gets injected, and similar details. That training exists so you don't go through the whole process only to hear \"that scan didn't work for you.\" Part of the job is also making sure patients understand what they're getting into, when things will happen, and how — because knowing what to expect lowers the fear factor. It's completely reasonable to ask the imaging staff about their experience with these scans.",
+    "timestamp": "2:10-3:26",
+    "time_start_sec": 130,
+    "time_end_sec": 206
+  },
+  {
+    "question": "How does an FDG PET brain scan show what's happening in the brain of someone with dementia?",
+    "answer": "The brain runs on sugar for energy. In an FDG scan, a tiny molecule of sugar has a radioactive tracer attached to it, and it's injected. The scanner then shows where that sugar-tracer is being picked up and where it isn't. Areas taking up more than expected show increased activity (\"hypermetabolism\"), and areas taking up less show reduced activity (\"hypometabolism\") — meaning that part of the brain isn't functioning properly. Those patterns give the neurologist clues about what may be causing the memory and thinking changes.",
+    "timestamp": "6:33-7:43",
+    "time_start_sec": 393,
+    "time_end_sec": 463
+  },
+  {
+    "question": "Which types of dementia can the pattern on an FDG PET brain scan help a doctor tell apart?",
+    "answer": "Different conditions leave different patterns of reduced sugar use in different parts of the brain. Alzheimer's disease has its own pattern. Lewy body dementia tends to affect the back of the brain — the occipital lobe, where vision happens. Frontotemporal dementia shows up more toward the front. Two rarer conditions, corticobasal degeneration and posterior cortical atrophy, have their own patterns too. This matters because these diseases can look similar on the surface but are treated differently, so the doctor needs to know which one they're dealing with before treating accurately.",
+    "timestamp": "7:43-9:24",
+    "time_start_sec": 463,
+    "time_end_sec": 564
+  },
+  {
+    "question": "Why might a person with Lewy body dementia see animals, children, or people who aren't there?",
+    "answer": "In Lewy body dementia, the back of the brain — the occipital area, where vision is processed — can look busy on the scan while not burning sugar well. That mismatch can cause the person to see things that aren't accurately there. People often call these visual hallucinations: seeing animals, children, or people. Understanding that the brain itself is producing those images can help you respond with patience instead of arguing about what's real.",
+    "timestamp": "8:16-9:59",
+    "time_start_sec": 496,
+    "time_end_sec": 599
+  },
+  {
+    "question": "How can brain scan results help a caregiver stop feeling like a person with dementia \"isn't trying\"?",
+    "answer": "Seeing a scan pattern that shows less chemistry happening in a certain part of the brain makes it easier to accept that the difficulty is real, not a choice. It's not disinterest, and it's not doing it on purpose. That evidence can help care partners begin the art of letting go of old expectations and shifting them to match what the brain can still do. When frustration builds in a relationship, remembering \"there genuinely isn't as much activity in that part of the brain\" can soften things. Knowing the specific condition also guides medication choices, since the right medicines differ from one condition to another.",
+    "timestamp": "11:04-12:23",
+    "time_start_sec": 664,
+    "time_end_sec": 743
+  },
+  {
+    "question": "What does an amyloid PET brain scan look for, and what do \"positive\" and \"negative\" results mean?",
+    "answer": "An amyloid PET scan looks for amyloid plaque — a build-up of protein — in the brain. Results fall into two buckets: beta-amyloid positive, meaning amyloid plaque is present, or amyloid negative, meaning it isn't showing up. Four regions of the brain are examined. This is one test where most people would rather hear \"negative,\" and either result gives the doctor information to guide treatment.",
+    "timestamp": "13:09-13:35",
+    "time_start_sec": 789,
+    "time_end_sec": 815
+  },
+  {
+    "question": "Which four areas of the brain are checked on an amyloid PET scan?",
+    "answer": "The reader checks the lateral temporal lobe (an easy way to remember it: the \"e\" in temporal — it sits near your ear), the frontal lobe (the front of the brain), the posterior cingulate/precuneus region, and the parietal lobe, which sits a bit higher up in the brain. Looking at all four areas helps the doctor judge whether amyloid plaque is building up.",
+    "timestamp": "13:35-14:14",
+    "time_start_sec": 815,
+    "time_end_sec": 854
+  },
+  {
+    "question": "On an amyloid PET scan, what does a negative (reassuring) image look like compared with a positive one?",
+    "answer": "In a negative scan, the white matter tracts stand out clearly and you can tell them apart from the gray matter beside them — readers look for little starfish-like shapes in the frontal lobe area. As amyloid plaque accumulates, the gray matter starts picking up the tracer too, so all the little nooks and crannies of the gray matter fill in and the edges of the image become very smooth. That filled-in, smoothed-out look is the positive pattern, and it can be a sign of Alzheimer's dementia.",
+    "timestamp": "14:14-15:49",
+    "time_start_sec": 854,
+    "time_end_sec": 949
+  },
+  {
+    "question": "If an amyloid PET scan comes back positive, does that alone mean the person has Alzheimer's disease?",
+    "answer": "No. Everyone develops some plaques as they age, so a positive scan by itself isn't the whole answer. The doctor puts everything together — whether the scan is amyloid positive or negative, the MRI or CT images, and the person's clinical symptoms — and then decides, based on all of it, whether the person is living with Alzheimer's disease or something else. Try not to carry the weight of a single result on its own; it's one piece of a larger picture.",
+    "timestamp": "14:59-15:26",
+    "time_start_sec": 899,
+    "time_end_sec": 926
+  },
+  {
+    "question": "What do \"gray matter\" and \"white matter\" mean, and why does plaque build-up in gray matter cause trouble?",
+    "answer": "A helpful way to picture it: white matter is the brain's wiring, and gray matter is its storage units. Some tracer showing up in the white matter is expected and not abnormal. What readers watch for is too much of that bright pattern appearing in the gray matter — like goop building up in the storage areas. When those storage spaces get gooped up, it becomes hard to get things in and out of them, which is why low amounts of that pattern in the gray matter are what everyone hopes to see.",
+    "timestamp": "16:12-17:06",
+    "time_start_sec": 972,
+    "time_end_sec": 1026
+  },
+  {
+    "question": "Can families notice early amyloid build-up just by watching how a person with dementia behaves day to day?",
+    "answer": "Often not. Everyone carries a little beta-amyloid, and we get somewhat more as we age; the concern is when it passes a tipping point and starts cascading. Early on, that change usually isn't visible in behavior or in how someone handles a regular day — though changes in ability may show up when the person is stressed. That's part of the value of a scan: it offers a preview of where problems may be developing, which supports better care planning, life planning, and engagement while it still makes sense, and puts a name on something that might otherwise go unexplained for years.",
+    "timestamp": "17:06-18:16",
+    "time_start_sec": 1026,
+    "time_end_sec": 1096
+  },
+  {
+    "question": "Does a positive amyloid PET scan mean every kind of dementia involves amyloid?",
+    "answer": "No. A positive amyloid scan is mostly associated with some form of Alzheimer's. Beta-amyloid plays a different role in frontotemporal dementia and in early Lewy body disease, so those scans look different. Vascular dementia is a blood-flow problem, so its amyloid scan looks totally different too — yet the thinking and memory symptoms can still be there. That's why a doctor may start with an amyloid scan or an FDG scan, find the result doesn't fully explain things, and keep investigating until the diagnosis is accurate enough to treat properly.",
+    "timestamp": "18:50-20:05",
+    "time_start_sec": 1130,
+    "time_end_sec": 1205
+  },
+  {
+    "question": "When is the most helpful time to pursue brain scanning for possible dementia?",
+    "answer": "Earlier is generally more useful. Waiting until someone is in the very late stages makes less sense; starting when symptoms first appear — even when you're not sure what you're looking at — is when scanning can really change what gets done and how. Hoping against hope that it isn't dementia is a completely normal feeling, and early identification can still inform decisions going forward. In the early stages, the person can take part in their own management and decision-making, and may be able to join an ongoing clinical trial. The more the doctor knows, the better they can treat.",
+    "timestamp": "20:28-21:43",
+    "time_start_sec": 1228,
+    "time_end_sec": 1303
+  },
+  {
+    "question": "How is a PET brain scan different from an MRI or a CT scan?",
+    "answer": "PET looks at function — how the brain picks up the tracer, whether it takes up too much (hypermetabolism) or barely takes it up at all (hypometabolism). MRI and CT look at structure — the shape and size of the brain, the white matter and the gray matter next to it. So one shows how the brain is working chemically, and the others show how it's built. Doctors often use both kinds of information together.",
+    "timestamp": "21:43-22:13",
+    "time_start_sec": 1303,
+    "time_end_sec": 1333
+  },
+  {
+    "question": "Why does staying still during a dementia brain scan matter so much?",
+    "answer": "Gray matter — the thin layer where memories and information are handled — is only about two to four millimeters thick in a typical brain. When there's atrophy, meaning the brain has shrunk, that layer is even harder to read. Add movement during the scan and it becomes that much tougher for the doctor to look at the images and accurately judge what's happening. Helping your person settle comfortably and stay as still as possible is one of the most practical ways you can support a clear, usable result.",
+    "timestamp": "22:28-23:12",
+    "time_start_sec": 1348,
+    "time_end_sec": 1392
+  },
+  {
+    "question": "What should a family know about MRI before scheduling one for a loved one with dementia?",
+    "answer": "A few practical points. MRI shows brain structure, including the ventricles — the dark fluid spaces in the middle of the brain — which can signal problems if they're enlarged. People with metal objects in their body, such as a pacemaker, can't have an MRI, so it may not be an option for everyone. Image quality is very good, but MRI costs more than a CT scan. And the machine makes loud banging noises with a coil placed around the head, which can feel frightening or claustrophobic — a very common reaction, and worth mentioning to the staff ahead of time.",
+    "timestamp": "23:18-23:59",
+    "time_start_sec": 1398,
+    "time_end_sec": 1439
+  },
+  {
+    "question": "What does a CT (CAT) scan look for in someone with memory problems, and how does it compare with MRI?",
+    "answer": "A CT scan also shows brain structure — the white matter, the gray matter beside it, overall size, and whether the brain has shrunken. Classically it's used to look for enlarged ventricles, masses, and areas of brain tissue that have died from strokes, small blockages, or aneurysms. Compared with MRI, CT is quicker, less expensive, and quieter; PET scanners are also not as loud as MRI. Readers can view the brain in slices from top to bottom, side to side, and front to back to see what's going on.",
+    "timestamp": "23:59-26:22",
+    "time_start_sec": 1439,
+    "time_end_sec": 1582
+  },
+  {
+    "question": "What does it mean when doctors \"fuse\" a PET scan with an MRI or CT scan?",
+    "answer": "Modern scanner software can combine the two sets of images into one. The structural pictures from the MRI or CT are overlaid with the nuclear medicine (PET) images, so the doctor sees chemistry and anatomy in the same view. That overlay helps pinpoint which specific areas of the brain may be affected — more detail than either scan gives on its own.",
+    "timestamp": "24:49-25:16",
+    "time_start_sec": 1489,
+    "time_end_sec": 1516
+  },
+  {
+    "question": "Besides amyloid plaque, what other reasons might a doctor order a PET brain scan?",
+    "answer": "Several. An FDG scan checks glucose (sugar) metabolism, since the brain constantly burns sugar for listening, seeing, reasoning, and putting things together — if it isn't doing that properly, the doctor needs to know. Amyloid scans check for plaque, and positive versus negative results lead to very different treatments even when symptoms look alike. Research tracers not yet FDA-approved can look at other brain diseases through clinical trials. PET can also look for cancer that has spread to the brain from breast, prostate, or lung cancer. All of these help the doctor follow the right path for treatment and care.",
+    "timestamp": "27:25-29:18",
+    "time_start_sec": 1645,
+    "time_end_sec": 1758
+  },
+  {
+    "question": "Are there newer brain-scan tracers still being researched for dementia?",
+    "answer": "Yes. Some tracers are still in research rather than approved for routine use, and joining a clinical trial may give access to them. One area of development targets a protein associated more with Lewy body disease and Parkinson's-related conditions. Tau — another protein linked to brain disease — is also being studied, and it appears to matter quite differently in frontotemporal dementia and some other dementias. That distinction counts: using a treatment aimed at beta-amyloid when amyloid isn't the main problem can cause significant issues for people.",
+    "timestamp": "28:36-30:03",
+    "time_start_sec": 1716,
+    "time_end_sec": 1803
+  },
+  {
+    "question": "How have brain scans changed dementia diagnosis compared with the past?",
+    "answer": "Before these scans, doctors relied mainly on watching the person, listening to symptoms and daily-life changes, and hearing caregivers' reports — and none of us are accurate all the time. Otherwise the options were basic CT scans or waiting for an autopsy. Simply labeling anything that looked like dementia the same way is no longer considered acceptable, because we now know the different dementias need different management. These scans aren't perfect, but they're the best tools available, and they let care start sooner so the person can keep functioning and live as normal a life as possible — helping families begin building their new normal.",
+    "timestamp": "30:06-31:41",
+    "time_start_sec": 1806,
+    "time_end_sec": 1901
+  }
+]

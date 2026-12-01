@@ -1,0 +1,149 @@
+[
+  {
+    "question": "What should a person with dementia wear and bring to prepare for an FDG PET scan?",
+    "answer": "A person with dementia should wear comfortable clothing to the appointment. It is also important to remove any jewelry worn around the head or neck before the scan begins. Finally, make sure the person uses the bathroom right before the procedure so they do not feel the urge to get up and move during the scan.",
+    "timestamp": "1:03-1:49",
+    "time_start_sec": 63,
+    "time_end_sec": 109
+  },
+  {
+    "question": "Why does a person with dementia need to fast before an FDG PET scan?",
+    "answer": "An FDG PET scan requires fasting—meaning no food—for four to six hours beforehand because the test uses a special radioactive sugar called a tracer. If the person's natural blood sugar is too high from eating, that normal sugar will block the radioactive tracer from reaching the brain properly. The staff will check the person's blood sugar before the scan; if it is over 200, the scan must be rescheduled. Try not to feel upset if this happens, as it simply means the team wants to ensure the best possible picture of the brain.",
+    "timestamp": "1:52-3:13",
+    "time_start_sec": 112,
+    "time_end_sec": 193
+  },
+  {
+    "question": "Can a caregiver stay in the room with a person with dementia during an FDG PET scan?",
+    "answer": "Often, a caregiver can accompany the person with dementia into the room before and sometimes during the scan. However, different nuclear medicine departments have different rules. Some may say yes, while others may say no. Please try not to get upset if the staff asks you to wait outside; they are just following their specific department's safety guidelines. You can always politely ask if staying is allowed.",
+    "timestamp": "1:08-1:29",
+    "time_start_sec": 68,
+    "time_end_sec": 89
+  },
+  {
+    "question": "Why must a person with dementia sit in a quiet, dark room before receiving the injection for an FDG PET scan?",
+    "answer": "During an FDG PET scan, the brain absorbs the injected tracer based on how active it is. Looking at screens, reading, listening to music, talking, or hearing loud noises causes different parts of the brain to \"light up\" and absorb the tracer unevenly. To get an accurate baseline picture, the person needs to rest quietly in a dim, silent room without stimulation so the tracer spreads evenly.",
+    "timestamp": "3:18-4:26",
+    "time_start_sec": 198,
+    "time_end_sec": 266
+  },
+  {
+    "question": "Why should a person with dementia keep their eyes open when receiving the FDG tracer injection?",
+    "answer": "Closing the eyes during the FDG injection reduces activity in the back part of the brain, known as the occipital lobe. Because the tracer follows brain activity, closed eyes can cause the scan to falsely show low activity in that area. This false result might look like a condition such as Lewy body dementia, even if the person does not have it. Keeping the eyes open ensures the results are accurate.",
+    "timestamp": "4:26-5:04",
+    "time_start_sec": 266,
+    "time_end_sec": 304
+  },
+  {
+    "question": "How long does the waiting and scanning process take for a person with dementia having an FDG PET scan?",
+    "answer": "After the tracer is injected in the quiet room, the person with dementia will wait about 30 minutes to let the tracer circulate through the body. Then, the actual scan under the machine takes about 10 minutes, during which the person must lie flat and hold completely still.",
+    "timestamp": "5:06-5:14",
+    "time_start_sec": 306,
+    "time_end_sec": 314
+  },
+  {
+    "question": "Why might a doctor order an amyloid PET scan instead of an FDG PET scan for a person with suspected Alzheimer's disease?",
+    "answer": "An FDG scan looks for patterns of low brain energy use to guess if Alzheimer's is present, while an amyloid scan directly checks for sticky protein clumps called amyloid plaques, giving a clear positive or negative result. Doctors choose between them based on what they prefer and what they feel the patient needs. Amyloid scans specifically help confirm or rule out Alzheimer's disease, whereas FDG scans have been used longer and are often less expensive.",
+    "timestamp": "8:49-9:54",
+    "time_start_sec": 529,
+    "time_end_sec": 594
+  },
+  {
+    "question": "Does a person with dementia need to sit in a dark, quiet room before an amyloid PET scan?",
+    "answer": "No. Unlike an FDG scan, an amyloid scan looks for physical plaque buildup in the brain, which is either there or not there regardless of what the person is doing. Light, noise, thinking, or moving around will not change where the amyloid tracer goes. Therefore, the strict requirement for a dark, quiet resting room does not apply to amyloid imaging.",
+    "timestamp": "10:17-11:44",
+    "time_start_sec": 617,
+    "time_end_sec": 704
+  },
+  {
+    "question": "How can a caregiver advocate for a person with dementia who struggles with fasting before a scan?",
+    "answer": "If the person with dementia has trouble fasting for four to six hours, becomes easily agitated when bored, or has conditions like diabetes that make blood sugar hard to control, the caregiver can speak up. As an informed advocate, you can ask the doctor whether an amyloid scan—which does not require fasting or sitting in a dark, quiet room—might be a better fit than an FDG scan. Asking questions helps the medical team tailor the plan to your loved one's unique needs.",
+    "timestamp": "11:46-12:56",
+    "time_start_sec": 706,
+    "time_end_sec": 776
+  },
+  {
+    "question": "How long does the entire amyloid PET scan process take for a person with dementia?",
+    "answer": "From start to finish, the whole amyloid PET scan appointment takes roughly two hours. First, an IV is placed in the arm to inject the tracer. Then, there is a waiting period of anywhere from 30 to 130 minutes for the tracer to circulate, depending on the specific medication the clinic uses. Finally, the person lies under the scanner for 10 to 20 minutes.",
+    "timestamp": "13:43-14:31",
+    "time_start_sec": 823,
+    "time_end_sec": 871
+  },
+  {
+    "question": "How is a person with dementia positioned comfortably on the PET scanner table?",
+    "answer": "The technologist will help the person lie down on a narrow bed that looks a bit like a small trough. To support the lower back and increase comfort, a cushion is usually placed under the knees. A soft body strap is then gently laid across the body so the person feels secure and knows they cannot accidentally roll off the narrow edge.",
+    "timestamp": "14:36-15:15",
+    "time_start_sec": 876,
+    "time_end_sec": 915
+  },
+  {
+    "question": "Why does the technologist use a chin strap and head holder during a PET scan for a person with dementia?",
+    "answer": "The outer layer of the brain being imaged is only two to four millimeters thick. Even tiny movements can blur the pictures, making it impossible for the doctor to read them accurately. If the images are blurry, the entire scan must be repeated. Using a padded head holder, a gentle chin strap, and a head strap keeps everything perfectly still so the scan is done correctly the first time.",
+    "timestamp": "15:16-16:56",
+    "time_start_sec": 916,
+    "time_end_sec": 1016
+  },
+  {
+    "question": "Is the person with dementia left alone during the PET scan?",
+    "answer": "No, the person is never truly alone. When the technologist steps out of the room to operate the machinery, they go to a nearby computer workstation. From there, the technologist can watch the person through a window and hear them through a speaker. If the person calls out for help, the technologist can immediately press a button and talk back to reassure them.",
+    "timestamp": "17:33-18:15",
+    "time_start_sec": 1053,
+    "time_end_sec": 1095
+  },
+  {
+    "question": "How should caregivers and staff respond when a person with dementia repeatedly asks the same question during a scan?",
+    "answer": "Repeating questions is a common symptom of dementia, not stubbornness. Lying still for 10 minutes can feel like forever to someone experiencing memory changes. Technologists understand this and are happy to patiently answer the same question ten times if needed to help the person feel safe. Caregivers should know that asking for reassurance is expected, and the staff is there to provide comfort.",
+    "timestamp": "6:49-8:33",
+    "time_start_sec": 409,
+    "time_end_sec": 513
+  },
+  {
+    "question": "What breathing technique can help a person with dementia stay calm and still during a PET scan?",
+    "answer": "Being strapped into a scanner can naturally cause anxiety, leading people to unconsciously hold their breath. Reminding the person with dementia to focus on keeping their breathing smooth and steady provides their body with calming oxygen. Steady breathing also relaxes the muscles, making it much easier to hold perfectly still for the camera.",
+    "timestamp": "18:36-19:11",
+    "time_start_sec": 1116,
+    "time_end_sec": 1151
+  },
+  {
+    "question": "What happens if a person with dementia moves during the PET scan?",
+    "answer": "Right after the scan, the technologist reviews the images on the computer to check for quality. If movement caused the pictures to become blurry, the scan will likely need to be repeated. Getting clear images is essential so the doctor receives an accurate report. This is exactly why the straps and reminders to hold still are so important.",
+    "timestamp": "19:19-20:11",
+    "time_start_sec": 1159,
+    "time_end_sec": 1211
+  },
+  {
+    "question": "What does a positive or negative result on an amyloid PET scan mean for a person with dementia?",
+    "answer": "A positive result means amyloid plaques (sticky protein clumps) are filling in the curves and grooves of the brain. A negative result means those plaques are absent. Both results are incredibly helpful for the doctor. While everyone hopes for a negative result, knowing the exact status allows the physician to choose the most effective treatments and care plans for the individual.",
+    "timestamp": "20:14-20:55",
+    "time_start_sec": 1214,
+    "time_end_sec": 1255
+  },
+  {
+    "question": "Does a positive amyloid PET scan automatically mean a person with dementia has Alzheimer's disease?",
+    "answer": "No. A positive scan only confirms that amyloid plaque is present in the brain; it does not diagnose Alzheimer's disease or any other cognitive disorder on its own. The diagnosing doctor will combine the scan results with the person's daily symptoms, MRI images, and other tests to build a complete picture before deciding on a final diagnosis.",
+    "timestamp": "21:00-21:40",
+    "time_start_sec": 1260,
+    "time_end_sec": 1300
+  },
+  {
+    "question": "Can an amyloid PET scan predict if a healthy person will develop dementia in the future?",
+    "answer": "In standard clinical practice, an amyloid PET scan is not approved or used to predict whether someone will develop dementia later in life. It is also not routinely used to monitor whether a current medication is working over time. However, researchers conducting specialized clinical trials are actively studying these possibilities to improve future care.",
+    "timestamp": "21:41-22:09",
+    "time_start_sec": 1301,
+    "time_end_sec": 1329
+  },
+  {
+    "question": "Should a caregiver worry about the radiation exposure from a PET scan for a person with dementia?",
+    "answer": "Like X-rays, CT scans, or even flying in an airplane, a PET scan involves a measured amount of radiation. Over a lifetime, radiation exposure adds up, but the dose given during this scan is carefully controlled. Technologists use heavy lead containers and shields to protect both themselves and the patient from unnecessary exposure, ensuring the procedure is handled safely.",
+    "timestamp": "23:43-25:55",
+    "time_start_sec": 1423,
+    "time_end_sec": 1555
+  },
+  {
+    "question": "How can a caregiver reduce scan-day anxiety for a person with dementia before the PET scan appointment?",
+    "answer": "Not knowing what to expect makes anyone anxious, especially someone living with dementia. To ease fears, a caregiver can call the imaging center ahead of time and ask if they can bring their loved one in for a brief tour to see the scanner room. Many centers happily allow this because they want the patient to feel comfortable. Familiarity prevents panic on the day of the test, helping the person cooperate smoothly and avoiding wasted appointments.",
+    "timestamp": "29:39-30:47",
+    "time_start_sec": 1779,
+    "time_end_sec": 1847
+  }
+]
