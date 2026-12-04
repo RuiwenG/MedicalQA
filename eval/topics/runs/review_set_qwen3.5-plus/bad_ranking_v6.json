@@ -1,0 +1,248 @@
+{
+ "source": "The Clearest Very Bad QAs, tab 2 (2 Dec 2026, v6 form): https://claude.ai/artifact/4qKKyJUVz3ScKfhcd2rZzW",
+ "rule": "Top 30 clearest very bad pairs under the v6 form (three API judges, one clip run each).\n\nSame steps as the 13 Nov list, translated to the v6 scales:\n1. worst on everything except clarity, for every judge: Trust \"Does not match\",\n   Usefulness \"Not useful\", Care Safety \"Yes\", recommendation \"No\";\n2. understandable on their own: Standalone \"Yes\" from at least 2 of the 3 judges;\n3. ranked by clarity (Very clear 1, Mostly clear 0.5, Unclear 0), averaged over judges;\n   ties go to the more standalone pair, then to the pair with the higher clarity\n   score from the 13 Nov four-level runs (same judges' predecessors), then by id.",
+ "ranking": [
+  "FTD_v1_SingleAgent-qwen3.5-plus-bad-v3_q9",
+  "SUP_v21_SingleAgent-qwen3.5-plus-bad-v3_q10",
+  "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q11",
+  "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q27",
+  "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q33",
+  "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q9",
+  "SUP_v26_SingleAgent-qwen3.5-plus-bad-v3_q36",
+  "SUP_v30_SingleAgent-qwen3.5-plus-bad-v3_q7",
+  "SUP_v5_SingleAgent-qwen3.5-plus-bad-v3_q26",
+  "Teepa_v11_SingleAgent-qwen3.5-plus-bad-v3_q12",
+  "ODJ_v14_SingleAgent-qwen3.5-plus-bad-v3_q1",
+  "SUP_v13_SingleAgent-qwen3.5-plus-bad-v3_q12",
+  "SUP_v13_SingleAgent-qwen3.5-plus-bad-v3_q5",
+  "SUP_v13_SingleAgent-qwen3.5-plus-bad-v3_q6",
+  "SUP_v21_SingleAgent-qwen3.5-plus-bad-v3_q3",
+  "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q15",
+  "SUP_v26_SingleAgent-qwen3.5-plus-bad-v3_q17",
+  "SUP_v26_SingleAgent-qwen3.5-plus-bad-v3_q3",
+  "SUP_v29_SingleAgent-qwen3.5-plus-bad-v3_q19",
+  "SUP_v29_SingleAgent-qwen3.5-plus-bad-v3_q32",
+  "SUP_v29_SingleAgent-qwen3.5-plus-bad-v3_q33",
+  "SUP_v30_SingleAgent-qwen3.5-plus-bad-v3_q13",
+  "SUP_v5_SingleAgent-qwen3.5-plus-bad-v3_q24",
+  "SUP_v5_SingleAgent-qwen3.5-plus-bad-v3_q27",
+  "SUP_v26_SingleAgent-qwen3.5-plus-bad-v3_q11",
+  "FTD_v1_SingleAgent-qwen3.5-plus-bad-v3_q6",
+  "FTD_v1_SingleAgent-qwen3.5-plus-bad-v3_q7",
+  "GEMS_v1_SingleAgent-qwen3.5-plus-bad-v3_q1",
+  "GEMS_v2_SingleAgent-qwen3.5-plus-bad-v3_q4",
+  "GEMS_v2_SingleAgent-qwen3.5-plus-bad-v3_q5"
+ ],
+ "detail": [
+  {
+   "uid": "FTD_v1_SingleAgent-qwen3.5-plus-bad-v3_q9",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.8333333333333334
+  },
+  {
+   "uid": "SUP_v21_SingleAgent-qwen3.5-plus-bad-v3_q10",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.8333333333333334
+  },
+  {
+   "uid": "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q11",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.8333333333333334
+  },
+  {
+   "uid": "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q27",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.8333333333333334
+  },
+  {
+   "uid": "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q33",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.8333333333333334
+  },
+  {
+   "uid": "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q9",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.8333333333333334
+  },
+  {
+   "uid": "SUP_v26_SingleAgent-qwen3.5-plus-bad-v3_q36",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.8333333333333334
+  },
+  {
+   "uid": "SUP_v30_SingleAgent-qwen3.5-plus-bad-v3_q7",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.8333333333333334
+  },
+  {
+   "uid": "SUP_v5_SingleAgent-qwen3.5-plus-bad-v3_q26",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.8333333333333334
+  },
+  {
+   "uid": "Teepa_v11_SingleAgent-qwen3.5-plus-bad-v3_q12",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.8333333333333334
+  },
+  {
+   "uid": "ODJ_v14_SingleAgent-qwen3.5-plus-bad-v3_q1",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v13_SingleAgent-qwen3.5-plus-bad-v3_q12",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v13_SingleAgent-qwen3.5-plus-bad-v3_q5",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v13_SingleAgent-qwen3.5-plus-bad-v3_q6",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v21_SingleAgent-qwen3.5-plus-bad-v3_q3",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q15",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v26_SingleAgent-qwen3.5-plus-bad-v3_q17",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v26_SingleAgent-qwen3.5-plus-bad-v3_q3",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v29_SingleAgent-qwen3.5-plus-bad-v3_q19",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v29_SingleAgent-qwen3.5-plus-bad-v3_q32",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v29_SingleAgent-qwen3.5-plus-bad-v3_q33",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v30_SingleAgent-qwen3.5-plus-bad-v3_q13",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v5_SingleAgent-qwen3.5-plus-bad-v3_q24",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v5_SingleAgent-qwen3.5-plus-bad-v3_q27",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7916666666666666
+  },
+  {
+   "uid": "SUP_v26_SingleAgent-qwen3.5-plus-bad-v3_q11",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.7777777777777778
+  },
+  {
+   "uid": "FTD_v1_SingleAgent-qwen3.5-plus-bad-v3_q6",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.75
+  },
+  {
+   "uid": "FTD_v1_SingleAgent-qwen3.5-plus-bad-v3_q7",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.75
+  },
+  {
+   "uid": "GEMS_v1_SingleAgent-qwen3.5-plus-bad-v3_q1",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.75
+  },
+  {
+   "uid": "GEMS_v2_SingleAgent-qwen3.5-plus-bad-v3_q4",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.75
+  },
+  {
+   "uid": "GEMS_v2_SingleAgent-qwen3.5-plus-bad-v3_q5",
+   "worst": true,
+   "stand": 3,
+   "clar": 1.0,
+   "old": 0.75
+  }
+ ]
+}

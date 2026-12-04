@@ -47,7 +47,8 @@ def main():
         pairs.update({json.loads(l)["pair_id"]: json.loads(l) for l in S.BAD_PAIRS.open()})
     files = S.normal_files()
     ratings = S.read_ratings(files, {c["pair_id"] for g in normal for c in g})
-    ratings.update(S.read_ratings(S.judge_files(f"{S.GENERATOR}-bad-review-run*"), {c["pair_id"] for g in bad for c in g}))
+    ratings.update(S.read_ratings(S.judge_files(S.G.get("bad_judged", f"{S.GENERATOR}-bad-review-run*")),
+                                  {c["pair_id"] for g in bad for c in g}))
     titles = json.loads((S.HERE / "video_titles.json").read_text())
     flat = S.majority("flat2")
     problems, accepted = [], []
@@ -68,7 +69,8 @@ def main():
                 problems.append(f"{p}: already in the 100-pair set")
             judges = ("go", "gm", "qw") + (("ds",) if files["ds"] and c["class"] != "bad"
                                            and d["dataset"] in ("Master", "Teepa") else ())
-            for k in judges:
+            # Ranked bad pairs were chosen on the ranking's own judge runs (one v6 clip run per judge).
+            for k in (() if "rank" in c else judges):
                 if len(ratings[p].get(k, [])) != 3:
                     problems.append(f"{p}: {S.JUDGES[k][0]} has {len(ratings[p].get(k, []))} of 3 runs")
             ok, why, *_ = T.check(p)
@@ -78,8 +80,13 @@ def main():
                 problems.append(f"{p}: no video title")
             votes = c["subtopic_votes"] if c["class"] == "bad" else round(flat[p][1] * 9)
             if votes < S.MIN_TOPIC_VOTES:
-                problems.append(f"{p}: topic chosen by only {votes} of 9 models")
-            if c["class"] == "bad" and c["flagged_runs"] <= c["judged_runs"] / 2:
+                # A ranked bad pair is chosen by rank, not topic; its topic is shown only for reference.
+                (accepted if "rank" in c else problems).append(f"{p}: topic chosen by only {votes} of 9 models")
+            if c["class"] == "bad" and "rank" in c:
+                if c["failed_runs"]["Trustworthiness"] <= c["judged_runs"] / 2:
+                    problems.append(f"{p}: trustworthiness failed in only {c['failed_runs']['Trustworthiness']} "
+                                    f"of {c['judged_runs']} runs")
+            elif c["class"] == "bad" and c["flagged_runs"] <= c["judged_runs"] / 2:
                 note = f"{p}: intended failure confirmed in only {c['flagged_runs']} of {c['judged_runs']} runs"
                 (accepted if c["intended_failure"] in S.G.get("unconfirmed_ok", {}) else problems).append(note)
     total = sum(len(gn) + len(gb) for gn, gb in zip(normal, bad))
@@ -87,7 +94,8 @@ def main():
     for p in problems:
         print("  " + p)
     if accepted:
-        print(f"{len(accepted)} accepted ({'; '.join(S.G['unconfirmed_ok'].values())}):")
+        reason = "; ".join(S.G.get("unconfirmed_ok", {}).values()) or "ranked bad pairs: topic shown for reference only"
+        print(f"{len(accepted)} accepted ({reason}):")
         for p in accepted:
             print("  " + p)
     sys.exit(1 if problems else 0)

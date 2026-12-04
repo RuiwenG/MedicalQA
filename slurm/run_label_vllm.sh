@@ -40,7 +40,7 @@ read -ra EXTRA <<< "${LABEL_ARGS:-}"
 # LIMIT=20 labels only the first 20 pairs (smoke test); its CSVs need deleting before a full run.
 LIMIT_ARG=(); [[ -n "$LIMIT" ]] && LIMIT_ARG=(--limit "$LIMIT")
 VLLM_ENV="${VLLM_ENV:-/WAVE/workarea/users/cawad/vllm-env}"
-MODEL_ROOT=/WAVE/datasets/oignat_lab
+MODEL_ROOT="${MODEL_ROOT:-/WAVE/datasets/oignat_lab}"  # folder holding the model folders
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 # Same node workarounds as run_judge_vllm.sh: no NVLink between the L40S pairs, no nvcc.
 export NCCL_P2P_DISABLE=1 VLLM_USE_FLASHINFER_SAMPLER=0

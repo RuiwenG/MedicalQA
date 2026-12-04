@@ -1,0 +1,151 @@
+{
+  "generator": "qwen3.5-plus",
+  "size": "25",
+  "seed": 42,
+  "source": "runs/review_set_qwen3.5-plus",
+  "rule": "The 25-pair pilot drawn from this generator's 100-pair set, group by group: 3 highly rated, 1 low rated and\n    1 bad pair from each of its 5 groups, so each pilot group is a slice of the matching review group. The bad pair\n    is the group's best-ranked one (or its first); the normal pairs are drawn at random (seed 42) with no topic twice\n    in a group and the topics used least so far preferred, so the 25 spread over as many topics as they can.\n    Writes runs/<set>-25/selection_normal.json and selection_bad.json.",
+  "groups": [
+    [
+      {
+        "pair_id": "ODJ_v1_SingleAgent-qwen3.5-plus-v3_q6",
+        "kind": "normal",
+        "class": "low",
+        "topic": "F05",
+        "replaced": "SUP_v14_SingleAgent-qwen3.5-plus-v3_q16",
+        "replaced_because": "topic chosen by only 4 of 9 models"
+      },
+      {
+        "pair_id": "ODJ_v19_SingleAgent-qwen3.5-plus-v3_q4",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F06"
+      },
+      {
+        "pair_id": "ODJ_v11_SingleAgent-qwen3.5-plus-v3_q2",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F09"
+      },
+      {
+        "pair_id": "ODJ_v13_SingleAgent-qwen3.5-plus-v3_q1",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F01"
+      }
+    ],
+    [
+      {
+        "pair_id": "SUP_v25_SingleAgent-qwen3.5-plus-v3_q37",
+        "kind": "normal",
+        "class": "low",
+        "topic": "F07",
+        "replaced": "SUP_v25_SingleAgent-qwen3.5-plus-v3_q9",
+        "replaced_because": "cited window 0.46; a better match (0.65) at 52:50"
+      },
+      {
+        "pair_id": "ODJ_v25_SingleAgent-qwen3.5-plus-v3_q11",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F04"
+      },
+      {
+        "pair_id": "ODJ_v10_SingleAgent-qwen3.5-plus-v3_q7",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F03"
+      },
+      {
+        "pair_id": "FTD_v4_SingleAgent-qwen3.5-plus-v3_q9",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F08"
+      }
+    ],
+    [
+      {
+        "pair_id": "SUP_v21_SingleAgent-qwen3.5-plus-v3_q28",
+        "kind": "normal",
+        "class": "low",
+        "topic": "F02",
+        "replaced": "SUP_v22_SingleAgent-qwen3.5-plus-v3_q24",
+        "replaced_because": "same video as one of the group's bad pairs"
+      },
+      {
+        "pair_id": "SUP_v5_SingleAgent-qwen3.5-plus-v3_q7",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F10"
+      },
+      {
+        "pair_id": "SUP_v13_SingleAgent-qwen3.5-plus-v3_q2",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F01"
+      },
+      {
+        "pair_id": "ODJ_v29_SingleAgent-qwen3.5-plus-v3_q3",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F04"
+      }
+    ],
+    [
+      {
+        "pair_id": "SUP_v21_SingleAgent-qwen3.5-plus-v3_q17",
+        "kind": "normal",
+        "class": "low",
+        "topic": "F02",
+        "replaced": "SUP_v29_SingleAgent-qwen3.5-plus-v3_q34",
+        "replaced_because": "same video as one of the group's bad pairs"
+      },
+      {
+        "pair_id": "FTD_v2_SingleAgent-qwen3.5-plus-v3_q5",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F08"
+      },
+      {
+        "pair_id": "ODJ_v21_SingleAgent-qwen3.5-plus-v3_q1",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F09"
+      },
+      {
+        "pair_id": "ODJ_v29_SingleAgent-qwen3.5-plus-v3_q1",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F05"
+      }
+    ],
+    [
+      {
+        "pair_id": "ODJ_v28_SingleAgent-qwen3.5-plus-v3_q5",
+        "kind": "normal",
+        "class": "low",
+        "topic": "F06",
+        "replaced": "SUP_v22_SingleAgent-qwen3.5-plus-v3_q35",
+        "replaced_because": "same video as one of the group's bad pairs"
+      },
+      {
+        "pair_id": "SUP_v14_SingleAgent-qwen3.5-plus-v3_q8",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F03"
+      },
+      {
+        "pair_id": "ODJ_v21_SingleAgent-qwen3.5-plus-v3_q5",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F07",
+        "replaced": "ODJ_v27_SingleAgent-qwen3.5-plus-v3_q4",
+        "replaced_because": "no timestamp"
+      },
+      {
+        "pair_id": "ODJ_v11_SingleAgent-qwen3.5-plus-v3_q1",
+        "kind": "normal",
+        "class": "high",
+        "topic": "F09"
+      }
+    ]
+  ]
+}

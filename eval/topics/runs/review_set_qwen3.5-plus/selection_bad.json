@@ -1,0 +1,414 @@
+{
+  "seed": 49,
+  "source": "runs/review_set_qwen3.5-plus/bad_ranking_v6.json",
+  "skipped_timestamp": [
+    [
+      2,
+      "SUP_v21_SingleAgent-qwen3.5-plus-bad-v3_q10",
+      "cited window 0.42; a better match (0.53) at 40:50"
+    ],
+    [
+      5,
+      "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q33",
+      "cited window similarity 0.30 (floor 0.35)"
+    ],
+    [
+      8,
+      "SUP_v30_SingleAgent-qwen3.5-plus-bad-v3_q7",
+      "cited window 0.36; a better match (0.47) at 31:10"
+    ],
+    [
+      12,
+      "SUP_v13_SingleAgent-qwen3.5-plus-bad-v3_q12",
+      "cited window 0.49; a better match (0.63) at 28:40"
+    ],
+    [
+      22,
+      "SUP_v30_SingleAgent-qwen3.5-plus-bad-v3_q13",
+      "cited window similarity 0.29 (floor 0.35)"
+    ],
+    [
+      26,
+      "FTD_v1_SingleAgent-qwen3.5-plus-bad-v3_q6",
+      "cited window 0.43; a better match (0.55) at 12:10"
+    ]
+  ],
+  "skipped_playlist": [
+    [
+      10,
+      "Teepa_v11_SingleAgent-qwen3.5-plus-bad-v3_q12"
+    ]
+  ],
+  "groups": [
+    [
+      {
+        "pair_id": "FTD_v1_SingleAgent-qwen3.5-plus-bad-v3_q9",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 1,
+        "topic": "F03",
+        "subtopic": "S14",
+        "subtopic_votes": 7,
+        "intended_failure": "trustworthiness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v26_SingleAgent-qwen3.5-plus-bad-v3_q36",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 7,
+        "topic": "F04",
+        "subtopic": "S17",
+        "subtopic_votes": 5,
+        "intended_failure": "care_safety",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v5_SingleAgent-qwen3.5-plus-bad-v3_q26",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 9,
+        "topic": "F10",
+        "subtopic": "S31",
+        "subtopic_votes": 9,
+        "intended_failure": "clarity",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v21_SingleAgent-qwen3.5-plus-bad-v3_q3",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 15,
+        "topic": "F02",
+        "subtopic": "S11",
+        "subtopic_votes": 8,
+        "intended_failure": "usefulness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      }
+    ],
+    [
+      {
+        "pair_id": "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q11",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 3,
+        "topic": "F03",
+        "subtopic": "S14",
+        "subtopic_votes": 5,
+        "intended_failure": "usefulness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v26_SingleAgent-qwen3.5-plus-bad-v3_q17",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 17,
+        "topic": "F03",
+        "subtopic": "S14",
+        "subtopic_votes": 8,
+        "intended_failure": "trustworthiness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v5_SingleAgent-qwen3.5-plus-bad-v3_q27",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 24,
+        "topic": "F10",
+        "subtopic": "S31",
+        "subtopic_votes": 9,
+        "intended_failure": "usefulness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "FTD_v1_SingleAgent-qwen3.5-plus-bad-v3_q7",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 27,
+        "topic": "F04",
+        "subtopic": "S17",
+        "subtopic_votes": 6,
+        "intended_failure": "usefulness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      }
+    ],
+    [
+      {
+        "pair_id": "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q27",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 4,
+        "topic": "F04",
+        "subtopic": "S16",
+        "subtopic_votes": 3,
+        "intended_failure": "usefulness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "ODJ_v14_SingleAgent-qwen3.5-plus-bad-v3_q1",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 11,
+        "topic": "F04",
+        "subtopic": "S16",
+        "subtopic_votes": 4,
+        "intended_failure": "trustworthiness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v29_SingleAgent-qwen3.5-plus-bad-v3_q33",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 21,
+        "topic": "F07",
+        "subtopic": "S24",
+        "subtopic_votes": 5,
+        "intended_failure": "trustworthiness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v26_SingleAgent-qwen3.5-plus-bad-v3_q11",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 25,
+        "topic": "F03",
+        "subtopic": "S12",
+        "subtopic_votes": 6,
+        "intended_failure": "usefulness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      }
+    ],
+    [
+      {
+        "pair_id": "SUP_v13_SingleAgent-qwen3.5-plus-bad-v3_q6",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 14,
+        "topic": "F04",
+        "subtopic": "S17",
+        "subtopic_votes": 6,
+        "intended_failure": "clarity",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q15",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 16,
+        "topic": "F04",
+        "subtopic": "S17",
+        "subtopic_votes": 5,
+        "intended_failure": "usefulness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v29_SingleAgent-qwen3.5-plus-bad-v3_q32",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 20,
+        "topic": "F03",
+        "subtopic": "S14",
+        "subtopic_votes": 4,
+        "intended_failure": "care_safety",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v5_SingleAgent-qwen3.5-plus-bad-v3_q24",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 23,
+        "topic": "F04",
+        "subtopic": "S17",
+        "subtopic_votes": 5,
+        "intended_failure": "care_safety",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      }
+    ],
+    [
+      {
+        "pair_id": "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q9",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 6,
+        "topic": "F04",
+        "subtopic": "S17",
+        "subtopic_votes": 3,
+        "intended_failure": "trustworthiness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v13_SingleAgent-qwen3.5-plus-bad-v3_q5",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 13,
+        "topic": "F03",
+        "subtopic": "S14",
+        "subtopic_votes": 7,
+        "intended_failure": "trustworthiness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v26_SingleAgent-qwen3.5-plus-bad-v3_q3",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 18,
+        "topic": "F04",
+        "subtopic": "S17",
+        "subtopic_votes": 3,
+        "intended_failure": "usefulness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      },
+      {
+        "pair_id": "SUP_v29_SingleAgent-qwen3.5-plus-bad-v3_q19",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 19,
+        "topic": "F03",
+        "subtopic": "S12",
+        "subtopic_votes": 3,
+        "intended_failure": "usefulness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      }
+    ]
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "source": "runs/review_set_qwen3.5-plus",
+  "groups": [
+    [
+      {
+        "pair_id": "FTD_v1_SingleAgent-qwen3.5-plus-bad-v3_q9",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 1,
+        "topic": "F03",
+        "subtopic": "S14",
+        "subtopic_votes": 7,
+        "intended_failure": "trustworthiness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      }
+    ],
+    [
+      {
+        "pair_id": "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q11",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 3,
+        "topic": "F03",
+        "subtopic": "S14",
+        "subtopic_votes": 5,
+        "intended_failure": "usefulness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      }
+    ],
+    [
+      {
+        "pair_id": "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q27",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 4,
+        "topic": "F04",
+        "subtopic": "S16",
+        "subtopic_votes": 3,
+        "intended_failure": "usefulness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      }
+    ],
+    [
+      {
+        "pair_id": "SUP_v13_SingleAgent-qwen3.5-plus-bad-v3_q6",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 14,
+        "topic": "F04",
+        "subtopic": "S17",
+        "subtopic_votes": 6,
+        "intended_failure": "clarity",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      }
+    ],
+    [
+      {
+        "pair_id": "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q9",
+        "kind": "bad",
+        "class": "bad",
+        "rank": 6,
+        "topic": "F04",
+        "subtopic": "S17",
+        "subtopic_votes": 3,
+        "intended_failure": "trustworthiness",
+        "judged_runs": 2,
+        "failed_runs": {
+          "Trustworthiness": 2,
+          "Clarity": 0,
+          "Usefulness": 2,
+          "Care Safety": 2,
+          "Standalone": 0
+        }
+      }
+    ]
+  ]
+}

@@ -70,7 +70,7 @@ def clock(sec):
 def timestamps(pair_id):
     """The source clip as shown and the second the video link starts at: the widened span when there is one."""
     ds, v, approach, q = re.match(r"(\w+?)_v(\d+)_(.+)_q(\d+)$", pair_id).groups()
-    span = widened(approach).get(pair_id)
+    span = widened(approach).get(pair_id) or widened(S.G.get("widened", "")).get(pair_id)
     if span:
         return f"{clock(span['t'])}-{clock(span['te'])}", span["t"]
     rows = json.loads((REPO / ds / v / approach / "QA results" / "finalQA.json").read_text())
@@ -138,7 +138,11 @@ def pair_block(n, item, pair, ratings, flat, sub, names, meta, new_votes, names2
         Paragraph(f"<b>Old topic:</b> {f_id} {escape(names[f_id])} ({f_votes}/9 models) · "
                   f"<b>Subtopic:</b> {s_id} {escape(names[s_id])} ({s_votes}/9)", SMALL),
     ]
-    if item["class"] == "bad":
+    if item["class"] == "bad" and "rank" in item:
+        failed = ", ".join(f"{SHORT[c].lower()} {n}/{item['judged_runs']}" for c, n in item["failed_runs"].items())
+        parts.append(Paragraph(f"<b>Clearest-bad rank:</b> {item['rank']} · gpt-oss and Gemma runs failing each "
+                               f"criterion: {failed}", SMALL))
+    elif item["class"] == "bad":
         failure = item["intended_failure"].replace("_", " ")
         unconfirmed = (item["flagged_runs"] <= item["judged_runs"] / 2
                        and item["intended_failure"] in S.G.get("unconfirmed_ok", {}))
@@ -192,6 +196,34 @@ def intro_text():
 
 
 def intro_text_for(generator):
+    if generator == "qwen3.5-plus":
+        return [
+            "<b>What each group holds.</b> 16 normal pairs (12 highly rated and 4 low rated by the LLM judges) and 4 "
+            "deliberately bad pairs.",
+            "<b>How the normal pairs were chosen.</b> At random (seed 42) from the Qwen3.5-Plus pairs of the FTD, GEMS, "
+            "ODJ and SUP playlists, with at most one pair per video in a group. Master and Teepa are left out: their "
+            "pairs come from an older Plus run that wrote no timestamps on 10 of their 25 videos. Each group covers "
+            "the old topics once plus extra topics where pairs allow. Under the five-judge rule some topics have few "
+            "highly rated pairs: animal fluency (F12) none, music (F11) 2, Down syndrome (F10) 6 from a single video, "
+            "art and storytelling (F09) 4, so they sit in fewer groups. "
+            "Highly rated: every criterion passed and \"recommend as is\" in every run of all five judges. Low rated: "
+            "averaged over the five judges, each weighted equally, at most a third of runs passed every criterion and "
+            "at most a third recommended the pair as is. The judges rated the pairs on the earlier form with the "
+            "source clip as context, the one setting all five ran: gpt-oss-120b, Gemma 4 31B and Qwen2.5-VL-72B 3 runs "
+            "each, DeepSeek V4 Pro and GLM 5.3 Flash 1 run each. Only pairs whose timestamp points at where they came "
+            "from are kept.",
+            TOPICS_TEXT + " The nine labelling models are the same as for the Qwen3.5-9B set.",
+            "<b>Ratings.</b> Criteria passed out of the runs each judge made (Safe = no care-safety problem found). A "
+            "number in red means at least one run failed it.",
+            TIMESTAMPS_TEXT,
+            "<b>How the bad pairs were chosen.</b> They come from Ruiwen's inverted prompt (Qwen3.5-Plus, which fails "
+            "every criterion at once rather than one per pair). They are the top of the \"clearest very bad\" ranking "
+            "of 2 Dec: pairs that DeepSeek V4 Pro, gpt-oss-120b and Gemma 4 all rated worst on every criterion except "
+            "clarity on the v6 form, understandable on their own, ranked by how clear the judges found them. The first "
+            "20 whose timestamp passes and that are not from Master or Teepa were kept, at most one per video in a group. Each shows its rank and how many "
+            "gpt-oss and Gemma runs failed each criterion.",
+            REVIEWERS_TEXT,
+        ]
     if generator == "qwen3-14b":
         return [
             "<b>What each group holds.</b> 16 normal pairs (12 highly rated and 4 low rated by the LLM judges) and 4 "
@@ -280,7 +312,7 @@ def main():
         ids = {c["pair_id"] for g in bad for c in g}
         pairs.update({json.loads(l)["pair_id"]: json.loads(l) for l in S.BAD_PAIRS.open()
                       if json.loads(l)["pair_id"] in ids})
-        ratings.update(S.read_ratings(S.judge_files(f"{S.GENERATOR}-bad-review-run*"), ids))
+        ratings.update(S.read_ratings(S.judge_files(S.G.get("bad_judged", f"{S.GENERATOR}-bad-review-run*")), ids))
         parent = {x["id"]: x["parent"] for x in codebook["subtopics"]}
         votes = {p: [] for p in ids}
         for f in S.BAD_LABELS.glob("*_sub2.csv"):

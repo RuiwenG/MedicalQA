@@ -24,6 +24,16 @@ topic model's encoder and cutoff (all-mpnet-base-v2, cosine >= 0.95), bad pairs 
 pairs_qwen3.5-9b-bad-v3.jsonl labelled into runs/llm_labels_qwen35-9b-bad, and every
 output in runs/review_set_qwen3.5-9b. Pass the same --generator to every stage.
 
+--generator qwen3.5-plus builds the same 100-pair set from the Qwen3.5-Plus pairs (labels in
+runs/llm_labels_qwen35plus). Highly and low rated come from all five judges together, each weighted
+equally, on their clip-context runs of the earlier form (see pair_class). Its bad pairs are not one per intended failure: they are the top of the "clearest
+very bad" ranking (runs/review_set_qwen3.5-plus/bad_ranking_v6.json: rated worst on every
+criterion but clarity by every judge, then ranked by clarity), the first 20 whose timestamp
+passes, dealt so a group never holds two bad pairs from one video (decided 2026-12-03). Master and
+Teepa pairs are left out, normal and bad alike: those playlists come from an older Plus run that
+wrote no timestamps on 10 of their 25 videos.
+  select_review_set.py --generator qwen3.5-plus [--stage normal | bad-ranked | swap-normal]   (in that order)
+
 --size 25 builds a smaller set after the 100-pair one, in runs/<that set's folder>-25:
 5 groups of 5 (3 highly rated, 1 low rated, 1 bad), none of them in the 100-pair set.
 Four normal slots cannot hold every topic, so each topic with pairs goes in at least
@@ -63,7 +73,8 @@ EXCLUDE = set()  # pairs a smaller set must not reuse: everything in the 100-pai
 CRITERIA = ["Trustworthiness", "Clarity", "Usefulness", "Care Safety", "Standalone"]
 FAILURES = ["trustworthiness", "clarity", "usefulness", "care_safety"]
 JUDGES = {"ds": ("DeepSeek V4 Pro", "deepseek-v4-pro"), "go": ("gpt-oss-120b", "openai-gpt-oss-120b"),
-          "gm": ("Gemma 4 31B", "google-gemma-4-31b-it"), "qw": ("Qwen2.5-VL-72B", "qwen2.5-vl-72b-awq")}
+          "gm": ("Gemma 4 31B", "google-gemma-4-31b-it"), "qw": ("Qwen2.5-VL-72B", "qwen2.5-vl-72b-awq"),
+          "gl": ("GLM 5.3 Flash", "glm-5.3-flash")}
 # Per generator: its pairs, label folder, judge tags of the normal pairs, bad pairs and their labels, output folder.
 # dup: the topic-model run whose assignments.csv lists near-duplicates; None finds them here.
 GENERATORS = {
@@ -79,6 +90,22 @@ GENERATORS = {
                        "gpt-oss-120b and Gemma 4 flagged clarity in 7 of 240 runs (trustworthiness 208, "
                        "usefulness 206); its 'unclear' pairs come out clear but fabricated. The best candidate "
                        "per slot is kept for the human raters, and the failure is reported (decided 2026-10-27).")}},
+    # Master and Teepa pairs keep the original run's folder name (SingleAgent); pairs file built from
+    # eval/llm_judge/qa_data_qwen35plus-v3.json so its ids match the judge CSVs.
+    "qwen3.5-plus": {"name": "Qwen3.5-Plus", "pairs": "pairs_qwen3.5-plus-v3.jsonl", "labels": "llm_labels_qwen35plus",
+                     "dup": None, "judged": ["qwen35plus-v3-clip-run*", "qwen35plus-v3-low-clip-run*"],
+                     "bad_pairs": "pairs_qwen3.5-plus-bad-v3.jsonl",
+                     "bad_labels": "llm_labels_qwen35plus-bad", "out": "review_set_qwen3.5-plus",
+                     "bad_ranking": "bad_ranking_v6.json", "bad_judged": "qwen3.5-plus-bad-v3-clip-run*",
+                     "widened": "qwen35plus-v3",
+                     # High/low from all five judges on the earlier form, clip context (the one context GLM
+                     # ran): 3 runs each of gpt-oss, Gemma 4 and Qwen2.5-VL-72B, 1 of DeepSeek and GLM.
+                     "class_judges": ["go", "gm", "qw", "ds", "gl"],
+                     # Never two pairs from one video in a group; a one-video topic's spare slot goes elsewhere.
+                     "one_per_video": True,
+                     # Master and Teepa come from an older Plus run that wrote no timestamps on 10 of their
+                     # 25 videos (commit c7450ab9); the set uses only the later run's playlists (2026-12-03).
+                     "skip_datasets": ["Master", "Teepa"]},
 }
 GENERATOR = "qwen3-14b"
 G = GENERATORS[GENERATOR]
@@ -98,6 +125,11 @@ def use(generator, size="100"):
         for g in json.loads((HERE / "runs" / G["out"] / f).read_text())["groups"] for c in g}
 
 
+def left_out(pair_id):
+    """True for a pair from a playlist this generator's set leaves out (G["skip_datasets"])."""
+    return pair_id.split("_")[0] in G.get("skip_datasets", [])
+
+
 def load_pairs():
     return {json.loads(line)["pair_id"]: json.loads(line) for line in (HERE / G["pairs"]).open()}
 
@@ -107,7 +139,8 @@ def normal_files():
     files = defaultdict(list)
     for tag in G["judged"]:
         for k, fs in judge_files(tag).items():
-            files[k] += fs
+            if k not in G.get("skip_judges", []):
+                files[k] += fs
     return files
 
 
@@ -170,6 +203,26 @@ def rating_class(runs):
     return "mid"
 
 
+def pair_class(r):
+    """high / low / mid for one pair's ratings ({judge: [runs]}). With the default two judges (gpt-oss and
+    Gemma 4) their runs are pooled (rating_class). With G["class_judges"], each judge counts equally whatever
+    its number of runs: high = every run of every judge passed every criterion and recommended the pair as
+    is; low = averaged over the judges, at most a third of runs passed everything and at most a third
+    recommended as is. A pair some judge did not rate is mid."""
+    judges = G.get("class_judges")
+    if not judges:
+        return rating_class(r["go"] + r["gm"])
+    if any(not r.get(k) for k in judges):
+        return "mid"
+    allpass = [sum(all(x["criteria"].values()) for x in r[k]) / len(r[k]) for k in judges]
+    rec = [sum(x["recommendation"] == "Yes" for x in r[k]) / len(r[k]) for k in judges]
+    if min(allpass) == 1 and min(rec) == 1:
+        return "high"
+    if sum(allpass) / len(judges) <= 1 / 3 and sum(rec) / len(judges) <= 1 / 3:
+        return "low"
+    return "mid"
+
+
 def majority(level):
     """{pair_id: (label, share of the models)}: label_agreement.py's majority_<level>.csv where it exists,
     else counted here the same way from the round-2 labels (flat2 is each model's subtopic's parent)."""
@@ -201,7 +254,8 @@ def topic_quotas(rng, topics, roomy, supply):
     plan = []
     for g in range(GROUPS):
         own = [t for t in topics if g in member[t]]
-        pool = [t for t in topics if extras_left[t] < cap and t in roomy]
+        # An extra slot needs a highly rated pair the topic's own slots have not already used up.
+        pool = [t for t in topics if extras_left[t] < cap and t in roomy and len(member[t]) + extras_left[t] < supply[t]]
         rng.shuffle(pool)
         pool.sort(key=lambda t: extras_left[t])
         extra = pool[:HIGH + LOW - len(own)]
@@ -242,9 +296,9 @@ def select_normal():
     ratings = read_ratings(normal_files(), set(pairs))
     pool = defaultdict(list)  # (topic, class) -> pair ids
     for p in pairs:
-        if dup[p] or is_excluded(pairs[p]["dataset"], pairs[p]["video"]) or p in EXCLUDE:
+        if dup[p] or is_excluded(pairs[p]["dataset"], pairs[p]["video"]) or p in EXCLUDE or left_out(p):
             continue
-        cls = rating_class(ratings[p]["go"] + ratings[p]["gm"])
+        cls = pair_class(ratings[p])
         if cls != "mid":
             pool[(flat[p][0], cls)].append(p)
     for v in pool.values():
@@ -277,8 +331,19 @@ def select_normal():
             take(free(t, "low", videos)[0], t, "low")
             options.remove(t)
         for t in list(remaining):
-            cands = free(t, "high", videos) or free(t, "high", set())  # one-video topics may repeat a video
-            take(cands[0], t, "high")
+            cands = free(t, "high", videos) or (free(t, "high", set()) if not G.get("one_per_video") else [])
+            if cands:  # one-video topics may repeat a video, unless the generator forbids it
+                take(cands[0], t, "high")
+            else:
+                remaining.remove(t)
+        # Slots the topic plan could not fill (small topics used up): the topic with most highly rated pairs left,
+        # at most twice in the group. Never reached for Qwen3-14B or Qwen3.5-9B.
+        while sum(c["class"] == "high" for c in chosen) < HIGH:
+            in_group = Counter(c["topic"] for c in chosen)
+            t = max((t for t in topics if in_group[t] < 2 and free(t, "high", videos)),
+                    key=lambda t: (len(free(t, "high", videos)), rng.random()))
+            remaining.append(t)
+            take(free(t, "high", videos)[0], t, "high")
         groups.append(chosen)
 
     selection = {"generator": GENERATOR, "size": SIZE, "seed": SEED, "rule": rule_text(), "groups": groups}
@@ -453,6 +518,89 @@ def bad_reuse():
     print("bad pairs:", [(c["intended_failure"], f"{c['flagged_runs']}/{c['judged_runs']}") for g in groups for c in g])
 
 
+def bad_ranked():
+    """Bad pairs taken in rank order from a ranking (G["bad_ranking"] in the output folder): the first
+    GROUPS x BAD whose timestamp passes, each dealt to the group with the fewest bad pairs that holds
+    neither a bad nor a normal pair from its video (ties at random). swap-normal then replaces any
+    normal pair that shares a video with its group's bad pairs, should none be free."""
+    import timestamp_check as T
+    rng = random.Random(SEED + 7)
+    ranking = json.loads((OUT / G["bad_ranking"]).read_text())["ranking"]
+    bad = {json.loads(l)["pair_id"]: json.loads(l) for l in BAD_PAIRS.open()}
+    normal = json.loads((OUT / "selection_normal.json").read_text())["groups"]
+    picked, skipped = [], []
+    left = []
+    for rank, p in enumerate(ranking, 1):
+        if len(picked) == GROUPS * BAD:
+            break
+        if left_out(p):
+            left.append((rank, p))
+            continue
+        ok, why, *_ = T.check(p)
+        (picked if ok else skipped).append((rank, p) if ok else (rank, p, why))
+    if len(picked) < GROUPS * BAD:
+        raise SystemExit(f"only {len(picked)} ranked bad pairs pass the timestamp check")
+    ratings = read_ratings(judge_files(G["bad_judged"]), {p for _, p in picked})
+    label = bad_majority()
+    parent = {x["id"]: x["parent"] for x in json.loads((HERE / "codebook_v1.json").read_text())["subtopics"]}
+    video = lambda p: (bad[p]["dataset"], bad[p]["video"])  # noqa: E731
+    groups = [[] for _ in range(GROUPS)]
+    # Most-repeated videos first, so they spread before the groups fill.
+    per_video = Counter(video(p) for _, p in picked)
+    for rank, p in sorted(picked, key=lambda x: (-per_video[video(x[1])], x[0])):
+        open_ = [g for g in range(GROUPS) if len(groups[g]) < BAD and video(p) not in {video(c["pair_id"]) for c in groups[g]}]
+        if not open_:
+            raise SystemExit(f"cannot place {p}: every open group already has a bad pair from its video")
+        g = min(open_, key=lambda g: (video(p) in normal_videos(normal[g]), len(groups[g]), rng.random()))
+        runs = ratings[p]["go"] + ratings[p]["gm"]
+        sub, votes = label.get(p, ("", 0))
+        groups[g].append({"pair_id": p, "kind": "bad", "class": "bad", "rank": rank,
+                          "topic": parent.get(sub, ""), "subtopic": sub, "subtopic_votes": votes,
+                          "intended_failure": bad[p]["intended_failure"], "judged_runs": len(runs),
+                          "failed_runs": {c: sum(not r["criteria"][c] for r in runs) for c in CRITERIA}})
+    for g in groups:
+        g.sort(key=lambda c: c["rank"])
+    (OUT / "selection_bad.json").write_text(json.dumps(
+        {"seed": SEED + 7, "source": f"runs/{G['out']}/{G['bad_ranking']}", "skipped_timestamp": skipped,
+         "skipped_playlist": left,
+         "groups": groups}, indent=2))
+    print("bad pairs by group (rank):", [[c["rank"] for c in g] for g in groups])
+    print("skipped for timestamp:", [(r, p.split("_")[0] + p.split("_")[1], why) for r, p, why in skipped])
+
+
+def subset_25():
+    """The 25-pair pilot drawn from this generator's 100-pair set, group by group: 3 highly rated, 1 low rated and
+    1 bad pair from each of its 5 groups, so each pilot group is a slice of the matching review group. The bad pair
+    is the group's best-ranked one (or its first); the normal pairs are drawn at random (seed 42) with no topic twice
+    in a group and the topics used least so far preferred, so the 25 spread over as many topics as they can.
+    Writes runs/<set>-25/selection_normal.json and selection_bad.json."""
+    rng = random.Random(SEED)
+    normal = json.loads((OUT / "selection_normal.json").read_text())["groups"]
+    bad = json.loads((OUT / "selection_bad.json").read_text())["groups"]
+    used = Counter()
+    groups_n, groups_b = [], []
+    for gn, gb in zip(normal, bad):
+        chosen = []
+        for cls, k in (("low", 1), ("high", 3)):
+            for _ in range(k):
+                cands = [c for c in gn if c["class"] == cls and c not in chosen
+                         and c["topic"] not in {x["topic"] for x in chosen}]
+                rng.shuffle(cands)
+                c = min(cands, key=lambda c: used[c["topic"]])
+                used[c["topic"]] += 1
+                chosen.append(c)
+        groups_n.append(chosen)
+        groups_b.append([min(gb, key=lambda c: c.get("rank", 0))])
+    out = OUT.parent / (OUT.name + "-25")
+    out.mkdir(exist_ok=True)
+    src = f"runs/{OUT.name}"
+    (out / "selection_normal.json").write_text(json.dumps(
+        {"generator": GENERATOR, "size": "25", "seed": SEED, "source": src, "rule": subset_25.__doc__.split("\n\n")[0],
+         "groups": groups_n}, indent=2))
+    (out / "selection_bad.json").write_text(json.dumps({"source": src, "groups": groups_b}, indent=2))
+    print("pilot topics:", dict(sorted(used.items())), "| bad ranks:", [g[0].get("rank") for g in groups_b])
+
+
 def bad_final():
     """Keep, per slot, the candidate the judges flag most for its intended failure."""
     rng = random.Random(SEED + 2)
@@ -514,8 +662,8 @@ def swap_normal():
             videos = {video(x["pair_id"]) for x in g if x is not c} | bad_videos[gi]
             def candidates(topic):
                 cands = [p for p in pairs if p not in used and p not in EXCLUDE and not dup[p] and flat[p][0] == topic
-                         and not is_excluded(*video(p)) and video(p) not in videos
-                         and rating_class(ratings[p]["go"] + ratings[p]["gm"]) == c["class"]]
+                         and not is_excluded(*video(p)) and not left_out(p) and video(p) not in videos
+                         and pair_class(ratings[p]) == c["class"]]
                 cands = [p for p in cands if round(flat[p][1] * 9) >= MIN_TOPIC_VOTES]
                 rng.shuffle(cands)
                 return next((p for p in cands if T.check(p)[0]), None)
@@ -541,15 +689,15 @@ def swap_normal():
 def main():
     import argparse
     ap = argparse.ArgumentParser()
-    ap.add_argument("--stage", choices=["normal", "bad-candidates", "bad-more", "bad-final", "bad-reuse", "swap-normal"],
-                    default="normal")
+    ap.add_argument("--stage", choices=["normal", "bad-candidates", "bad-more", "bad-final", "bad-reuse", "bad-ranked",
+                                        "swap-normal", "subset-25"], default="normal")
     ap.add_argument("--size", choices=list(SIZES), default="100")
     ap.add_argument("--generator", choices=list(GENERATORS), default=GENERATOR)
     args = ap.parse_args()
     use(args.generator, args.size)
     stage = args.stage
     {"normal": select_normal, "bad-candidates": bad_candidates, "bad-more": bad_more, "bad-final": bad_final,
-     "bad-reuse": bad_reuse,
+     "bad-reuse": bad_reuse, "bad-ranked": bad_ranked, "subset-25": subset_25,
      "swap-normal": swap_normal}[stage]()
 
 
