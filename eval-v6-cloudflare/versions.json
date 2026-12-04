@@ -3,39 +3,39 @@
  "pairs_per_version": 5,
  "versions": {
   "1": [
-   "ODJ_v11_SingleAgent-qwen3.5-plus-v3_q2",
-   "ODJ_v19_SingleAgent-qwen3.5-plus-v3_q4",
+   "FTD_v1_SingleAgent-qwen3.5-plus-bad-v3_q9",
    "ODJ_v13_SingleAgent-qwen3.5-plus-v3_q1",
+   "ODJ_v11_SingleAgent-qwen3.5-plus-v3_q2",
    "ODJ_v1_SingleAgent-qwen3.5-plus-v3_q6",
-   "FTD_v1_SingleAgent-qwen3.5-plus-bad-v3_q9"
+   "ODJ_v19_SingleAgent-qwen3.5-plus-v3_q4"
   ],
   "2": [
    "FTD_v4_SingleAgent-qwen3.5-plus-v3_q9",
+   "ODJ_v25_SingleAgent-qwen3.5-plus-v3_q11",
    "ODJ_v10_SingleAgent-qwen3.5-plus-v3_q7",
    "SUP_v25_SingleAgent-qwen3.5-plus-v3_q37",
-   "ODJ_v25_SingleAgent-qwen3.5-plus-v3_q11",
    "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q11"
   ],
   "3": [
    "SUP_v5_SingleAgent-qwen3.5-plus-v3_q7",
-   "ODJ_v29_SingleAgent-qwen3.5-plus-v3_q3",
    "SUP_v13_SingleAgent-qwen3.5-plus-v3_q2",
-   "SUP_v21_SingleAgent-qwen3.5-plus-v3_q28",
-   "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q27"
+   "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q27",
+   "ODJ_v29_SingleAgent-qwen3.5-plus-v3_q3",
+   "SUP_v21_SingleAgent-qwen3.5-plus-v3_q28"
   ],
   "4": [
-   "FTD_v2_SingleAgent-qwen3.5-plus-v3_q5",
+   "ODJ_v29_SingleAgent-qwen3.5-plus-v3_q1",
+   "SUP_v13_SingleAgent-qwen3.5-plus-bad-v3_q6",
    "ODJ_v21_SingleAgent-qwen3.5-plus-v3_q1",
    "SUP_v21_SingleAgent-qwen3.5-plus-v3_q17",
-   "ODJ_v29_SingleAgent-qwen3.5-plus-v3_q1",
-   "SUP_v13_SingleAgent-qwen3.5-plus-bad-v3_q6"
+   "FTD_v2_SingleAgent-qwen3.5-plus-v3_q5"
   ],
   "5": [
-   "SUP_v14_SingleAgent-qwen3.5-plus-v3_q8",
-   "ODJ_v21_SingleAgent-qwen3.5-plus-v3_q5",
-   "ODJ_v11_SingleAgent-qwen3.5-plus-v3_q1",
    "ODJ_v28_SingleAgent-qwen3.5-plus-v3_q5",
-   "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q9"
+   "ODJ_v11_SingleAgent-qwen3.5-plus-v3_q1",
+   "ODJ_v21_SingleAgent-qwen3.5-plus-v3_q5",
+   "SUP_v22_SingleAgent-qwen3.5-plus-bad-v3_q9",
+   "SUP_v14_SingleAgent-qwen3.5-plus-v3_q8"
   ]
  }
 }

@@ -4,7 +4,8 @@ Reads runs/<folder>/selection_normal.json and selection_bad.json (5 groups: 4 no
 from select_review_set.py --stage subset-25) and rewrites, for both hosting folders (eval-v6-netlify,
 eval-v6-cloudflare) and the local preview (eval-v6-web):
   qa_data.json      the 25 pairs with their clip windows (eval/widen_timestamps.py spans) and video links
-  versions.json     the five groups: 4 normal pairs in random order (seed 42), then the bad pair
+  versions.json     the five groups: 4 normal pairs in random order (seed 42), with the bad pair at a
+                    different position in each group
   transcripts.json  the caption segments of each source video; a video already in the sites keeps its
                     current segments, a new one takes <Dataset>/<video>/Transcript/transcript-en.json
   config.js         ONLY_APPROACHES gains the set's two approaches
@@ -51,11 +52,14 @@ def main():
     titles = json.loads((S.HERE / "video_titles.json").read_text())
     rng = random.Random(S.SEED)
 
+    bad_slot = rng.sample(range(5), 5)
     versions, qa, videos = {}, [], {}
     for gi, (gn, gb) in enumerate(zip(normal, bad), 1):
         order = [c["pair_id"] for c in gn]
         rng.shuffle(order)
-        order.append(gb[0]["pair_id"])
+        # The bad pair takes a different position in each group (a random permutation of 1-5), so reviewers
+        # cannot expect it in one place.
+        order.insert(bad_slot[gi - 1], gb[0]["pair_id"])
         versions[str(gi)] = order
         for p in order:
             d = pairs[p]

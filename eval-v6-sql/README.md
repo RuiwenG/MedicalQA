@@ -7,7 +7,8 @@ ratings in the existing Supabase project.
 
 The 25 Q&As are the Qwen3.5-Plus pilot (3 December 2026): from each of the five
 groups of the 100-pair Plus review set, 3 highly rated, 1 low rated and 1
-deliberately bad Q&A, with the bad one always fifth. The set, its rules and a
+deliberately bad Q&A, in random order with the bad one at a different position
+in each group. The set, its rules and a
 spreadsheet of it are in `eval/topics/runs/review_set_qwen3.5-plus-25/`;
 `python eval/topics/build_v6_site_data.py --generator qwen3.5-plus --folder
 review_set_qwen3.5-plus-25` rebuilds the site data and the load script from it.
