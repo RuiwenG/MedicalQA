@@ -1,4 +1,4 @@
--- Read-only verification after 01_create_v6.sql and 02_load_version_pairs_v6.sql.
+-- Read-only verification after loading or replacing the v6 selection with 02 or 02b.
 
 -- All eight objects must be non-null.
 select
@@ -49,10 +49,16 @@ select
              and public.role_details_ok_v6(annotator_role_details, annotator_groups) is not true)))
         as invalid_rating_profiles;
 
--- Expected: five versions with 5 distinct pairs each for Phase 0: 25 total.
--- Qwen3.5-9B v3: 20 normal outputs and 5 deliberately negative outputs.
-select eval_version, count(*) as qnas, count(distinct (dataset, video)) as videos
+-- Expected for Phase 0: five versions with five distinct source videos each.
+-- Each version has four normal Qwen3.5-Plus pairs (three highly rated and one low rated)
+-- and one deliberately bad Qwen3.5-Plus pair.
+select eval_version,
+       count(*) as qnas,
+       count(distinct (dataset, video)) as videos,
+       count(*) filter (where approach = 'SingleAgent-qwen3.5-plus-v3') as plus_normal_qnas,
+       count(*) filter (where approach = 'SingleAgent-qwen3.5-plus-bad-v3') as plus_bad_qnas
 from public.version_pairs_v6
+where eval_version between 1 and 5
 group by eval_version
 order by eval_version;
 select approach, count(*)
