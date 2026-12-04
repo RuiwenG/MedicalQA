@@ -5,9 +5,18 @@ layout and **Read full answer**. They use the same 25 Q&As, source clips and
 transcripts as the local preview. The two sites share the v6 assignments and
 ratings in the existing Supabase project.
 
-The 25 transcript excerpts use the source videos’ English captions and the
-approved clip windows. The source provides word timestamps for 23 excerpts.
-Two excerpts use whole caption cues. [Transcript review](../eval-v6-transcript-review.md)
+The 25 Q&As are the Qwen3.5-Plus pilot (3 December 2026): from each of the five
+groups of the 100-pair Plus review set, 3 highly rated, 1 low rated and 1
+deliberately bad Q&A, with the bad one always fifth. The set, its rules and a
+spreadsheet of it are in `eval/topics/runs/review_set_qwen3.5-plus-25/`;
+`python eval/topics/build_v6_site_data.py --generator qwen3.5-plus --folder
+review_set_qwen3.5-plus-25` rebuilds the site data and the load script from it.
+It replaced the earlier Qwen3.5-9B selection.
+
+Each clip shows the transcript segments that overlap its window. Videos that
+were already in the earlier selection keep their English caption track; the
+others use the repository transcript the Q&As were generated from.
+[Transcript review](../eval-v6-transcript-review.md)
 
 The study uses the v5 routing rules. Each group has five Q&As and starts with
 three medical and two non-medical slots. Healthcare professionals and students
@@ -25,7 +34,10 @@ the SQL Editor in order.
    function and research views. It stores the six responses, video skips and
    optional notes.
 2. [02_load_version_pairs_v6.sql](02_load_version_pairs_v6.sql) loads the 25
-   selected Q&As into five groups of five.
+   selected Q&As into five groups of five. If an earlier selection is already
+   loaded, run [02b_replace_version_pairs_v6.sql](02b_replace_version_pairs_v6.sql)
+   instead: it swaps the selection and stops if anyone has been assigned a
+   version or has rated a Q&A.
 3. [03_verify_v6.sql](03_verify_v6.sql) checks the selection, permissions and
    routing settings. Expect five rows with five Q&As each and zero ratings
    before testing.

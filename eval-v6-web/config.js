@@ -12,5 +12,7 @@ window.EVAL_CONFIG = {
     "SingleAgent-qwen3-14b-bad-v3",
     "SingleAgent-qwen3.5-9b-v3",
     "SingleAgent-qwen3.5-9b-bad-v3",
+    "SingleAgent-qwen3.5-plus-bad-v3",
+    "SingleAgent-qwen3.5-plus-v3",
   ],
 };

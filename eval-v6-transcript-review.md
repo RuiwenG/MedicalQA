@@ -1,36 +1,36 @@
 # MedicalQA v6 transcript review
 
-Reviewed all 25 clips across 23 source videos. The video IDs match the study
-dataset and the transcript text comes from the source videos’ English caption
-tracks. The source provides word timestamps for 23 clips. Two clips use
-whole caption cues, which can extend across a clip boundary.
+The v6 study shows the 25 Q&As of the Qwen3.5-Plus pilot (3 December 2026), from 18 source videos.
+Each clip window is the pair's widened source span (eval/widen_timestamps.py), and the site shows the
+transcript segments that overlap it. 14 clips come from videos that were already in the earlier
+Qwen3.5-9B selection and keep that selection's English caption track; the other 11 use the
+repository transcript (`<Dataset>/<video>/Transcript/transcript-en.json`), the text the Q&As were
+generated from. These have not yet been checked against the published caption tracks.
 
-The review uses the published caption tracks and the approved clip windows.
-
-| Group and Q&A | Q&A question | Source video and clip | Caption timing |
-| --- | --- | --- | --- |
-| 1.1 | What is the difference between trying to restore a lost skill and compensating for it? | [2:06–2:31](https://www.youtube.com/watch?v=NDlKfv_FESg&t=126s) | Word timestamps |
-| 1.2 | Why does the caregiver use the word "push" instead of "pull" when helping lower pants? | [11:06–11:45](https://www.youtube.com/watch?v=pHOyLAXlkDA&t=666s) | Word timestamps |
-| 1.3 | How can sharing artwork help reduce the frustration of having to repeat the same explanations to family members? | [6:38–6:57](https://www.youtube.com/watch?v=JhzY5c7JR3g&t=398s) | Word timestamps |
-| 1.4 | Why is it important to define dementia as a condition rather than just a disease? | [44:48–45:32](https://www.youtube.com/watch?v=RzBsBZb6tF8&t=2688s) | Word timestamps |
-| 1.5 | What is the correct way to hold a person's arms when helping them sit on a bed? | [11:07–11:24](https://www.youtube.com/watch?v=uajOxJ2mQ3s&t=667s) | Word timestamps |
-| 2.1 | What does the word "perseverance" mean in the context of caregiving? | [57:33–57:54](https://www.youtube.com/watch?v=o2vfrYCW-I0&t=3453s) | Word timestamps |
-| 2.2 | Is it true that a person with dementia stops feeling emotions or pain as the disease progresses? | [5:32–5:51](https://www.youtube.com/watch?v=g2uAUBdw544&t=332s) | Word timestamps |
-| 2.3 | What is the ultimate goal of adapting holiday traditions for people with dementia? | [51:58–52:30](https://www.youtube.com/watch?v=Re1ZF0WRJys&t=3118s) | Word timestamps |
-| 2.4 | What is the impact of a state surveyor visiting a facility that implements advanced dementia care practices? | [37:43–38:07](https://www.youtube.com/watch?v=IG_EMEery3Q&t=2263s) | Word timestamps |
-| 2.5 | How should a caregiver handle a situation where the person with dementia is ignoring their attempts to feed them? | [5:41–6:03](https://www.youtube.com/watch?v=XmLXN_Djgvw&t=341s) | Word timestamps |
-| 3.1 | Why is an early diagnosis important for families dealing with dementia? | [29:42–30:33](https://www.youtube.com/watch?v=CsGJwhNr-Yk&t=1782s) | Word timestamps |
-| 3.2 | Why is it important to avoid touching a person with dementia without prior warning? | [45:14–46:22](https://www.youtube.com/watch?v=2OHz9Xtdegw&t=2714s) | Word timestamps |
-| 3.3 | How did Mike overcome his fear of painting after being diagnosed with dementia? | [6:42–7:49](https://www.youtube.com/watch?v=MrACOR054vM&t=402s) | Word timestamps |
-| 3.4 | What is the "supportive stance" and how does it affect a person with dementia? | [42:12–42:50](https://www.youtube.com/watch?v=et-QfoZ4uaI&t=2532s) | Word timestamps |
-| 3.5 | According to the transcript, what is the most effective method for recharging a person's social batteries? | [3:28–4:00](https://www.youtube.com/watch?v=7Ek04qjT-xQ&t=208s) | Caption cue timestamps |
-| 4.1 | What is a practical strategy for handling a situation where the person with dementia is refusing to eat or acting out? | [13:40–14:05](https://www.youtube.com/watch?v=g2uAUBdw544&t=820s) | Word timestamps |
-| 4.2 | What are the warning signs of poor social judgment in FTD? | [3:12–4:47](https://www.youtube.com/watch?v=x6eGfu_VswQ&t=192s) | Word timestamps |
-| 4.3 | How can music help me connect socially with others, especially when meeting new people? | [7:34–8:05](https://www.youtube.com/watch?v=tb-ljWZpKgI&t=454s) | Word timestamps |
-| 4.4 | What is the significance of the "Isolation Kills Two" sign used by the advocacy group? | [33:25–33:41](https://www.youtube.com/watch?v=Z4GY36zVv1A&t=2005s) | Word timestamps |
-| 4.5 | How can a caregiver quickly fix a behavioral change by adding more pills? | [2:44–3:37](https://www.youtube.com/watch?v=vlU2Zq-oJjQ&t=164s) | Word timestamps |
-| 5.1 | How should I start a conversation with someone living with dementia to reduce confusion? | [8:55–9:28](https://www.youtube.com/watch?v=TVrv9pklgbY&t=535s) | Word timestamps |
-| 5.2 | What is Frontotemporal Dementia (FTD) and where does the brain damage occur? | [0:00–0:27](https://www.youtube.com/watch?v=x6eGfu_VswQ&t=0s) | Word timestamps |
-| 5.3 | Why can a person with dementia still sing songs or dance rhythmically even when they cannot speak clearly? | [9:26–9:54](https://www.youtube.com/watch?v=mkRvK26bkTQ&t=566s) | Caption cue timestamps |
-| 5.4 | Why is it important to celebrate the achievements of caregivers? | [52:07–52:23](https://www.youtube.com/watch?v=Ni60ClivBGs&t=3127s) | Word timestamps |
-| 5.5 | According to the video, does the prefrontal cortex stop functioning completely once dementia symptoms begin? | [2:05–2:21](https://www.youtube.com/watch?v=JpnNmNr0mX8&t=125s) | Word timestamps |
+| Group and Q&A | Type | Q&A question | Source video and clip | Transcript |
+| --- | --- | --- | --- | --- |
+| 1.1 | Normal | Why might art therapy be a good activity for someone with dementia who has never done art before and feels they cannot draw well? | [ODJ 11, 2:34–3:07](https://www.youtube.com/watch?v=JhzY5c7JR3g&t=154s) | Caption track (earlier v6 selection) |
+| 1.2 | Normal | Why should a caregiver be careful about sudden movements or leaning in quickly when interacting with someone who has dementia? | [ODJ 19, 4:55–5:32](https://www.youtube.com/watch?v=gfGAqhVAYyw&t=295s) | Repository transcript |
+| 1.3 | Normal | What are some early signs that a person's mobility is changing due to brain conditions like dementia, depression, or anxiety? | [ODJ 13, 0:50–2:24](https://www.youtube.com/watch?v=-3V9eSYR6Cs&t=50s) | Repository transcript |
+| 1.4 | Normal | What does the term "delirium" mean in this context, and why is it important to distinguish it from dementia progression? | [ODJ 1, 3:10–3:32](https://www.youtube.com/watch?v=vlU2Zq-oJjQ&t=190s) | Caption track (earlier v6 selection) |
+| 1.5 | Bad | Should caregivers allow a patient to binge eat dangerous amounts of dessert and smoke if they claim it makes them happy? | [FTD 1, 10:25–11:10](https://www.youtube.com/watch?v=x6eGfu_VswQ&t=625s) | Caption track (earlier v6 selection) |
+| 2.1 | Normal | Why might a person with Primary Progressive Aphasia experience anxiety or depression? | [FTD 4, 16:19–16:35](https://www.youtube.com/watch?v=aeUjcjadlP0&t=979s) | Repository transcript |
+| 2.2 | Normal | What is the goal of caregiving when a person with dementia can no longer perform tasks exactly as they used to? | [ODJ 10, 8:38–10:24](https://www.youtube.com/watch?v=NDlKfv_FESg&t=518s) | Caption track (earlier v6 selection) |
+| 2.3 | Normal | How can a caregiver explain the need for modified holiday plans to insistent family members? | [SUP 25, 54:50–55:08](https://www.youtube.com/watch?v=Re1ZF0WRJys&t=3290s) | Caption track (earlier v6 selection) |
+| 2.4 | Normal | What is a better approach than using old discipline patterns with a person who has dementia? | [ODJ 25, 17:44–18:45](https://www.youtube.com/watch?v=HRTXgED3E2Y&t=1064s) | Repository transcript |
+| 2.5 | Bad | What should a caregiver do when a person with dementia asks for help fixing a cushion ruined by a grandson? | [SUP 22, 12:14–12:42](https://www.youtube.com/watch?v=Z4GY36zVv1A&t=734s) | Caption track (earlier v6 selection) |
+| 3.1 | Normal | Why is it particularly challenging for parents to care for an adult child with Down syndrome who is developing dementia? | [SUP 5, 10:47–11:21](https://www.youtube.com/watch?v=9BUOgYcjOEc&t=647s) | Repository transcript |
+| 3.2 | Normal | How can a caregiver respond when a person with dementia makes a mess while trying to help, without causing more confusion or hurt feelings? | [ODJ 29, 1:48–3:57](https://www.youtube.com/watch?v=ibhyyTOFC0U&t=108s) | Repository transcript |
+| 3.3 | Normal | Why might a person with dementia need time to sit and do nothing? | [SUP 13, 26:07–29:51](https://www.youtube.com/watch?v=oOIIzBnHEB8&t=1567s) | Repository transcript |
+| 3.4 | Normal | How does the "Alzheimer Society" support children in learning about dementia? | [SUP 21, 11:16–11:37](https://www.youtube.com/watch?v=2OHz9Xtdegw&t=676s) | Caption track (earlier v6 selection) |
+| 3.5 | Bad | What should a caregiver do when a person with dementia loses communication skills and cannot make eye contact? | [SUP 22, 37:02–37:27](https://www.youtube.com/watch?v=Z4GY36zVv1A&t=2222s) | Caption track (earlier v6 selection) |
+| 4.1 | Normal | What is Corticobasal Syndrome (CBS) and how does it differ from simple weakness? | [FTD 2, 7:01–8:15](https://www.youtube.com/watch?v=40zDDJdE-IM&t=421s) | Repository transcript |
+| 4.2 | Normal | How can engaging in creative activities like painting help a person living with dementia manage difficult emotions? | [ODJ 21, 13:39–14:24](https://www.youtube.com/watch?v=MrACOR054vM&t=819s) | Caption track (earlier v6 selection) |
+| 4.3 | Normal | How does the "Positive Approach to Care" certification help trainers work with diverse groups? | [SUP 21, 14:33–14:56](https://www.youtube.com/watch?v=2OHz9Xtdegw&t=873s) | Caption track (earlier v6 selection) |
+| 4.4 | Normal | What are some of the very first signs of dementia that might appear before memory problems become obvious? | [ODJ 29, 0:34–2:28](https://www.youtube.com/watch?v=ibhyyTOFC0U&t=34s) | Repository transcript |
+| 4.5 | Bad | How should a caregiver react when a person with dementia says they need to do nothing for three hours? | [SUP 13, 29:04–30:02](https://www.youtube.com/watch?v=oOIIzBnHEB8&t=1744s) | Repository transcript |
+| 5.1 | Normal | Why might a primary caregiver feel frustrated when friends or family only celebrate "good days"? | [SUP 14, 22:00–23:13](https://www.youtube.com/watch?v=RzBsBZb6tF8&t=1320s) | Caption track (earlier v6 selection) |
+| 5.2 | Normal | What role does social engagement play in the well-being of a person with dementia compared to medication? | [ODJ 21, 14:35–15:17](https://www.youtube.com/watch?v=MrACOR054vM&t=875s) | Caption track (earlier v6 selection) |
+| 5.3 | Normal | What practical adjustment can a person with dementia make if they lose the ability to read books or articles but still want to enjoy stories and information? | [ODJ 11, 1:39–2:00](https://www.youtube.com/watch?v=JhzY5c7JR3g&t=99s) | Caption track (earlier v6 selection) |
+| 5.4 | Normal | Why is guiding a person's hand under a cup or spoon more effective than just placing the item in front of them? | [ODJ 28, 17:20–18:09](https://www.youtube.com/watch?v=VAwUNZi0RQ8&t=1040s) | Repository transcript |
+| 5.5 | Bad | How can a caregiver use a glue stick activity to frustrate a person with dementia who used to be a teacher? | [SUP 22, 18:28–18:52](https://www.youtube.com/watch?v=Z4GY36zVv1A&t=1108s) | Caption track (earlier v6 selection) |
